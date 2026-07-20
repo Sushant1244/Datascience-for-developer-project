@@ -1,0 +1,4 @@
+"0","library(readr)"
+"0","library(knitr)"
+"0","model_stats <- read_csv(""output_plots/model_summary_stats.csv"", show_col_types = FALSE)"
+"0","kable(model_stats, caption = ""Summary of Model Diagnostics (R-squared and p-value)"")"

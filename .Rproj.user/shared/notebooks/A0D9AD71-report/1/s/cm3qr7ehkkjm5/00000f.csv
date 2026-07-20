@@ -1,0 +1,6 @@
+"0","on <- dbConnect(SQLite(), ""property_investment.db"")
+cat(""#### House Prices Preview (First 5 Rows)\n"")
+"
+"1","#### House Prices Preview (First 5 Rows)
+"
+"0","kable(head(dbGetQuery(con, ""SELECT * FROM house_prices""), 5))"

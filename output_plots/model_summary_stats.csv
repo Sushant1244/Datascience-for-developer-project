@@ -1,0 +1,7 @@
+"model","r2","p_value","sig"
+"M1: HP vs Speed",0.01,0.5735,"ns"
+"M2: HP vs Drug",0.047,0.2124,"ns"
+"M3: Att8 vs HP",0.03,0.3168,"ns"
+"M4: Att8 vs Drug",0.001,0.8855,"ns"
+"M5: Speed vs Drug",0.312,5e-04,"***"
+"M6: Att8 vs Speed",0.004,0.7329,"ns"

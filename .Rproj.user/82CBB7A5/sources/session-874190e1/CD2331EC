@@ -1,0 +1,26 @@
+{
+    "id": "CD2331EC",
+    "path": "~/Developer/Assigment task/db_builder.R",
+    "project_path": "db_builder.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1783621166824.0,
+    "source_on_save": false,
+    "relative_order": 18,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "500,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1783449693,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1783449693,
+    "read_only": false,
+    "read_only_alternatives": []
+}

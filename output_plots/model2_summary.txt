@@ -1,0 +1,11 @@
+Model 2: House Price vs Drug Offence Rate
+
+Coefficients:
+  Term                     Estimate  Std.Error    t value   Pr(>|t|)
+  (Intercept)              350.9827    14.1324     24.835     0.0000
+  drug_rate                 -0.0120     0.0094     -1.272     0.2124
+
+Multiple R-squared:  0.0467
+Adjusted R-squared: 0.0178
+F-statistic: 1.617  p-value: 0.2124
+

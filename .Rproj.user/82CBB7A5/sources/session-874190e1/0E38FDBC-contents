@@ -1,0 +1,177 @@
+unique(radar_data$county_name)
+
+nrow(suffolk_radar)
+
+suffolk_radar
+
+suffolk_radar <- radar_data %>%
+  filter(toupper(county_name) == "SUFFOLK")
+
+
+summary(suffolk_radar)
+
+sum(is.na(suffolk_radar$vehicle_rate))
+
+suffolk_radar_matrix
+str(suffolk_radar_matrix)
+
+
+
+suffolk_radar_matrix[] <- lapply(suffolk_radar_matrix, as.numeric)
+
+
+dev.new(width = 7, height = 7)
+
+radarchart(
+  suffolk_radar_matrix,
+  axistype = 1,
+  pcol = "#1f78b4",
+  pfcol = rgb(31/255,120/255,180/255,0.3),
+  plwd = 2,
+  cglcol = "grey",
+  cglty = 1,
+  caxislabels = seq(0,6,1),
+  title = "Vehicle Crime Rate per 10,000 People (Suffolk)"
+)
+
+
+
+library(fmsb)
+
+# Open graphics window
+dev.new(width = 8, height = 8)
+
+radarchart(
+  suffolk_radar_matrix,
+  
+  # Polygon
+  pcol = "#005A9C",
+  pfcol = adjustcolor("#4DA6FF", alpha.f = 0.35),
+  plwd = 3,
+  plty = 1,
+  
+  # Grid
+  cglcol = "grey80",
+  cglty = 1,
+  cglwd = 1.2,
+  
+  # Axis
+  axistype = 1,
+  axislabcol = "grey30",
+  caxislabels = c("0", "1", "2", "3", "4", "5", "6"),
+  
+  # Labels
+  vlcex = 1.15,
+  
+  # Style
+  seg = 6,
+  
+  title = "Vehicle Crime Rate per 10,000 Residents\nSuffolk Districts (September 2024)"
+)
+
+legend(
+  "topright",
+  legend = "Vehicle Crime Rate",
+  bty = "n",
+  pch = 15,
+  pt.cex = 2,
+  col = "#005A9C",
+  text.col = "grey20",
+  cex = 1
+)
+
+png(
+  file.path(plot_dir, "plot13_crime_suffolk_radar.png"),
+  width = 2000,
+  height = 2000,
+  res = 300
+)
+
+radarchart(
+  suffolk_radar_matrix,
+  pcol = "#005A9C",
+  pfcol = adjustcolor("#4DA6FF", alpha.f = 0.35),
+  plwd = 3,
+  cglcol = "grey80",
+  cglty = 1,
+  cglwd = 1.2,
+  axistype = 1,
+  axislabcol = "grey30",
+  caxislabels = c("0", "1", "2", "3", "4", "5", "6"),
+  vlcex = 1.15,
+  seg = 6,
+  title = "Vehicle Crime Rate per 10,000 Residents\nSuffolk Districts (September 2024)"
+)
+
+legend(
+  "topright",
+  legend = "Vehicle Crime Rate",
+  bty = "n",
+  pch = 15,
+  pt.cex = 2,
+  col = "#005A9C",
+  cex = 1
+)
+
+dev.off()
+
+
+
+
+# Install once (if not already installed)
+# install.packages(c("ggplot2","dplyr","tidyr","scales","remotes"))
+# remotes::install_github("ricardo-bion/ggradar")
+
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+library(ggradar)
+
+#==========================
+# Suffolk Radar Chart
+#==========================
+
+suffolk_radar <- radar_data %>%
+  filter(county_name == "SUFFOLK")
+
+# Convert to ggradar format
+suffolk_plot <- suffolk_radar %>%
+  select(district_name, vehicle_rate) %>%
+  pivot_wider(
+    names_from = district_name,
+    values_from = vehicle_rate
+  )
+
+suffolk_plot <- suffolk_plot %>%
+  mutate(Group = "Suffolk") %>%
+  select(Group, everything())
+
+# Display
+ggradar(
+  suffolk_plot,
+  grid.min = 0,
+  grid.mid = 3,
+  grid.max = 6,
+  values.radar = c("0", "3", "6"),
+  fill = TRUE,
+  fill.alpha = 0.35,
+  group.line.width = 2,
+  group.point.size = 4,
+  axis.label.size = 4,
+  grid.label.size = 4,
+  background.circle.colour = "white",
+  gridline.mid.colour = "grey80",
+  gridline.max.colour = "grey70",
+  legend.position = "bottom"
+) +
+  ggtitle("Vehicle Crime Rate per 10,000 Residents\nSuffolk Districts (September 2024)") +
+  theme_minimal(base_size = 14)
+
+# Save
+ggsave(
+  filename = file.path(plot_dir, "plot13_crime_suffolk_radar.png"),
+  width = 8,
+  height = 8,
+  dpi = 300
+)
+

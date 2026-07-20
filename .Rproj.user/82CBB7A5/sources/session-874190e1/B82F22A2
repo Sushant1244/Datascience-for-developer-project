@@ -1,0 +1,28 @@
+{
+    "id": "B82F22A2",
+    "path": null,
+    "project_path": null,
+    "type": "object_explorer",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1784184756602.0,
+    "source_on_save": false,
+    "relative_order": 63,
+    "properties": {
+        "id": "a5941e28e2ee407b968cfad22ea6a29c",
+        "name": "NORFOLK_SCHOOL_FOLDERS",
+        "title": "NORFOLK_SCHOOL_FOLDERS",
+        "language": "R",
+        "source_window_id": "",
+        "Source": "Source"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 0,
+    "encoding": "",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1784184756602,
+    "read_only": false,
+    "read_only_alternatives": []
+}

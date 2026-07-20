@@ -1,0 +1,11 @@
+Model 4: Attainment 8 Score vs Drug Offence Rate
+
+Coefficients:
+  Term                     Estimate  Std.Error    t value   Pr(>|t|)
+  (Intercept)               39.0624     1.8657     20.937     0.0000
+  drug_rate                 -0.0002     0.0012     -0.145     0.8855
+
+Multiple R-squared:  0.0006
+Adjusted R-squared: -0.0296
+F-statistic: 0.021  p-value: 0.8855
+

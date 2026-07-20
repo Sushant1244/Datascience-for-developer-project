@@ -1,0 +1,594 @@
+getwd()
+house <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2021.csv")
+View(house)
+str(house)
+summary(house)
+head(house)
+dim(house)
+install.packages("tidyverse")
+install.packages("ggplot2")
+
+
+#HOUSE PRICING 2021 DATA
+
+house <- read.csv("House Price 2021.csv", header = FALSE)
+
+list.files("/Users/sujalkr.purbey/Downloads")
+house <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2021.csv")
+list.files()
+house <- read.csv("House Price 2021.csv", header = FALSE)
+colnames(house) <- c(
+  "TransactionID",
+  "Price",
+  "Date",
+  "Postcode",
+  "PropertyType",
+  "OldNew",
+  "Duration",
+  "PAON",
+  "SAON",
+  "Street",
+  "Locality",
+  "TownCity",
+  "District",
+  "County",
+  "PPDCategory",
+  "RecordStatus"
+)
+colSums(is.na(house))
+
+
+house <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2021.csv",
+                  header = FALSE)
+file.exists("/Users/sujalkr.purbey/Downloads/House Price 2021.csv")
+
+getwd()
+
+list.files()
+
+file.exists("/Users/sujalkr.purbey/Downloads/House Price 2021.csv")
+
+str(house)
+
+summary(house)
+
+head(house)
+
+dim(house)
+
+colSums(is.na(house))
+
+
+names(house)
+
+
+names(house)
+
+unique(house$County)
+norfolk <- subset(house, County == "NORFOLK")
+suffolk <- subset(house, County == "SUFFOLK")
+
+head(house)
+names(house)
+
+norfolk <- subset(house, County == "NORFOLK")
+suffolk <- subset(house, County == "SUFFOLK")
+
+Task 1 (BOX PLOT) 2021
+
+#(a) Norfolk
+
+boxplot(norfolk$Price,
+        main="House Prices in Norfolk (2021)",
+        col="lightblue",
+        ylab="Price (£)")
+
+#(b) Suffolk
+
+boxplot(suffolk$Price,
+        main="House Prices in Suffolk (2021)",
+        col="lightgreen",
+        ylab="Price (£)")
+
+Task 2 (Average Price by District)
+
+#(a) Norfolk
+
+avgNorfolk <- aggregate(Price~District,
+                        data=norfolk,
+                        mean)
+
+barplot(avgNorfolk$Price,
+        names.arg=avgNorfolk$District,
+        las=2,
+        col="skyblue",
+        main="Average House Price - Norfolk")
+
+#(b) Suffolk
+
+avgSuffolk <- aggregate(Price~District,
+                        data=suffolk,
+                        mean)
+
+barplot(avgSuffolk$Price,
+        names.arg=avgSuffolk$District,
+        las=2,
+        col="orange",
+        main="Average House Price - Suffolk")
+
+
+
+#HOUSE PRICING 2022 DATA 
+
+house <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2022.csv")
+list.files("/Users/sujalkr.purbey/Downloads")
+
+View(house)
+str(house)
+summary(house)
+head(house)
+dim(house)
+names(house)
+install.packages("tidyverse")
+install.packages("ggplot2")
+
+colnames(house) <- c(
+  "TransactionID",
+  "Price",
+  "Date",
+  "Postcode",
+  "PropertyType",
+  "OldNew",
+  "Duration",
+  "PAON",
+  "SAON",
+  "Street",
+  "Locality",
+  "TownCity",
+  "District",
+  "County",
+  "PPDCategory",
+  "RecordStatus"
+)
+names(house)
+unique(house$County)
+
+norfolk <- subset(house, County=="NORFOLK")
+
+suffolk <- subset(house, County=="SUFFOLK")
+
+
+#Task 1(a): Box Plot (Norfolk) 2022
+
+boxplot(
+  norfolk$Price,
+  main="House Prices in Norfolk (2022)",
+  ylab="Price (£)",
+  col="lightblue"
+)
+
+#Task 1(b): Box Plot (Suffolk) 2022
+
+boxplot(
+  suffolk$Price,
+  main="House Prices in Suffolk (2022)",
+  ylab="Price (£)",
+  col="lightgreen"
+)
+
+
+#Task 2(a) :Average Price by District (Norfolk)
+
+
+avgNorfolk <- aggregate(
+  Price~District,
+  data=norfolk,
+  FUN=mean
+)
+
+#Norfolk Bar Chart
+
+barplot(
+  avgNorfolk$Price,
+  names.arg=avgNorfolk$District,
+  las=2,
+  col="skyblue",
+  main="Average House Price - Norfolk"
+)
+
+#Task 2(b):Average Price by District (Suffolk)
+
+avgSuffolk <- aggregate(
+  Price~District,
+  data=suffolk,
+  FUN=mean
+)
+
+#Suffolk Bar Chart
+
+barplot(
+  avgSuffolk$Price,
+  names.arg=avgSuffolk$District,
+  las=2,
+  col="orange",
+  main="Average House Price - Suffolk"
+)
+
+# House Pricing 2023
+
+house <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2023.csv")
+
+# Rename columns
+colnames(house) <- c(
+  "TransactionID","Price","Date","Postcode","PropertyType","OldNew",
+  "Duration","PAON","SAON","Street","Locality","TownCity",
+  "District","County","PPDCategory","RecordStatus"
+)
+
+# Filter data
+norfolk <- subset(house, County == "NORFOLK")
+suffolk <- subset(house, County == "SUFFOLK")
+
+# Task 3(a) :Box Plots
+boxplot(norfolk$Price,
+        main="House Prices in Norfolk (2023)",
+        col="lightblue", ylab="Price (£)")
+
+boxplot(suffolk$Price,
+        main="House Prices in Suffolk (2023)",
+        col="lightgreen", ylab="Price (£)")
+
+# Average Price by District
+avgNorfolk <- aggregate(Price ~ District, norfolk, mean)
+avgSuffolk <- aggregate(Price ~ District, suffolk, mean)
+
+#Task 3(b): Bar Charts
+barplot(avgNorfolk$Price,
+        names.arg=avgNorfolk$District,
+        las=2,
+        col="skyblue",
+        main="Average House Price - Norfolk (2023)")
+
+barplot(avgSuffolk$Price,
+        names.arg=avgSuffolk$District,
+        las=2,
+        col="orange",
+        main="Average House Price - Suffolk (2023)")
+
+# House Pricing 2024
+
+house <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2024.csv")
+
+# Rename columns
+colnames(house) <- c(
+  "TransactionID","Price","Date","Postcode","PropertyType","OldNew",
+  "Duration","PAON","SAON","Street","Locality","TownCity",
+  "District","County","PPDCategory","RecordStatus"
+)
+
+# Filter data
+norfolk <- subset(house, County == "NORFOLK")
+suffolk <- subset(house, County == "SUFFOLK")
+
+#Task 4(a):
+# Box Plot - Norfolk
+boxplot(norfolk$Price,
+        main = "House Prices in Norfolk (2024)",
+        col = "lightblue",
+        ylab = "Price (£)")
+
+# Box Plot - Suffolk
+boxplot(suffolk$Price,
+        main = "House Prices in Suffolk (2024)",
+        col = "lightgreen",
+        ylab = "Price (£)")
+
+#Task 4(b):
+# Average Price by District
+avgNorfolk <- aggregate(Price ~ District, data = norfolk, mean)
+avgSuffolk <- aggregate(Price ~ District, data = suffolk, mean)
+
+# Bar Chart - Norfolk
+barplot(avgNorfolk$Price,
+        names.arg = avgNorfolk$District,
+        las = 2,
+        col = "skyblue",
+        main = "Average House Price - Norfolk (2024)")
+
+# Bar Chart - Suffolk
+barplot(avgSuffolk$Price,
+        names.arg = avgSuffolk$District,
+        las = 2,
+        col = "orange",
+        main = "Average House Price - Suffolk (2024)")
+
+# House Pricing 2025
+
+house <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2025.csv")
+
+# Rename columns
+colnames(house) <- c(
+  "TransactionID","Price","Date","Postcode","PropertyType","OldNew",
+  "Duration","PAON","SAON","Street","Locality","TownCity",
+  "District","County","PPDCategory","RecordStatus"
+)
+
+# Filter data
+norfolk <- subset(house, County == "NORFOLK")
+suffolk <- subset(house, County == "SUFFOLK")
+
+# Task 1(a): Box Plot - Norfolk (2025)
+boxplot(
+  norfolk$Price,
+  main = "House Prices in Norfolk (2025)",
+  col = "lightblue",
+  ylab = "Price (£)"
+)
+
+# Task 1(b): Box Plot - Suffolk (2025)
+boxplot(
+  suffolk$Price,
+  main = "House Prices in Suffolk (2025)",
+  col = "lightgreen",
+  ylab = "Price (£)"
+)
+
+# Task 2(a): Average Price by District - Norfolk
+avgNorfolk <- aggregate(Price ~ District, data = norfolk, FUN = mean)
+
+# Bar Chart - Norfolk
+barplot(
+  avgNorfolk$Price,
+  names.arg = avgNorfolk$District,
+  las = 2,
+  col = "skyblue",
+  main = "Average House Price - Norfolk (2025)"
+)
+
+# Task 2(b): Average Price by District - Suffolk
+avgSuffolk <- aggregate(Price ~ District, data = suffolk, FUN = mean)
+
+# Bar Chart - Suffolk
+barplot(
+  avgSuffolk$Price,
+  names.arg = avgSuffolk$District,
+  las = 2,
+  col = "orange",
+  main = "Average House Price - Suffolk (2025)"
+)
+
+#Start From Here Final Code
+
+#Step 1: Install Packages
+
+install.packages("tidyverse")
+install.packages("readr")
+
+#Step 2: Load Packages
+
+library(tidyverse)
+library(readr)
+
+#Step 3: Import All Datasets
+
+house2021 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2021.csv")
+house2022 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2022.csv")
+house2023 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2023.csv")
+house2024 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2024.csv")
+house2025 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2025.csv")
+
+#Step 4: Check the Data
+
+head(house2021)
+str(house2021)
+summary(house2021)
+dim(house2021)
+
+#Step 5: Arrange Consistent Columns
+
+
+
+#Step 6: Add Year Column
+
+house2021$Year <- 2021
+house2022$Year <- 2022
+house2023$Year <- 2023
+house2024$Year <- 2024
+house2025$Year <- 2025
+
+#Step 7: Merge All Datasets
+
+house <- rbind(
+  house2021,
+  house2022,
+  house2023,
+  house2024,
+  house2025
+)
+
+#Step 8: Check Merged Data
+
+View(house)
+
+head(house)
+
+summary(house)
+
+dim(house)
+
+#Step 9: Missing Values
+
+colSums(is.na(house))
+
+#Step 10: Remove Missing Values
+
+house <- na.omit(house)
+
+names(house)
+
+colnames(house)
+
+head(house)
+
+house <- rbind(house2021, house2022, house2023, house2024, house2025)
+
+house <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2025.csv",
+                  header = FALSE)
+
+#Step 12: Box Plot
+
+boxplot(
+  norfolk$Price,
+  main="Norfolk House Prices",
+  col="lightblue",
+  ylab="Price (£)"
+)
+
+boxplot(
+  suffolk$Price,
+  main="Suffolk House Prices",
+  col="lightgreen",
+  ylab="Price (£)"
+)
+
+#Step 13: Bar Chart
+
+avgNorfolk <- aggregate(Price ~ District, norfolk, mean)
+
+barplot(
+  avgNorfolk$Price,
+  names.arg=avgNorfolk$District,
+  las=2,
+  col="skyblue"
+)
+
+avgSuffolk <- aggregate(Price ~ District, suffolk, mean)
+
+barplot(
+  avgSuffolk$Price,
+  names.arg=avgSuffolk$District,
+  las=2,
+  col="orange"
+)
+
+#Step 14: Statistical Analysis
+
+summary(house$Price)
+
+mean(house$Price)
+
+median(house$Price)
+
+sd(house$Price)
+
+
+
+
+#for example 
+house2021 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2021.csv", header = FALSE)
+house2022 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2022.csv", header = FALSE)
+house2023 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2023.csv", header = FALSE)
+house2024 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2024.csv", header = FALSE)
+house2025 <- read.csv("/Users/sujalkr.purbey/Downloads/House Price 2025.csv", header = FALSE)
+
+cols <- c(
+  "TransactionID","Price","Date","Postcode","PropertyType","OldNew",
+  "Duration","PAON","SAON","Street","Locality","TownCity",
+  "District","County","PPDCategory","RecordStatus"
+)
+
+colnames(house2021) <- cols
+colnames(house2022) <- cols
+colnames(house2023) <- cols
+colnames(house2024) <- cols
+colnames(house2025) <- cols
+
+house2021$Year <- 2021
+house2022$Year <- 2022
+house2023$Year <- 2023
+house2024$Year <- 2024
+house2025$Year <- 2025
+
+house <- rbind(
+  house2021,
+  house2022,
+  house2023,
+  house2024,
+  house2025
+)
+
+ncol(house2021)
+ncol(house2022)
+ncol(house2023)
+ncol(house2024)
+ncol(house2025)
+
+#Step 15: Correlation
+
+cor(house$Price, house$Year)
+
+#Step 16: Linear Regression
+
+model <- lm(Price ~ Year, data = house)
+
+summary(model)
+
+
+#Step 17: Save Clean Dataset
+
+write.csv(
+  house,
+  "Merged_House_Prices_2021_2025.csv",
+  row.names = FALSE
+)
+
+
+
+library(dplyr)
+
+house <- bind_rows(
+  house2021,
+  house2022,
+  house2023,
+  house2024,
+  house2025
+)
+
+names(house)
+
+house$Price <- as.numeric(gsub(",", "", house$Price))
+
+library(dplyr)
+
+avg_price <- house %>%
+  group_by(Year, County) %>%
+  summarise(
+    Average_Price = mean(Price, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+
+library(ggplot2)
+
+ggplot(avg_price,
+       aes(x = Year,
+           y = Average_Price,
+           color = County,
+           group = County)) +
+  geom_line(linewidth = 0.2) +
+  geom_point(size = 1) +
+  labs(
+    title = "Average House Prices by County (2021–2025)",
+    x = "Year",
+    y = "Average House Price",
+    color = "County"
+  ) +
+  theme_minimal()
+
+names(house)
+
+
+
+getwd()
+
+list.files()

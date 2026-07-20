@@ -1,0 +1,2932 @@
+town_name,district_name,county_name,crime_type,year,crime_count
+ATTLEBOROUGH,Breckland,NORFOLK,Anti-social behaviour,2023,2669
+ATTLEBOROUGH,Breckland,NORFOLK,Bicycle theft,2023,102
+ATTLEBOROUGH,Breckland,NORFOLK,Burglary,2023,583
+ATTLEBOROUGH,Breckland,NORFOLK,Criminal damage and arson,2023,1529
+ATTLEBOROUGH,Breckland,NORFOLK,Drugs,2023,341
+ATTLEBOROUGH,Breckland,NORFOLK,Other crime,2023,497
+ATTLEBOROUGH,Breckland,NORFOLK,Other theft,2023,1508
+ATTLEBOROUGH,Breckland,NORFOLK,Possession of weapons,2023,197
+ATTLEBOROUGH,Breckland,NORFOLK,Public order,2023,1869
+ATTLEBOROUGH,Breckland,NORFOLK,Robbery,2023,51
+ATTLEBOROUGH,Breckland,NORFOLK,Shoplifting,2023,1274
+ATTLEBOROUGH,Breckland,NORFOLK,Theft from the person,2023,51
+ATTLEBOROUGH,Breckland,NORFOLK,Vehicle crime,2023,962
+ATTLEBOROUGH,Breckland,NORFOLK,Violence and sexual offences,2023,10726
+ATTLEBOROUGH,Breckland,NORFOLK,Anti-social behaviour,2024,3523
+ATTLEBOROUGH,Breckland,NORFOLK,Bicycle theft,2024,49
+ATTLEBOROUGH,Breckland,NORFOLK,Burglary,2024,642
+ATTLEBOROUGH,Breckland,NORFOLK,Criminal damage and arson,2024,2631
+ATTLEBOROUGH,Breckland,NORFOLK,Drugs,2024,885
+ATTLEBOROUGH,Breckland,NORFOLK,Other crime,2024,1057
+ATTLEBOROUGH,Breckland,NORFOLK,Other theft,2024,2112
+ATTLEBOROUGH,Breckland,NORFOLK,Possession of weapons,2024,364
+ATTLEBOROUGH,Breckland,NORFOLK,Public order,2024,2562
+ATTLEBOROUGH,Breckland,NORFOLK,Robbery,2024,72
+ATTLEBOROUGH,Breckland,NORFOLK,Shoplifting,2024,878
+ATTLEBOROUGH,Breckland,NORFOLK,Theft from the person,2024,175
+ATTLEBOROUGH,Breckland,NORFOLK,Vehicle crime,2024,460
+ATTLEBOROUGH,Breckland,NORFOLK,Violence and sexual offences,2024,15910
+ATTLEBOROUGH,Breckland,NORFOLK,Anti-social behaviour,2025,4057
+ATTLEBOROUGH,Breckland,NORFOLK,Bicycle theft,2025,96
+ATTLEBOROUGH,Breckland,NORFOLK,Burglary,2025,824
+ATTLEBOROUGH,Breckland,NORFOLK,Criminal damage and arson,2025,2644
+ATTLEBOROUGH,Breckland,NORFOLK,Drugs,2025,1126
+ATTLEBOROUGH,Breckland,NORFOLK,Other crime,2025,953
+ATTLEBOROUGH,Breckland,NORFOLK,Other theft,2025,2372
+ATTLEBOROUGH,Breckland,NORFOLK,Possession of weapons,2025,499
+ATTLEBOROUGH,Breckland,NORFOLK,Public order,2025,2360
+ATTLEBOROUGH,Breckland,NORFOLK,Shoplifting,2025,1464
+ATTLEBOROUGH,Breckland,NORFOLK,Theft from the person,2025,151
+ATTLEBOROUGH,Breckland,NORFOLK,Vehicle crime,2025,893
+ATTLEBOROUGH,Breckland,NORFOLK,Violence and sexual offences,2025,18748
+ATTLEBOROUGH,Breckland,NORFOLK,Anti-social behaviour,2026,1546
+ATTLEBOROUGH,Breckland,NORFOLK,Burglary,2026,501
+ATTLEBOROUGH,Breckland,NORFOLK,Criminal damage and arson,2026,1015
+ATTLEBOROUGH,Breckland,NORFOLK,Drugs,2026,679
+ATTLEBOROUGH,Breckland,NORFOLK,Other crime,2026,204
+ATTLEBOROUGH,Breckland,NORFOLK,Other theft,2026,505
+ATTLEBOROUGH,Breckland,NORFOLK,Possession of weapons,2026,163
+ATTLEBOROUGH,Breckland,NORFOLK,Public order,2026,714
+ATTLEBOROUGH,Breckland,NORFOLK,Robbery,2026,70
+ATTLEBOROUGH,Breckland,NORFOLK,Shoplifting,2026,255
+ATTLEBOROUGH,Breckland,NORFOLK,Vehicle crime,2026,167
+ATTLEBOROUGH,Breckland,NORFOLK,Violence and sexual offences,2026,6276
+BLOFIELD,Broadland,NORFOLK,Anti-social behaviour,2023,6
+BLOFIELD,Broadland,NORFOLK,Burglary,2023,2
+BLOFIELD,Broadland,NORFOLK,Criminal damage and arson,2023,3
+BLOFIELD,Broadland,NORFOLK,Other crime,2023,1
+BLOFIELD,Broadland,NORFOLK,Other theft,2023,7
+BLOFIELD,Broadland,NORFOLK,Public order,2023,2
+BLOFIELD,Broadland,NORFOLK,Violence and sexual offences,2023,6
+BLOFIELD,Broadland,NORFOLK,Anti-social behaviour,2024,4
+BLOFIELD,Broadland,NORFOLK,Burglary,2024,1
+BLOFIELD,Broadland,NORFOLK,Criminal damage and arson,2024,4
+BLOFIELD,Broadland,NORFOLK,Other theft,2024,4
+BLOFIELD,Broadland,NORFOLK,Possession of weapons,2024,2
+BLOFIELD,Broadland,NORFOLK,Public order,2024,2
+BLOFIELD,Broadland,NORFOLK,Robbery,2024,1
+BLOFIELD,Broadland,NORFOLK,Shoplifting,2024,1
+BLOFIELD,Broadland,NORFOLK,Vehicle crime,2024,1
+BLOFIELD,Broadland,NORFOLK,Violence and sexual offences,2024,15
+BLOFIELD,Broadland,NORFOLK,Anti-social behaviour,2025,3
+BLOFIELD,Broadland,NORFOLK,Criminal damage and arson,2025,3
+BLOFIELD,Broadland,NORFOLK,Other theft,2025,3
+BLOFIELD,Broadland,NORFOLK,Public order,2025,5
+BLOFIELD,Broadland,NORFOLK,Violence and sexual offences,2025,12
+BLOFIELD,Broadland,NORFOLK,Anti-social behaviour,2026,2
+BLOFIELD,Broadland,NORFOLK,Criminal damage and arson,2026,1
+BLOFIELD,Broadland,NORFOLK,Other theft,2026,1
+BLOFIELD,Broadland,NORFOLK,Public order,2026,2
+BLOFIELD,Broadland,NORFOLK,Violence and sexual offences,2026,8
+CRINGLEFORD,South Norfolk,NORFOLK,Anti-social behaviour,2023,24
+CRINGLEFORD,South Norfolk,NORFOLK,Bicycle theft,2023,6
+CRINGLEFORD,South Norfolk,NORFOLK,Burglary,2023,5
+CRINGLEFORD,South Norfolk,NORFOLK,Criminal damage and arson,2023,12
+CRINGLEFORD,South Norfolk,NORFOLK,Drugs,2023,5
+CRINGLEFORD,South Norfolk,NORFOLK,Other crime,2023,3
+CRINGLEFORD,South Norfolk,NORFOLK,Other theft,2023,22
+CRINGLEFORD,South Norfolk,NORFOLK,Possession of weapons,2023,4
+CRINGLEFORD,South Norfolk,NORFOLK,Public order,2023,15
+CRINGLEFORD,South Norfolk,NORFOLK,Shoplifting,2023,1
+CRINGLEFORD,South Norfolk,NORFOLK,Theft from the person,2023,2
+CRINGLEFORD,South Norfolk,NORFOLK,Vehicle crime,2023,3
+CRINGLEFORD,South Norfolk,NORFOLK,Violence and sexual offences,2023,119
+CRINGLEFORD,South Norfolk,NORFOLK,Anti-social behaviour,2024,26
+CRINGLEFORD,South Norfolk,NORFOLK,Bicycle theft,2024,14
+CRINGLEFORD,South Norfolk,NORFOLK,Burglary,2024,8
+CRINGLEFORD,South Norfolk,NORFOLK,Criminal damage and arson,2024,21
+CRINGLEFORD,South Norfolk,NORFOLK,Drugs,2024,11
+CRINGLEFORD,South Norfolk,NORFOLK,Other crime,2024,8
+CRINGLEFORD,South Norfolk,NORFOLK,Other theft,2024,29
+CRINGLEFORD,South Norfolk,NORFOLK,Possession of weapons,2024,9
+CRINGLEFORD,South Norfolk,NORFOLK,Public order,2024,25
+CRINGLEFORD,South Norfolk,NORFOLK,Shoplifting,2024,1
+CRINGLEFORD,South Norfolk,NORFOLK,Theft from the person,2024,2
+CRINGLEFORD,South Norfolk,NORFOLK,Vehicle crime,2024,14
+CRINGLEFORD,South Norfolk,NORFOLK,Violence and sexual offences,2024,149
+CRINGLEFORD,South Norfolk,NORFOLK,Anti-social behaviour,2025,30
+CRINGLEFORD,South Norfolk,NORFOLK,Bicycle theft,2025,9
+CRINGLEFORD,South Norfolk,NORFOLK,Burglary,2025,14
+CRINGLEFORD,South Norfolk,NORFOLK,Criminal damage and arson,2025,27
+CRINGLEFORD,South Norfolk,NORFOLK,Drugs,2025,12
+CRINGLEFORD,South Norfolk,NORFOLK,Other crime,2025,5
+CRINGLEFORD,South Norfolk,NORFOLK,Other theft,2025,23
+CRINGLEFORD,South Norfolk,NORFOLK,Possession of weapons,2025,4
+CRINGLEFORD,South Norfolk,NORFOLK,Public order,2025,33
+CRINGLEFORD,South Norfolk,NORFOLK,Shoplifting,2025,3
+CRINGLEFORD,South Norfolk,NORFOLK,Theft from the person,2025,3
+CRINGLEFORD,South Norfolk,NORFOLK,Vehicle crime,2025,10
+CRINGLEFORD,South Norfolk,NORFOLK,Violence and sexual offences,2025,165
+CRINGLEFORD,South Norfolk,NORFOLK,Anti-social behaviour,2026,5
+CRINGLEFORD,South Norfolk,NORFOLK,Bicycle theft,2026,5
+CRINGLEFORD,South Norfolk,NORFOLK,Burglary,2026,2
+CRINGLEFORD,South Norfolk,NORFOLK,Criminal damage and arson,2026,12
+CRINGLEFORD,South Norfolk,NORFOLK,Drugs,2026,4
+CRINGLEFORD,South Norfolk,NORFOLK,Other theft,2026,8
+CRINGLEFORD,South Norfolk,NORFOLK,Possession of weapons,2026,1
+CRINGLEFORD,South Norfolk,NORFOLK,Public order,2026,8
+CRINGLEFORD,South Norfolk,NORFOLK,Shoplifting,2026,1
+CRINGLEFORD,South Norfolk,NORFOLK,Vehicle crime,2026,3
+CRINGLEFORD,South Norfolk,NORFOLK,Violence and sexual offences,2026,67
+CROMER,North Norfolk,NORFOLK,Anti-social behaviour,2023,2054
+CROMER,North Norfolk,NORFOLK,Bicycle theft,2023,68
+CROMER,North Norfolk,NORFOLK,Burglary,2023,444
+CROMER,North Norfolk,NORFOLK,Criminal damage and arson,2023,1095
+CROMER,North Norfolk,NORFOLK,Drugs,2023,202
+CROMER,North Norfolk,NORFOLK,Other crime,2023,246
+CROMER,North Norfolk,NORFOLK,Other theft,2023,1727
+CROMER,North Norfolk,NORFOLK,Possession of weapons,2023,181
+CROMER,North Norfolk,NORFOLK,Public order,2023,1263
+CROMER,North Norfolk,NORFOLK,Robbery,2023,78
+CROMER,North Norfolk,NORFOLK,Shoplifting,2023,854
+CROMER,North Norfolk,NORFOLK,Theft from the person,2023,75
+CROMER,North Norfolk,NORFOLK,Vehicle crime,2023,431
+CROMER,North Norfolk,NORFOLK,Violence and sexual offences,2023,7732
+CROMER,North Norfolk,NORFOLK,Anti-social behaviour,2024,3204
+CROMER,North Norfolk,NORFOLK,Burglary,2024,430
+CROMER,North Norfolk,NORFOLK,Criminal damage and arson,2024,1463
+CROMER,North Norfolk,NORFOLK,Drugs,2024,458
+CROMER,North Norfolk,NORFOLK,Other crime,2024,565
+CROMER,North Norfolk,NORFOLK,Other theft,2024,2396
+CROMER,North Norfolk,NORFOLK,Possession of weapons,2024,192
+CROMER,North Norfolk,NORFOLK,Public order,2024,2199
+CROMER,North Norfolk,NORFOLK,Robbery,2024,98
+CROMER,North Norfolk,NORFOLK,Shoplifting,2024,2835
+CROMER,North Norfolk,NORFOLK,Vehicle crime,2024,449
+CROMER,North Norfolk,NORFOLK,Violence and sexual offences,2024,10713
+CROMER,North Norfolk,NORFOLK,Anti-social behaviour,2025,3053
+CROMER,North Norfolk,NORFOLK,Burglary,2025,662
+CROMER,North Norfolk,NORFOLK,Criminal damage and arson,2025,2472
+CROMER,North Norfolk,NORFOLK,Drugs,2025,557
+CROMER,North Norfolk,NORFOLK,Other crime,2025,546
+CROMER,North Norfolk,NORFOLK,Other theft,2025,1208
+CROMER,North Norfolk,NORFOLK,Possession of weapons,2025,171
+CROMER,North Norfolk,NORFOLK,Public order,2025,1592
+CROMER,North Norfolk,NORFOLK,Robbery,2025,71
+CROMER,North Norfolk,NORFOLK,Shoplifting,2025,2365
+CROMER,North Norfolk,NORFOLK,Theft from the person,2025,110
+CROMER,North Norfolk,NORFOLK,Vehicle crime,2025,281
+CROMER,North Norfolk,NORFOLK,Violence and sexual offences,2025,9357
+CROMER,North Norfolk,NORFOLK,Anti-social behaviour,2026,782
+CROMER,North Norfolk,NORFOLK,Bicycle theft,2026,52
+CROMER,North Norfolk,NORFOLK,Burglary,2026,215
+CROMER,North Norfolk,NORFOLK,Criminal damage and arson,2026,595
+CROMER,North Norfolk,NORFOLK,Drugs,2026,428
+CROMER,North Norfolk,NORFOLK,Other crime,2026,75
+CROMER,North Norfolk,NORFOLK,Other theft,2026,174
+CROMER,North Norfolk,NORFOLK,Possession of weapons,2026,159
+CROMER,North Norfolk,NORFOLK,Public order,2026,643
+CROMER,North Norfolk,NORFOLK,Shoplifting,2026,1057
+CROMER,North Norfolk,NORFOLK,Theft from the person,2026,88
+CROMER,North Norfolk,NORFOLK,Vehicle crime,2026,61
+CROMER,North Norfolk,NORFOLK,Violence and sexual offences,2026,2792
+DEREHAM,Breckland,NORFOLK,Anti-social behaviour,2023,9399
+DEREHAM,Breckland,NORFOLK,Bicycle theft,2023,392
+DEREHAM,Breckland,NORFOLK,Burglary,2023,2510
+DEREHAM,Breckland,NORFOLK,Criminal damage and arson,2023,6921
+DEREHAM,Breckland,NORFOLK,Drugs,2023,2721
+DEREHAM,Breckland,NORFOLK,Other crime,2023,1385
+DEREHAM,Breckland,NORFOLK,Other theft,2023,3977
+DEREHAM,Breckland,NORFOLK,Possession of weapons,2023,825
+DEREHAM,Breckland,NORFOLK,Public order,2023,5825
+DEREHAM,Breckland,NORFOLK,Robbery,2023,289
+DEREHAM,Breckland,NORFOLK,Shoplifting,2023,4752
+DEREHAM,Breckland,NORFOLK,Theft from the person,2023,359
+DEREHAM,Breckland,NORFOLK,Vehicle crime,2023,1837
+DEREHAM,Breckland,NORFOLK,Violence and sexual offences,2023,33187
+DEREHAM,Breckland,NORFOLK,Anti-social behaviour,2024,17570
+DEREHAM,Breckland,NORFOLK,Bicycle theft,2024,733
+DEREHAM,Breckland,NORFOLK,Burglary,2024,1951
+DEREHAM,Breckland,NORFOLK,Criminal damage and arson,2024,10374
+DEREHAM,Breckland,NORFOLK,Drugs,2024,2409
+DEREHAM,Breckland,NORFOLK,Other crime,2024,2983
+DEREHAM,Breckland,NORFOLK,Other theft,2024,6246
+DEREHAM,Breckland,NORFOLK,Possession of weapons,2024,1249
+DEREHAM,Breckland,NORFOLK,Public order,2024,6953
+DEREHAM,Breckland,NORFOLK,Robbery,2024,381
+DEREHAM,Breckland,NORFOLK,Shoplifting,2024,12980
+DEREHAM,Breckland,NORFOLK,Theft from the person,2024,310
+DEREHAM,Breckland,NORFOLK,Vehicle crime,2024,1830
+DEREHAM,Breckland,NORFOLK,Violence and sexual offences,2024,48971
+DEREHAM,Breckland,NORFOLK,Anti-social behaviour,2025,13841
+DEREHAM,Breckland,NORFOLK,Bicycle theft,2025,344
+DEREHAM,Breckland,NORFOLK,Burglary,2025,2452
+DEREHAM,Breckland,NORFOLK,Criminal damage and arson,2025,12280
+DEREHAM,Breckland,NORFOLK,Drugs,2025,3725
+DEREHAM,Breckland,NORFOLK,Other crime,2025,3562
+DEREHAM,Breckland,NORFOLK,Other theft,2025,6635
+DEREHAM,Breckland,NORFOLK,Possession of weapons,2025,1714
+DEREHAM,Breckland,NORFOLK,Public order,2025,6810
+DEREHAM,Breckland,NORFOLK,Robbery,2025,439
+DEREHAM,Breckland,NORFOLK,Shoplifting,2025,18008
+DEREHAM,Breckland,NORFOLK,Theft from the person,2025,336
+DEREHAM,Breckland,NORFOLK,Vehicle crime,2025,2179
+DEREHAM,Breckland,NORFOLK,Violence and sexual offences,2025,46023
+DEREHAM,Breckland,NORFOLK,Anti-social behaviour,2026,4464
+DEREHAM,Breckland,NORFOLK,Bicycle theft,2026,43
+DEREHAM,Breckland,NORFOLK,Burglary,2026,636
+DEREHAM,Breckland,NORFOLK,Criminal damage and arson,2026,2573
+DEREHAM,Breckland,NORFOLK,Drugs,2026,1540
+DEREHAM,Breckland,NORFOLK,Other crime,2026,1574
+DEREHAM,Breckland,NORFOLK,Other theft,2026,1872
+DEREHAM,Breckland,NORFOLK,Possession of weapons,2026,563
+DEREHAM,Breckland,NORFOLK,Public order,2026,2423
+DEREHAM,Breckland,NORFOLK,Robbery,2026,236
+DEREHAM,Breckland,NORFOLK,Shoplifting,2026,4368
+DEREHAM,Breckland,NORFOLK,Theft from the person,2026,66
+DEREHAM,Breckland,NORFOLK,Vehicle crime,2026,599
+DEREHAM,Breckland,NORFOLK,Violence and sexual offences,2026,14884
+DISS,South Norfolk,NORFOLK,Anti-social behaviour,2023,5020
+DISS,South Norfolk,NORFOLK,Bicycle theft,2023,198
+DISS,South Norfolk,NORFOLK,Burglary,2023,1516
+DISS,South Norfolk,NORFOLK,Criminal damage and arson,2023,3559
+DISS,South Norfolk,NORFOLK,Drugs,2023,698
+DISS,South Norfolk,NORFOLK,Other crime,2023,940
+DISS,South Norfolk,NORFOLK,Other theft,2023,2984
+DISS,South Norfolk,NORFOLK,Possession of weapons,2023,345
+DISS,South Norfolk,NORFOLK,Public order,2023,2112
+DISS,South Norfolk,NORFOLK,Robbery,2023,50
+DISS,South Norfolk,NORFOLK,Shoplifting,2023,1378
+DISS,South Norfolk,NORFOLK,Vehicle crime,2023,1062
+DISS,South Norfolk,NORFOLK,Violence and sexual offences,2023,16152
+DISS,South Norfolk,NORFOLK,Anti-social behaviour,2024,7066
+DISS,South Norfolk,NORFOLK,Bicycle theft,2024,289
+DISS,South Norfolk,NORFOLK,Burglary,2024,2212
+DISS,South Norfolk,NORFOLK,Criminal damage and arson,2024,5275
+DISS,South Norfolk,NORFOLK,Drugs,2024,771
+DISS,South Norfolk,NORFOLK,Other crime,2024,1254
+DISS,South Norfolk,NORFOLK,Other theft,2024,5838
+DISS,South Norfolk,NORFOLK,Possession of weapons,2024,655
+DISS,South Norfolk,NORFOLK,Public order,2024,3115
+DISS,South Norfolk,NORFOLK,Robbery,2024,83
+DISS,South Norfolk,NORFOLK,Shoplifting,2024,4242
+DISS,South Norfolk,NORFOLK,Theft from the person,2024,113
+DISS,South Norfolk,NORFOLK,Vehicle crime,2024,1401
+DISS,South Norfolk,NORFOLK,Violence and sexual offences,2024,22732
+DISS,South Norfolk,NORFOLK,Anti-social behaviour,2025,4213
+DISS,South Norfolk,NORFOLK,Bicycle theft,2025,505
+DISS,South Norfolk,NORFOLK,Burglary,2025,1828
+DISS,South Norfolk,NORFOLK,Criminal damage and arson,2025,5158
+DISS,South Norfolk,NORFOLK,Drugs,2025,775
+DISS,South Norfolk,NORFOLK,Other crime,2025,1795
+DISS,South Norfolk,NORFOLK,Other theft,2025,3487
+DISS,South Norfolk,NORFOLK,Possession of weapons,2025,860
+DISS,South Norfolk,NORFOLK,Public order,2025,3540
+DISS,South Norfolk,NORFOLK,Robbery,2025,34
+DISS,South Norfolk,NORFOLK,Shoplifting,2025,3929
+DISS,South Norfolk,NORFOLK,Theft from the person,2025,217
+DISS,South Norfolk,NORFOLK,Vehicle crime,2025,1773
+DISS,South Norfolk,NORFOLK,Violence and sexual offences,2025,25992
+DISS,South Norfolk,NORFOLK,Anti-social behaviour,2026,2003
+DISS,South Norfolk,NORFOLK,Burglary,2026,1264
+DISS,South Norfolk,NORFOLK,Criminal damage and arson,2026,1997
+DISS,South Norfolk,NORFOLK,Drugs,2026,130
+DISS,South Norfolk,NORFOLK,Other crime,2026,257
+DISS,South Norfolk,NORFOLK,Other theft,2026,1428
+DISS,South Norfolk,NORFOLK,Possession of weapons,2026,153
+DISS,South Norfolk,NORFOLK,Public order,2026,1087
+DISS,South Norfolk,NORFOLK,Robbery,2026,83
+DISS,South Norfolk,NORFOLK,Shoplifting,2026,1535
+DISS,South Norfolk,NORFOLK,Theft from the person,2026,117
+DISS,South Norfolk,NORFOLK,Vehicle crime,2026,750
+DISS,South Norfolk,NORFOLK,Violence and sexual offences,2026,7577
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2023,3086
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2023,73
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Burglary,2023,631
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2023,1999
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Drugs,2023,678
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Other crime,2023,515
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Other theft,2023,1657
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2023,312
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Public order,2023,2036
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2023,443
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2023,71
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2023,456
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2023,8808
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2024,7804
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2024,120
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Burglary,2024,1398
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2024,3589
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Drugs,2024,977
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Other crime,2024,978
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Other theft,2024,2281
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2024,618
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Public order,2024,2292
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2024,1370
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2024,132
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2024,1250
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2024,14208
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2025,5405
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2025,222
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Burglary,2025,895
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2025,3091
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Drugs,2025,941
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Other crime,2025,1068
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Other theft,2025,2309
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2025,258
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Public order,2025,2095
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Robbery,2025,110
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2025,1745
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2025,141
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2025,1150
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2025,12304
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2026,1162
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2026,192
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Burglary,2026,522
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2026,787
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Drugs,2026,595
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Other crime,2026,271
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Other theft,2026,1085
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2026,52
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Public order,2026,510
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2026,870
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2026,30
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2026,161
+DOWNHAM MARKET,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2026,3849
+EASTON,South Norfolk,NORFOLK,Anti-social behaviour,2023,4
+EASTON,South Norfolk,NORFOLK,Burglary,2023,2
+EASTON,South Norfolk,NORFOLK,Criminal damage and arson,2023,1
+EASTON,South Norfolk,NORFOLK,Drugs,2023,3
+EASTON,South Norfolk,NORFOLK,Other crime,2023,22
+EASTON,South Norfolk,NORFOLK,Other theft,2023,5
+EASTON,South Norfolk,NORFOLK,Possession of weapons,2023,1
+EASTON,South Norfolk,NORFOLK,Public order,2023,1
+EASTON,South Norfolk,NORFOLK,Theft from the person,2023,1
+EASTON,South Norfolk,NORFOLK,Vehicle crime,2023,1
+EASTON,South Norfolk,NORFOLK,Violence and sexual offences,2023,24
+EASTON,South Norfolk,NORFOLK,Anti-social behaviour,2024,11
+EASTON,South Norfolk,NORFOLK,Burglary,2024,1
+EASTON,South Norfolk,NORFOLK,Criminal damage and arson,2024,5
+EASTON,South Norfolk,NORFOLK,Drugs,2024,2
+EASTON,South Norfolk,NORFOLK,Other crime,2024,1
+EASTON,South Norfolk,NORFOLK,Other theft,2024,7
+EASTON,South Norfolk,NORFOLK,Possession of weapons,2024,1
+EASTON,South Norfolk,NORFOLK,Public order,2024,5
+EASTON,South Norfolk,NORFOLK,Theft from the person,2024,1
+EASTON,South Norfolk,NORFOLK,Vehicle crime,2024,5
+EASTON,South Norfolk,NORFOLK,Violence and sexual offences,2024,48
+EASTON,South Norfolk,NORFOLK,Anti-social behaviour,2025,17
+EASTON,South Norfolk,NORFOLK,Burglary,2025,2
+EASTON,South Norfolk,NORFOLK,Criminal damage and arson,2025,10
+EASTON,South Norfolk,NORFOLK,Drugs,2025,4
+EASTON,South Norfolk,NORFOLK,Other crime,2025,5
+EASTON,South Norfolk,NORFOLK,Other theft,2025,11
+EASTON,South Norfolk,NORFOLK,Possession of weapons,2025,3
+EASTON,South Norfolk,NORFOLK,Public order,2025,6
+EASTON,South Norfolk,NORFOLK,Theft from the person,2025,1
+EASTON,South Norfolk,NORFOLK,Vehicle crime,2025,2
+EASTON,South Norfolk,NORFOLK,Violence and sexual offences,2025,74
+EASTON,South Norfolk,NORFOLK,Anti-social behaviour,2026,8
+EASTON,South Norfolk,NORFOLK,Burglary,2026,2
+EASTON,South Norfolk,NORFOLK,Criminal damage and arson,2026,4
+EASTON,South Norfolk,NORFOLK,Drugs,2026,1
+EASTON,South Norfolk,NORFOLK,Other crime,2026,2
+EASTON,South Norfolk,NORFOLK,Other theft,2026,6
+EASTON,South Norfolk,NORFOLK,Public order,2026,2
+EASTON,South Norfolk,NORFOLK,Violence and sexual offences,2026,25
+FAKENHAM,North Norfolk,NORFOLK,Anti-social behaviour,2023,3822
+FAKENHAM,North Norfolk,NORFOLK,Bicycle theft,2023,80
+FAKENHAM,North Norfolk,NORFOLK,Burglary,2023,791
+FAKENHAM,North Norfolk,NORFOLK,Criminal damage and arson,2023,2242
+FAKENHAM,North Norfolk,NORFOLK,Drugs,2023,635
+FAKENHAM,North Norfolk,NORFOLK,Other crime,2023,502
+FAKENHAM,North Norfolk,NORFOLK,Other theft,2023,2680
+FAKENHAM,North Norfolk,NORFOLK,Possession of weapons,2023,296
+FAKENHAM,North Norfolk,NORFOLK,Public order,2023,2140
+FAKENHAM,North Norfolk,NORFOLK,Shoplifting,2023,1230
+FAKENHAM,North Norfolk,NORFOLK,Theft from the person,2023,101
+FAKENHAM,North Norfolk,NORFOLK,Vehicle crime,2023,429
+FAKENHAM,North Norfolk,NORFOLK,Violence and sexual offences,2023,11560
+FAKENHAM,North Norfolk,NORFOLK,Anti-social behaviour,2024,5900
+FAKENHAM,North Norfolk,NORFOLK,Bicycle theft,2024,54
+FAKENHAM,North Norfolk,NORFOLK,Burglary,2024,1469
+FAKENHAM,North Norfolk,NORFOLK,Criminal damage and arson,2024,3404
+FAKENHAM,North Norfolk,NORFOLK,Drugs,2024,785
+FAKENHAM,North Norfolk,NORFOLK,Other crime,2024,733
+FAKENHAM,North Norfolk,NORFOLK,Other theft,2024,3228
+FAKENHAM,North Norfolk,NORFOLK,Possession of weapons,2024,235
+FAKENHAM,North Norfolk,NORFOLK,Public order,2024,3332
+FAKENHAM,North Norfolk,NORFOLK,Shoplifting,2024,5174
+FAKENHAM,North Norfolk,NORFOLK,Theft from the person,2024,207
+FAKENHAM,North Norfolk,NORFOLK,Vehicle crime,2024,877
+FAKENHAM,North Norfolk,NORFOLK,Violence and sexual offences,2024,15631
+FAKENHAM,North Norfolk,NORFOLK,Anti-social behaviour,2025,4774
+FAKENHAM,North Norfolk,NORFOLK,Bicycle theft,2025,75
+FAKENHAM,North Norfolk,NORFOLK,Burglary,2025,1606
+FAKENHAM,North Norfolk,NORFOLK,Criminal damage and arson,2025,3201
+FAKENHAM,North Norfolk,NORFOLK,Drugs,2025,739
+FAKENHAM,North Norfolk,NORFOLK,Other crime,2025,1267
+FAKENHAM,North Norfolk,NORFOLK,Other theft,2025,2806
+FAKENHAM,North Norfolk,NORFOLK,Possession of weapons,2025,223
+FAKENHAM,North Norfolk,NORFOLK,Public order,2025,2525
+FAKENHAM,North Norfolk,NORFOLK,Robbery,2025,75
+FAKENHAM,North Norfolk,NORFOLK,Shoplifting,2025,3723
+FAKENHAM,North Norfolk,NORFOLK,Theft from the person,2025,158
+FAKENHAM,North Norfolk,NORFOLK,Vehicle crime,2025,770
+FAKENHAM,North Norfolk,NORFOLK,Violence and sexual offences,2025,17920
+FAKENHAM,North Norfolk,NORFOLK,Anti-social behaviour,2026,1855
+FAKENHAM,North Norfolk,NORFOLK,Bicycle theft,2026,111
+FAKENHAM,North Norfolk,NORFOLK,Burglary,2026,460
+FAKENHAM,North Norfolk,NORFOLK,Criminal damage and arson,2026,1691
+FAKENHAM,North Norfolk,NORFOLK,Drugs,2026,730
+FAKENHAM,North Norfolk,NORFOLK,Other crime,2026,431
+FAKENHAM,North Norfolk,NORFOLK,Other theft,2026,1161
+FAKENHAM,North Norfolk,NORFOLK,Possession of weapons,2026,201
+FAKENHAM,North Norfolk,NORFOLK,Public order,2026,746
+FAKENHAM,North Norfolk,NORFOLK,Robbery,2026,133
+FAKENHAM,North Norfolk,NORFOLK,Shoplifting,2026,1291
+FAKENHAM,North Norfolk,NORFOLK,Theft from the person,2026,15
+FAKENHAM,North Norfolk,NORFOLK,Vehicle crime,2026,282
+FAKENHAM,North Norfolk,NORFOLK,Violence and sexual offences,2026,6209
+GORLESTON,Great Yarmouth,NORFOLK,Anti-social behaviour,2023,11
+GORLESTON,Great Yarmouth,NORFOLK,Burglary,2023,1
+GORLESTON,Great Yarmouth,NORFOLK,Criminal damage and arson,2023,5
+GORLESTON,Great Yarmouth,NORFOLK,Drugs,2023,2
+GORLESTON,Great Yarmouth,NORFOLK,Other theft,2023,6
+GORLESTON,Great Yarmouth,NORFOLK,Possession of weapons,2023,1
+GORLESTON,Great Yarmouth,NORFOLK,Public order,2023,7
+GORLESTON,Great Yarmouth,NORFOLK,Robbery,2023,1
+GORLESTON,Great Yarmouth,NORFOLK,Vehicle crime,2023,2
+GORLESTON,Great Yarmouth,NORFOLK,Violence and sexual offences,2023,45
+GORLESTON,Great Yarmouth,NORFOLK,Anti-social behaviour,2024,19
+GORLESTON,Great Yarmouth,NORFOLK,Burglary,2024,1
+GORLESTON,Great Yarmouth,NORFOLK,Criminal damage and arson,2024,7
+GORLESTON,Great Yarmouth,NORFOLK,Drugs,2024,3
+GORLESTON,Great Yarmouth,NORFOLK,Other crime,2024,5
+GORLESTON,Great Yarmouth,NORFOLK,Other theft,2024,6
+GORLESTON,Great Yarmouth,NORFOLK,Possession of weapons,2024,1
+GORLESTON,Great Yarmouth,NORFOLK,Public order,2024,8
+GORLESTON,Great Yarmouth,NORFOLK,Vehicle crime,2024,4
+GORLESTON,Great Yarmouth,NORFOLK,Violence and sexual offences,2024,57
+GORLESTON,Great Yarmouth,NORFOLK,Anti-social behaviour,2025,19
+GORLESTON,Great Yarmouth,NORFOLK,Burglary,2025,1
+GORLESTON,Great Yarmouth,NORFOLK,Criminal damage and arson,2025,20
+GORLESTON,Great Yarmouth,NORFOLK,Drugs,2025,1
+GORLESTON,Great Yarmouth,NORFOLK,Other crime,2025,6
+GORLESTON,Great Yarmouth,NORFOLK,Other theft,2025,10
+GORLESTON,Great Yarmouth,NORFOLK,Possession of weapons,2025,2
+GORLESTON,Great Yarmouth,NORFOLK,Public order,2025,12
+GORLESTON,Great Yarmouth,NORFOLK,Vehicle crime,2025,3
+GORLESTON,Great Yarmouth,NORFOLK,Violence and sexual offences,2025,45
+GORLESTON,Great Yarmouth,NORFOLK,Anti-social behaviour,2026,8
+GORLESTON,Great Yarmouth,NORFOLK,Bicycle theft,2026,1
+GORLESTON,Great Yarmouth,NORFOLK,Burglary,2026,10
+GORLESTON,Great Yarmouth,NORFOLK,Criminal damage and arson,2026,10
+GORLESTON,Great Yarmouth,NORFOLK,Drugs,2026,1
+GORLESTON,Great Yarmouth,NORFOLK,Other crime,2026,4
+GORLESTON,Great Yarmouth,NORFOLK,Other theft,2026,3
+GORLESTON,Great Yarmouth,NORFOLK,Public order,2026,3
+GORLESTON,Great Yarmouth,NORFOLK,Vehicle crime,2026,6
+GORLESTON,Great Yarmouth,NORFOLK,Violence and sexual offences,2026,21
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Anti-social behaviour,2023,44547
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Bicycle theft,2023,2118
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Burglary,2023,7121
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Criminal damage and arson,2023,24201
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Drugs,2023,6001
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Other crime,2023,6003
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Other theft,2023,18458
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Possession of weapons,2023,3412
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Public order,2023,19116
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Robbery,2023,1451
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Shoplifting,2023,17036
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Theft from the person,2023,2165
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Vehicle crime,2023,6082
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Violence and sexual offences,2023,125022
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Anti-social behaviour,2024,63161
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Bicycle theft,2024,3634
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Burglary,2024,11191
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Criminal damage and arson,2024,41168
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Drugs,2024,11847
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Other crime,2024,9462
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Other theft,2024,24927
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Possession of weapons,2024,5546
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Public order,2024,30832
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Robbery,2024,1848
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Shoplifting,2024,27416
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Theft from the person,2024,3273
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Vehicle crime,2024,8348
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Violence and sexual offences,2024,183391
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Anti-social behaviour,2025,55664
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Bicycle theft,2025,3379
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Burglary,2025,12502
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Criminal damage and arson,2025,39146
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Drugs,2025,12504
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Other crime,2025,9735
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Other theft,2025,28406
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Possession of weapons,2025,5284
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Public order,2025,28463
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Robbery,2025,3444
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Shoplifting,2025,27811
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Theft from the person,2025,3485
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Vehicle crime,2025,12055
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Violence and sexual offences,2025,178790
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Anti-social behaviour,2026,18327
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Bicycle theft,2026,795
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Burglary,2026,3833
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Criminal damage and arson,2026,11584
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Drugs,2026,3358
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Other crime,2026,2537
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Other theft,2026,8687
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Possession of weapons,2026,1842
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Public order,2026,9301
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Robbery,2026,1142
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Shoplifting,2026,8250
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Theft from the person,2026,834
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Vehicle crime,2026,2698
+GREAT YARMOUTH,Great Yarmouth,NORFOLK,Violence and sexual offences,2026,54192
+HARLESTON,South Norfolk,NORFOLK,Anti-social behaviour,2023,2937
+HARLESTON,South Norfolk,NORFOLK,Burglary,2023,360
+HARLESTON,South Norfolk,NORFOLK,Criminal damage and arson,2023,1635
+HARLESTON,South Norfolk,NORFOLK,Drugs,2023,128
+HARLESTON,South Norfolk,NORFOLK,Other crime,2023,389
+HARLESTON,South Norfolk,NORFOLK,Other theft,2023,789
+HARLESTON,South Norfolk,NORFOLK,Possession of weapons,2023,183
+HARLESTON,South Norfolk,NORFOLK,Public order,2023,1398
+HARLESTON,South Norfolk,NORFOLK,Shoplifting,2023,352
+HARLESTON,South Norfolk,NORFOLK,Theft from the person,2023,40
+HARLESTON,South Norfolk,NORFOLK,Vehicle crime,2023,290
+HARLESTON,South Norfolk,NORFOLK,Violence and sexual offences,2023,5847
+HARLESTON,South Norfolk,NORFOLK,Anti-social behaviour,2024,2325
+HARLESTON,South Norfolk,NORFOLK,Burglary,2024,659
+HARLESTON,South Norfolk,NORFOLK,Criminal damage and arson,2024,1574
+HARLESTON,South Norfolk,NORFOLK,Drugs,2024,318
+HARLESTON,South Norfolk,NORFOLK,Other crime,2024,504
+HARLESTON,South Norfolk,NORFOLK,Other theft,2024,1015
+HARLESTON,South Norfolk,NORFOLK,Possession of weapons,2024,144
+HARLESTON,South Norfolk,NORFOLK,Public order,2024,891
+HARLESTON,South Norfolk,NORFOLK,Robbery,2024,55
+HARLESTON,South Norfolk,NORFOLK,Shoplifting,2024,146
+HARLESTON,South Norfolk,NORFOLK,Vehicle crime,2024,367
+HARLESTON,South Norfolk,NORFOLK,Violence and sexual offences,2024,8700
+HARLESTON,South Norfolk,NORFOLK,Anti-social behaviour,2025,2125
+HARLESTON,South Norfolk,NORFOLK,Bicycle theft,2025,33
+HARLESTON,South Norfolk,NORFOLK,Burglary,2025,947
+HARLESTON,South Norfolk,NORFOLK,Criminal damage and arson,2025,1393
+HARLESTON,South Norfolk,NORFOLK,Drugs,2025,167
+HARLESTON,South Norfolk,NORFOLK,Other crime,2025,599
+HARLESTON,South Norfolk,NORFOLK,Other theft,2025,1004
+HARLESTON,South Norfolk,NORFOLK,Possession of weapons,2025,171
+HARLESTON,South Norfolk,NORFOLK,Public order,2025,722
+HARLESTON,South Norfolk,NORFOLK,Robbery,2025,80
+HARLESTON,South Norfolk,NORFOLK,Shoplifting,2025,396
+HARLESTON,South Norfolk,NORFOLK,Theft from the person,2025,12
+HARLESTON,South Norfolk,NORFOLK,Vehicle crime,2025,583
+HARLESTON,South Norfolk,NORFOLK,Violence and sexual offences,2025,6987
+HARLESTON,South Norfolk,NORFOLK,Anti-social behaviour,2026,911
+HARLESTON,South Norfolk,NORFOLK,Burglary,2026,310
+HARLESTON,South Norfolk,NORFOLK,Criminal damage and arson,2026,908
+HARLESTON,South Norfolk,NORFOLK,Drugs,2026,175
+HARLESTON,South Norfolk,NORFOLK,Other crime,2026,104
+HARLESTON,South Norfolk,NORFOLK,Other theft,2026,268
+HARLESTON,South Norfolk,NORFOLK,Possession of weapons,2026,9
+HARLESTON,South Norfolk,NORFOLK,Public order,2026,486
+HARLESTON,South Norfolk,NORFOLK,Shoplifting,2026,33
+HARLESTON,South Norfolk,NORFOLK,Vehicle crime,2026,350
+HARLESTON,South Norfolk,NORFOLK,Violence and sexual offences,2026,3345
+HECKINGHAM,South Norfolk,NORFOLK,Anti-social behaviour,2023,1
+HECKINGHAM,South Norfolk,NORFOLK,Burglary,2023,1
+HECKINGHAM,South Norfolk,NORFOLK,Criminal damage and arson,2023,9
+HECKINGHAM,South Norfolk,NORFOLK,Other theft,2023,8
+HECKINGHAM,South Norfolk,NORFOLK,Public order,2023,4
+HECKINGHAM,South Norfolk,NORFOLK,Shoplifting,2023,2
+HECKINGHAM,South Norfolk,NORFOLK,Vehicle crime,2023,1
+HECKINGHAM,South Norfolk,NORFOLK,Violence and sexual offences,2023,35
+HECKINGHAM,South Norfolk,NORFOLK,Burglary,2024,8
+HECKINGHAM,South Norfolk,NORFOLK,Criminal damage and arson,2024,7
+HECKINGHAM,South Norfolk,NORFOLK,Other crime,2024,1
+HECKINGHAM,South Norfolk,NORFOLK,Other theft,2024,7
+HECKINGHAM,South Norfolk,NORFOLK,Possession of weapons,2024,1
+HECKINGHAM,South Norfolk,NORFOLK,Public order,2024,4
+HECKINGHAM,South Norfolk,NORFOLK,Shoplifting,2024,1
+HECKINGHAM,South Norfolk,NORFOLK,Vehicle crime,2024,5
+HECKINGHAM,South Norfolk,NORFOLK,Violence and sexual offences,2024,25
+HECKINGHAM,South Norfolk,NORFOLK,Anti-social behaviour,2025,1
+HECKINGHAM,South Norfolk,NORFOLK,Burglary,2025,6
+HECKINGHAM,South Norfolk,NORFOLK,Criminal damage and arson,2025,3
+HECKINGHAM,South Norfolk,NORFOLK,Other crime,2025,1
+HECKINGHAM,South Norfolk,NORFOLK,Other theft,2025,7
+HECKINGHAM,South Norfolk,NORFOLK,Possession of weapons,2025,1
+HECKINGHAM,South Norfolk,NORFOLK,Public order,2025,1
+HECKINGHAM,South Norfolk,NORFOLK,Robbery,2025,1
+HECKINGHAM,South Norfolk,NORFOLK,Shoplifting,2025,1
+HECKINGHAM,South Norfolk,NORFOLK,Vehicle crime,2025,3
+HECKINGHAM,South Norfolk,NORFOLK,Violence and sexual offences,2025,43
+HECKINGHAM,South Norfolk,NORFOLK,Burglary,2026,1
+HECKINGHAM,South Norfolk,NORFOLK,Criminal damage and arson,2026,4
+HECKINGHAM,South Norfolk,NORFOLK,Other theft,2026,1
+HECKINGHAM,South Norfolk,NORFOLK,Violence and sexual offences,2026,23
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2023,2
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Burglary,2023,5
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2023,3
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Drugs,2023,3
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Other crime,2023,2
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Other theft,2023,4
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2023,1
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Public order,2023,3
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2023,1
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2023,5
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2023,35
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2024,4
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Burglary,2024,4
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2024,7
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Other crime,2024,5
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Other theft,2024,5
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2024,2
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Public order,2024,2
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2024,1
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2024,29
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2025,10
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2025,1
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Burglary,2025,3
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2025,10
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Other theft,2025,3
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2025,1
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Public order,2025,1
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2025,1
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2025,24
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2026,4
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Burglary,2026,6
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Drugs,2026,1
+HOCKWOLD CUM WILTON,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2026,16
+HOLT,North Norfolk,NORFOLK,Anti-social behaviour,2023,3777
+HOLT,North Norfolk,NORFOLK,Bicycle theft,2023,80
+HOLT,North Norfolk,NORFOLK,Burglary,2023,856
+HOLT,North Norfolk,NORFOLK,Criminal damage and arson,2023,2307
+HOLT,North Norfolk,NORFOLK,Drugs,2023,674
+HOLT,North Norfolk,NORFOLK,Other crime,2023,560
+HOLT,North Norfolk,NORFOLK,Other theft,2023,3300
+HOLT,North Norfolk,NORFOLK,Possession of weapons,2023,182
+HOLT,North Norfolk,NORFOLK,Public order,2023,1509
+HOLT,North Norfolk,NORFOLK,Robbery,2023,132
+HOLT,North Norfolk,NORFOLK,Shoplifting,2023,370
+HOLT,North Norfolk,NORFOLK,Theft from the person,2023,77
+HOLT,North Norfolk,NORFOLK,Vehicle crime,2023,229
+HOLT,North Norfolk,NORFOLK,Violence and sexual offences,2023,6927
+HOLT,North Norfolk,NORFOLK,Anti-social behaviour,2024,5161
+HOLT,North Norfolk,NORFOLK,Bicycle theft,2024,66
+HOLT,North Norfolk,NORFOLK,Burglary,2024,1114
+HOLT,North Norfolk,NORFOLK,Criminal damage and arson,2024,4834
+HOLT,North Norfolk,NORFOLK,Drugs,2024,220
+HOLT,North Norfolk,NORFOLK,Other crime,2024,967
+HOLT,North Norfolk,NORFOLK,Other theft,2024,3665
+HOLT,North Norfolk,NORFOLK,Possession of weapons,2024,486
+HOLT,North Norfolk,NORFOLK,Public order,2024,1933
+HOLT,North Norfolk,NORFOLK,Shoplifting,2024,971
+HOLT,North Norfolk,NORFOLK,Theft from the person,2024,185
+HOLT,North Norfolk,NORFOLK,Vehicle crime,2024,478
+HOLT,North Norfolk,NORFOLK,Violence and sexual offences,2024,13084
+HOLT,North Norfolk,NORFOLK,Anti-social behaviour,2025,5292
+HOLT,North Norfolk,NORFOLK,Bicycle theft,2025,74
+HOLT,North Norfolk,NORFOLK,Burglary,2025,1215
+HOLT,North Norfolk,NORFOLK,Criminal damage and arson,2025,2880
+HOLT,North Norfolk,NORFOLK,Drugs,2025,471
+HOLT,North Norfolk,NORFOLK,Other crime,2025,937
+HOLT,North Norfolk,NORFOLK,Other theft,2025,4224
+HOLT,North Norfolk,NORFOLK,Possession of weapons,2025,610
+HOLT,North Norfolk,NORFOLK,Public order,2025,1872
+HOLT,North Norfolk,NORFOLK,Robbery,2025,376
+HOLT,North Norfolk,NORFOLK,Shoplifting,2025,1036
+HOLT,North Norfolk,NORFOLK,Theft from the person,2025,24
+HOLT,North Norfolk,NORFOLK,Vehicle crime,2025,659
+HOLT,North Norfolk,NORFOLK,Violence and sexual offences,2025,13522
+HOLT,North Norfolk,NORFOLK,Anti-social behaviour,2026,3799
+HOLT,North Norfolk,NORFOLK,Burglary,2026,300
+HOLT,North Norfolk,NORFOLK,Criminal damage and arson,2026,1914
+HOLT,North Norfolk,NORFOLK,Drugs,2026,68
+HOLT,North Norfolk,NORFOLK,Other crime,2026,81
+HOLT,North Norfolk,NORFOLK,Other theft,2026,712
+HOLT,North Norfolk,NORFOLK,Possession of weapons,2026,118
+HOLT,North Norfolk,NORFOLK,Public order,2026,956
+HOLT,North Norfolk,NORFOLK,Shoplifting,2026,518
+HOLT,North Norfolk,NORFOLK,Vehicle crime,2026,173
+HOLT,North Norfolk,NORFOLK,Violence and sexual offences,2026,4250
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2023,1858
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2023,47
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Burglary,2023,459
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2023,2093
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Drugs,2023,725
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Other crime,2023,305
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Other theft,2023,1243
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2023,167
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Public order,2023,1424
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Robbery,2023,47
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2023,769
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2023,133
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2023,5297
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2024,2380
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2024,14
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Burglary,2024,695
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2024,1098
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Drugs,2024,401
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Other crime,2024,571
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Other theft,2024,1343
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2024,122
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Public order,2024,1959
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Robbery,2024,39
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2024,880
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2024,47
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2024,444
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2024,7487
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2025,1943
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Burglary,2025,1109
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2025,1826
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Drugs,2025,227
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Other crime,2025,821
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Other theft,2025,1563
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2025,100
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Public order,2025,997
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2025,564
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2025,61
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2025,14
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2025,8073
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2026,520
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Burglary,2026,229
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2026,477
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Drugs,2026,133
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Other crime,2026,47
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Other theft,2026,553
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2026,133
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Public order,2026,467
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Robbery,2026,108
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2026,159
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2026,47
+HUNSTANTON,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2026,1657
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2023,23739
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2023,1855
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Burglary,2023,5525
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2023,19903
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Drugs,2023,6333
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Other crime,2023,4116
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Other theft,2023,13267
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2023,2780
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Public order,2023,15475
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Robbery,2023,613
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2023,15229
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2023,1359
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2023,2468
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2023,84592
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2024,32669
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2024,3449
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Burglary,2024,9304
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2024,26620
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Drugs,2024,11943
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Other crime,2024,8678
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Other theft,2024,16844
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2024,3852
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Public order,2024,20106
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Robbery,2024,540
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2024,23242
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2024,1445
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2024,5876
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2024,118009
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2025,33574
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2025,3169
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Burglary,2025,6847
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2025,23960
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Drugs,2025,8708
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Other crime,2025,6920
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Other theft,2025,16999
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2025,3496
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Public order,2025,21334
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Robbery,2025,1057
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2025,21325
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2025,1466
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2025,5679
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2025,120443
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2026,9544
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2026,923
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Burglary,2026,1988
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2026,7985
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Drugs,2026,3796
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Other crime,2026,2567
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Other theft,2026,5772
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2026,1046
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Public order,2026,5702
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Robbery,2026,320
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2026,7348
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2026,542
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2026,2243
+KING'S LYNN,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2026,38818
+LINGWOOD,Broadland,NORFOLK,Anti-social behaviour,2023,2
+LINGWOOD,Broadland,NORFOLK,Burglary,2023,1
+LINGWOOD,Broadland,NORFOLK,Criminal damage and arson,2023,6
+LINGWOOD,Broadland,NORFOLK,Other theft,2023,3
+LINGWOOD,Broadland,NORFOLK,Vehicle crime,2023,1
+LINGWOOD,Broadland,NORFOLK,Violence and sexual offences,2023,14
+LINGWOOD,Broadland,NORFOLK,Anti-social behaviour,2024,5
+LINGWOOD,Broadland,NORFOLK,Burglary,2024,4
+LINGWOOD,Broadland,NORFOLK,Criminal damage and arson,2024,6
+LINGWOOD,Broadland,NORFOLK,Drugs,2024,1
+LINGWOOD,Broadland,NORFOLK,Other theft,2024,2
+LINGWOOD,Broadland,NORFOLK,Public order,2024,2
+LINGWOOD,Broadland,NORFOLK,Vehicle crime,2024,1
+LINGWOOD,Broadland,NORFOLK,Violence and sexual offences,2024,24
+LINGWOOD,Broadland,NORFOLK,Anti-social behaviour,2025,7
+LINGWOOD,Broadland,NORFOLK,Burglary,2025,3
+LINGWOOD,Broadland,NORFOLK,Criminal damage and arson,2025,4
+LINGWOOD,Broadland,NORFOLK,Other crime,2025,1
+LINGWOOD,Broadland,NORFOLK,Other theft,2025,5
+LINGWOOD,Broadland,NORFOLK,Possession of weapons,2025,2
+LINGWOOD,Broadland,NORFOLK,Public order,2025,4
+LINGWOOD,Broadland,NORFOLK,Theft from the person,2025,1
+LINGWOOD,Broadland,NORFOLK,Vehicle crime,2025,1
+LINGWOOD,Broadland,NORFOLK,Violence and sexual offences,2025,21
+LINGWOOD,Broadland,NORFOLK,Anti-social behaviour,2026,4
+LINGWOOD,Broadland,NORFOLK,Criminal damage and arson,2026,2
+LINGWOOD,Broadland,NORFOLK,Other crime,2026,1
+LINGWOOD,Broadland,NORFOLK,Other theft,2026,1
+LINGWOOD,Broadland,NORFOLK,Public order,2026,2
+LINGWOOD,Broadland,NORFOLK,Violence and sexual offences,2026,9
+MAIN OFFICE,South Norfolk,NORFOLK,Burglary,2023,3
+MAIN OFFICE,South Norfolk,NORFOLK,Criminal damage and arson,2023,1
+MAIN OFFICE,South Norfolk,NORFOLK,Drugs,2023,1
+MAIN OFFICE,South Norfolk,NORFOLK,Other crime,2023,1
+MAIN OFFICE,South Norfolk,NORFOLK,Other theft,2023,2
+MAIN OFFICE,South Norfolk,NORFOLK,Violence and sexual offences,2023,9
+MAIN OFFICE,South Norfolk,NORFOLK,Anti-social behaviour,2024,2
+MAIN OFFICE,South Norfolk,NORFOLK,Burglary,2024,6
+MAIN OFFICE,South Norfolk,NORFOLK,Criminal damage and arson,2024,3
+MAIN OFFICE,South Norfolk,NORFOLK,Other crime,2024,3
+MAIN OFFICE,South Norfolk,NORFOLK,Other theft,2024,6
+MAIN OFFICE,South Norfolk,NORFOLK,Shoplifting,2024,2
+MAIN OFFICE,South Norfolk,NORFOLK,Vehicle crime,2024,1
+MAIN OFFICE,South Norfolk,NORFOLK,Violence and sexual offences,2024,15
+MAIN OFFICE,South Norfolk,NORFOLK,Anti-social behaviour,2025,2
+MAIN OFFICE,South Norfolk,NORFOLK,Burglary,2025,5
+MAIN OFFICE,South Norfolk,NORFOLK,Criminal damage and arson,2025,3
+MAIN OFFICE,South Norfolk,NORFOLK,Other crime,2025,3
+MAIN OFFICE,South Norfolk,NORFOLK,Other theft,2025,3
+MAIN OFFICE,South Norfolk,NORFOLK,Vehicle crime,2025,2
+MAIN OFFICE,South Norfolk,NORFOLK,Violence and sexual offences,2025,7
+MAIN OFFICE,South Norfolk,NORFOLK,Criminal damage and arson,2026,2
+MAIN OFFICE,South Norfolk,NORFOLK,Drugs,2026,1
+MAIN OFFICE,South Norfolk,NORFOLK,Other crime,2026,1
+MAIN OFFICE,South Norfolk,NORFOLK,Other theft,2026,3
+MAIN OFFICE,South Norfolk,NORFOLK,Possession of weapons,2026,1
+MAIN OFFICE,South Norfolk,NORFOLK,Public order,2026,1
+MAIN OFFICE,South Norfolk,NORFOLK,Violence and sexual offences,2026,1
+MELTON CONSTABLE,North Norfolk,NORFOLK,Anti-social behaviour,2023,1005
+MELTON CONSTABLE,North Norfolk,NORFOLK,Bicycle theft,2023,58
+MELTON CONSTABLE,North Norfolk,NORFOLK,Burglary,2023,346
+MELTON CONSTABLE,North Norfolk,NORFOLK,Criminal damage and arson,2023,807
+MELTON CONSTABLE,North Norfolk,NORFOLK,Drugs,2023,114
+MELTON CONSTABLE,North Norfolk,NORFOLK,Other crime,2023,182
+MELTON CONSTABLE,North Norfolk,NORFOLK,Other theft,2023,882
+MELTON CONSTABLE,North Norfolk,NORFOLK,Possession of weapons,2023,54
+MELTON CONSTABLE,North Norfolk,NORFOLK,Public order,2023,644
+MELTON CONSTABLE,North Norfolk,NORFOLK,Shoplifting,2023,58
+MELTON CONSTABLE,North Norfolk,NORFOLK,Theft from the person,2023,75
+MELTON CONSTABLE,North Norfolk,NORFOLK,Vehicle crime,2023,271
+MELTON CONSTABLE,North Norfolk,NORFOLK,Violence and sexual offences,2023,3473
+MELTON CONSTABLE,North Norfolk,NORFOLK,Anti-social behaviour,2024,1834
+MELTON CONSTABLE,North Norfolk,NORFOLK,Bicycle theft,2024,5
+MELTON CONSTABLE,North Norfolk,NORFOLK,Burglary,2024,591
+MELTON CONSTABLE,North Norfolk,NORFOLK,Criminal damage and arson,2024,1665
+MELTON CONSTABLE,North Norfolk,NORFOLK,Drugs,2024,58
+MELTON CONSTABLE,North Norfolk,NORFOLK,Other crime,2024,512
+MELTON CONSTABLE,North Norfolk,NORFOLK,Other theft,2024,1066
+MELTON CONSTABLE,North Norfolk,NORFOLK,Possession of weapons,2024,73
+MELTON CONSTABLE,North Norfolk,NORFOLK,Public order,2024,903
+MELTON CONSTABLE,North Norfolk,NORFOLK,Shoplifting,2024,17
+MELTON CONSTABLE,North Norfolk,NORFOLK,Theft from the person,2024,32
+MELTON CONSTABLE,North Norfolk,NORFOLK,Vehicle crime,2024,37
+MELTON CONSTABLE,North Norfolk,NORFOLK,Violence and sexual offences,2024,4681
+MELTON CONSTABLE,North Norfolk,NORFOLK,Anti-social behaviour,2025,1108
+MELTON CONSTABLE,North Norfolk,NORFOLK,Burglary,2025,188
+MELTON CONSTABLE,North Norfolk,NORFOLK,Criminal damage and arson,2025,1427
+MELTON CONSTABLE,North Norfolk,NORFOLK,Drugs,2025,155
+MELTON CONSTABLE,North Norfolk,NORFOLK,Other crime,2025,514
+MELTON CONSTABLE,North Norfolk,NORFOLK,Other theft,2025,1179
+MELTON CONSTABLE,North Norfolk,NORFOLK,Possession of weapons,2025,93
+MELTON CONSTABLE,North Norfolk,NORFOLK,Public order,2025,407
+MELTON CONSTABLE,North Norfolk,NORFOLK,Robbery,2025,34
+MELTON CONSTABLE,North Norfolk,NORFOLK,Vehicle crime,2025,71
+MELTON CONSTABLE,North Norfolk,NORFOLK,Violence and sexual offences,2025,5451
+MELTON CONSTABLE,North Norfolk,NORFOLK,Anti-social behaviour,2026,490
+MELTON CONSTABLE,North Norfolk,NORFOLK,Burglary,2026,92
+MELTON CONSTABLE,North Norfolk,NORFOLK,Criminal damage and arson,2026,355
+MELTON CONSTABLE,North Norfolk,NORFOLK,Drugs,2026,108
+MELTON CONSTABLE,North Norfolk,NORFOLK,Other crime,2026,214
+MELTON CONSTABLE,North Norfolk,NORFOLK,Other theft,2026,153
+MELTON CONSTABLE,North Norfolk,NORFOLK,Possession of weapons,2026,71
+MELTON CONSTABLE,North Norfolk,NORFOLK,Public order,2026,466
+MELTON CONSTABLE,North Norfolk,NORFOLK,Violence and sexual offences,2026,1515
+NORFOLK,Breckland,NORFOLK,Anti-social behaviour,2023,27
+NORFOLK,Breckland,NORFOLK,Bicycle theft,2023,4
+NORFOLK,Breckland,NORFOLK,Burglary,2023,11
+NORFOLK,Breckland,NORFOLK,Criminal damage and arson,2023,27
+NORFOLK,Breckland,NORFOLK,Drugs,2023,4
+NORFOLK,Breckland,NORFOLK,Other crime,2023,7
+NORFOLK,Breckland,NORFOLK,Other theft,2023,25
+NORFOLK,Breckland,NORFOLK,Possession of weapons,2023,3
+NORFOLK,Breckland,NORFOLK,Public order,2023,21
+NORFOLK,Breckland,NORFOLK,Robbery,2023,1
+NORFOLK,Breckland,NORFOLK,Shoplifting,2023,37
+NORFOLK,Breckland,NORFOLK,Theft from the person,2023,2
+NORFOLK,Breckland,NORFOLK,Vehicle crime,2023,7
+NORFOLK,Breckland,NORFOLK,Violence and sexual offences,2023,76
+NORFOLK,Breckland,NORFOLK,Anti-social behaviour,2024,55
+NORFOLK,Breckland,NORFOLK,Burglary,2024,16
+NORFOLK,Breckland,NORFOLK,Criminal damage and arson,2024,32
+NORFOLK,Breckland,NORFOLK,Drugs,2024,3
+NORFOLK,Breckland,NORFOLK,Other crime,2024,11
+NORFOLK,Breckland,NORFOLK,Other theft,2024,29
+NORFOLK,Breckland,NORFOLK,Possession of weapons,2024,2
+NORFOLK,Breckland,NORFOLK,Public order,2024,32
+NORFOLK,Breckland,NORFOLK,Robbery,2024,2
+NORFOLK,Breckland,NORFOLK,Shoplifting,2024,67
+NORFOLK,Breckland,NORFOLK,Theft from the person,2024,2
+NORFOLK,Breckland,NORFOLK,Vehicle crime,2024,7
+NORFOLK,Breckland,NORFOLK,Violence and sexual offences,2024,128
+NORFOLK,Breckland,NORFOLK,Anti-social behaviour,2025,39
+NORFOLK,Breckland,NORFOLK,Bicycle theft,2025,8
+NORFOLK,Breckland,NORFOLK,Burglary,2025,14
+NORFOLK,Breckland,NORFOLK,Criminal damage and arson,2025,29
+NORFOLK,Breckland,NORFOLK,Drugs,2025,1
+NORFOLK,Breckland,NORFOLK,Other crime,2025,10
+NORFOLK,Breckland,NORFOLK,Other theft,2025,23
+NORFOLK,Breckland,NORFOLK,Possession of weapons,2025,4
+NORFOLK,Breckland,NORFOLK,Public order,2025,28
+NORFOLK,Breckland,NORFOLK,Robbery,2025,1
+NORFOLK,Breckland,NORFOLK,Shoplifting,2025,100
+NORFOLK,Breckland,NORFOLK,Theft from the person,2025,1
+NORFOLK,Breckland,NORFOLK,Vehicle crime,2025,11
+NORFOLK,Breckland,NORFOLK,Violence and sexual offences,2025,130
+NORFOLK,Breckland,NORFOLK,Anti-social behaviour,2026,16
+NORFOLK,Breckland,NORFOLK,Burglary,2026,2
+NORFOLK,Breckland,NORFOLK,Criminal damage and arson,2026,7
+NORFOLK,Breckland,NORFOLK,Drugs,2026,1
+NORFOLK,Breckland,NORFOLK,Other crime,2026,1
+NORFOLK,Breckland,NORFOLK,Other theft,2026,9
+NORFOLK,Breckland,NORFOLK,Possession of weapons,2026,2
+NORFOLK,Breckland,NORFOLK,Public order,2026,11
+NORFOLK,Breckland,NORFOLK,Robbery,2026,1
+NORFOLK,Breckland,NORFOLK,Shoplifting,2026,18
+NORFOLK,Breckland,NORFOLK,Theft from the person,2026,1
+NORFOLK,Breckland,NORFOLK,Vehicle crime,2026,2
+NORFOLK,Breckland,NORFOLK,Violence and sexual offences,2026,38
+NORTH WALSHAM,North Norfolk,NORFOLK,Anti-social behaviour,2023,3868
+NORTH WALSHAM,North Norfolk,NORFOLK,Bicycle theft,2023,42
+NORTH WALSHAM,North Norfolk,NORFOLK,Burglary,2023,366
+NORTH WALSHAM,North Norfolk,NORFOLK,Criminal damage and arson,2023,2401
+NORTH WALSHAM,North Norfolk,NORFOLK,Drugs,2023,284
+NORTH WALSHAM,North Norfolk,NORFOLK,Other crime,2023,624
+NORTH WALSHAM,North Norfolk,NORFOLK,Other theft,2023,1168
+NORTH WALSHAM,North Norfolk,NORFOLK,Possession of weapons,2023,284
+NORTH WALSHAM,North Norfolk,NORFOLK,Public order,2023,2204
+NORTH WALSHAM,North Norfolk,NORFOLK,Shoplifting,2023,580
+NORTH WALSHAM,North Norfolk,NORFOLK,Theft from the person,2023,30
+NORTH WALSHAM,North Norfolk,NORFOLK,Vehicle crime,2023,237
+NORTH WALSHAM,North Norfolk,NORFOLK,Violence and sexual offences,2023,12808
+NORTH WALSHAM,North Norfolk,NORFOLK,Anti-social behaviour,2024,4835
+NORTH WALSHAM,North Norfolk,NORFOLK,Bicycle theft,2024,85
+NORTH WALSHAM,North Norfolk,NORFOLK,Burglary,2024,793
+NORTH WALSHAM,North Norfolk,NORFOLK,Criminal damage and arson,2024,3520
+NORTH WALSHAM,North Norfolk,NORFOLK,Drugs,2024,534
+NORTH WALSHAM,North Norfolk,NORFOLK,Other crime,2024,1144
+NORTH WALSHAM,North Norfolk,NORFOLK,Other theft,2024,1264
+NORTH WALSHAM,North Norfolk,NORFOLK,Possession of weapons,2024,207
+NORTH WALSHAM,North Norfolk,NORFOLK,Public order,2024,3670
+NORTH WALSHAM,North Norfolk,NORFOLK,Robbery,2024,299
+NORTH WALSHAM,North Norfolk,NORFOLK,Shoplifting,2024,1400
+NORTH WALSHAM,North Norfolk,NORFOLK,Theft from the person,2024,186
+NORTH WALSHAM,North Norfolk,NORFOLK,Vehicle crime,2024,479
+NORTH WALSHAM,North Norfolk,NORFOLK,Violence and sexual offences,2024,14326
+NORTH WALSHAM,North Norfolk,NORFOLK,Anti-social behaviour,2025,4128
+NORTH WALSHAM,North Norfolk,NORFOLK,Bicycle theft,2025,86
+NORTH WALSHAM,North Norfolk,NORFOLK,Burglary,2025,838
+NORTH WALSHAM,North Norfolk,NORFOLK,Criminal damage and arson,2025,2824
+NORTH WALSHAM,North Norfolk,NORFOLK,Drugs,2025,681
+NORTH WALSHAM,North Norfolk,NORFOLK,Other crime,2025,704
+NORTH WALSHAM,North Norfolk,NORFOLK,Other theft,2025,1903
+NORTH WALSHAM,North Norfolk,NORFOLK,Possession of weapons,2025,447
+NORTH WALSHAM,North Norfolk,NORFOLK,Public order,2025,2483
+NORTH WALSHAM,North Norfolk,NORFOLK,Robbery,2025,203
+NORTH WALSHAM,North Norfolk,NORFOLK,Shoplifting,2025,1771
+NORTH WALSHAM,North Norfolk,NORFOLK,Theft from the person,2025,205
+NORTH WALSHAM,North Norfolk,NORFOLK,Vehicle crime,2025,369
+NORTH WALSHAM,North Norfolk,NORFOLK,Violence and sexual offences,2025,15970
+NORTH WALSHAM,North Norfolk,NORFOLK,Anti-social behaviour,2026,1303
+NORTH WALSHAM,North Norfolk,NORFOLK,Burglary,2026,240
+NORTH WALSHAM,North Norfolk,NORFOLK,Criminal damage and arson,2026,863
+NORTH WALSHAM,North Norfolk,NORFOLK,Drugs,2026,160
+NORTH WALSHAM,North Norfolk,NORFOLK,Other crime,2026,136
+NORTH WALSHAM,North Norfolk,NORFOLK,Other theft,2026,719
+NORTH WALSHAM,North Norfolk,NORFOLK,Possession of weapons,2026,133
+NORTH WALSHAM,North Norfolk,NORFOLK,Public order,2026,709
+NORTH WALSHAM,North Norfolk,NORFOLK,Robbery,2026,208
+NORTH WALSHAM,North Norfolk,NORFOLK,Shoplifting,2026,548
+NORTH WALSHAM,North Norfolk,NORFOLK,Vehicle crime,2026,215
+NORTH WALSHAM,North Norfolk,NORFOLK,Violence and sexual offences,2026,4910
+NORWICH,Broadland,NORFOLK,Anti-social behaviour,2023,114506
+NORWICH,Broadland,NORFOLK,Bicycle theft,2023,15349
+NORWICH,Broadland,NORFOLK,Burglary,2023,17909
+NORWICH,Broadland,NORFOLK,Criminal damage and arson,2023,68996
+NORWICH,Broadland,NORFOLK,Drugs,2023,18686
+NORWICH,Broadland,NORFOLK,Other crime,2023,15749
+NORWICH,Broadland,NORFOLK,Other theft,2023,50967
+NORWICH,Broadland,NORFOLK,Possession of weapons,2023,9935
+NORWICH,Broadland,NORFOLK,Public order,2023,61148
+NORWICH,Broadland,NORFOLK,Robbery,2023,5335
+NORWICH,Broadland,NORFOLK,Shoplifting,2023,68849
+NORWICH,Broadland,NORFOLK,Theft from the person,2023,6186
+NORWICH,Broadland,NORFOLK,Vehicle crime,2023,17900
+NORWICH,Broadland,NORFOLK,Violence and sexual offences,2023,302537
+NORWICH,Broadland,NORFOLK,Anti-social behaviour,2024,182447
+NORWICH,Broadland,NORFOLK,Bicycle theft,2024,18108
+NORWICH,Broadland,NORFOLK,Burglary,2024,31880
+NORWICH,Broadland,NORFOLK,Criminal damage and arson,2024,92852
+NORWICH,Broadland,NORFOLK,Drugs,2024,28563
+NORWICH,Broadland,NORFOLK,Other crime,2024,28338
+NORWICH,Broadland,NORFOLK,Other theft,2024,67112
+NORWICH,Broadland,NORFOLK,Possession of weapons,2024,14330
+NORWICH,Broadland,NORFOLK,Public order,2024,83971
+NORWICH,Broadland,NORFOLK,Robbery,2024,9738
+NORWICH,Broadland,NORFOLK,Shoplifting,2024,127720
+NORWICH,Broadland,NORFOLK,Theft from the person,2024,9081
+NORWICH,Broadland,NORFOLK,Vehicle crime,2024,27034
+NORWICH,Broadland,NORFOLK,Violence and sexual offences,2024,425531
+NORWICH,Broadland,NORFOLK,Anti-social behaviour,2025,162797
+NORWICH,Broadland,NORFOLK,Bicycle theft,2025,20108
+NORWICH,Broadland,NORFOLK,Burglary,2025,34163
+NORWICH,Broadland,NORFOLK,Criminal damage and arson,2025,94401
+NORWICH,Broadland,NORFOLK,Drugs,2025,29425
+NORWICH,Broadland,NORFOLK,Other crime,2025,23642
+NORWICH,Broadland,NORFOLK,Other theft,2025,65342
+NORWICH,Broadland,NORFOLK,Possession of weapons,2025,13517
+NORWICH,Broadland,NORFOLK,Public order,2025,81632
+NORWICH,Broadland,NORFOLK,Robbery,2025,10925
+NORWICH,Broadland,NORFOLK,Shoplifting,2025,132286
+NORWICH,Broadland,NORFOLK,Theft from the person,2025,9063
+NORWICH,Broadland,NORFOLK,Vehicle crime,2025,23629
+NORWICH,Broadland,NORFOLK,Violence and sexual offences,2025,433566
+NORWICH,Broadland,NORFOLK,Anti-social behaviour,2026,50072
+NORWICH,Broadland,NORFOLK,Bicycle theft,2026,4272
+NORWICH,Broadland,NORFOLK,Burglary,2026,8616
+NORWICH,Broadland,NORFOLK,Criminal damage and arson,2026,28587
+NORWICH,Broadland,NORFOLK,Drugs,2026,11684
+NORWICH,Broadland,NORFOLK,Other crime,2026,8217
+NORWICH,Broadland,NORFOLK,Other theft,2026,19892
+NORWICH,Broadland,NORFOLK,Possession of weapons,2026,4519
+NORWICH,Broadland,NORFOLK,Public order,2026,24368
+NORWICH,Broadland,NORFOLK,Robbery,2026,3232
+NORWICH,Broadland,NORFOLK,Shoplifting,2026,43132
+NORWICH,Broadland,NORFOLK,Theft from the person,2026,2276
+NORWICH,Broadland,NORFOLK,Vehicle crime,2026,6504
+NORWICH,Broadland,NORFOLK,Violence and sexual offences,2026,140499
+NORWICH.,Broadland,NORFOLK,Anti-social behaviour,2023,17
+NORWICH.,Broadland,NORFOLK,Criminal damage and arson,2023,5
+NORWICH.,Broadland,NORFOLK,Drugs,2023,1
+NORWICH.,Broadland,NORFOLK,Other crime,2023,2
+NORWICH.,Broadland,NORFOLK,Other theft,2023,6
+NORWICH.,Broadland,NORFOLK,Public order,2023,1
+NORWICH.,Broadland,NORFOLK,Violence and sexual offences,2023,22
+NORWICH.,Broadland,NORFOLK,Anti-social behaviour,2024,15
+NORWICH.,Broadland,NORFOLK,Burglary,2024,2
+NORWICH.,Broadland,NORFOLK,Criminal damage and arson,2024,13
+NORWICH.,Broadland,NORFOLK,Drugs,2024,1
+NORWICH.,Broadland,NORFOLK,Other theft,2024,4
+NORWICH.,Broadland,NORFOLK,Possession of weapons,2024,2
+NORWICH.,Broadland,NORFOLK,Public order,2024,7
+NORWICH.,Broadland,NORFOLK,Vehicle crime,2024,1
+NORWICH.,Broadland,NORFOLK,Violence and sexual offences,2024,37
+NORWICH.,Broadland,NORFOLK,Anti-social behaviour,2025,17
+NORWICH.,Broadland,NORFOLK,Burglary,2025,1
+NORWICH.,Broadland,NORFOLK,Criminal damage and arson,2025,3
+NORWICH.,Broadland,NORFOLK,Other crime,2025,1
+NORWICH.,Broadland,NORFOLK,Other theft,2025,4
+NORWICH.,Broadland,NORFOLK,Possession of weapons,2025,1
+NORWICH.,Broadland,NORFOLK,Public order,2025,1
+NORWICH.,Broadland,NORFOLK,Theft from the person,2025,1
+NORWICH.,Broadland,NORFOLK,Vehicle crime,2025,2
+NORWICH.,Broadland,NORFOLK,Violence and sexual offences,2025,53
+NORWICH.,Broadland,NORFOLK,Criminal damage and arson,2026,2
+NORWICH.,Broadland,NORFOLK,Other theft,2026,5
+NORWICH.,Broadland,NORFOLK,Public order,2026,4
+NORWICH.,Broadland,NORFOLK,Vehicle crime,2026,1
+NORWICH.,Broadland,NORFOLK,Violence and sexual offences,2026,8
+SHERINGHAM,North Norfolk,NORFOLK,Anti-social behaviour,2023,1991
+SHERINGHAM,North Norfolk,NORFOLK,Bicycle theft,2023,69
+SHERINGHAM,North Norfolk,NORFOLK,Burglary,2023,345
+SHERINGHAM,North Norfolk,NORFOLK,Criminal damage and arson,2023,1347
+SHERINGHAM,North Norfolk,NORFOLK,Drugs,2023,97
+SHERINGHAM,North Norfolk,NORFOLK,Other crime,2023,202
+SHERINGHAM,North Norfolk,NORFOLK,Other theft,2023,662
+SHERINGHAM,North Norfolk,NORFOLK,Possession of weapons,2023,70
+SHERINGHAM,North Norfolk,NORFOLK,Public order,2023,1458
+SHERINGHAM,North Norfolk,NORFOLK,Shoplifting,2023,583
+SHERINGHAM,North Norfolk,NORFOLK,Vehicle crime,2023,121
+SHERINGHAM,North Norfolk,NORFOLK,Violence and sexual offences,2023,6261
+SHERINGHAM,North Norfolk,NORFOLK,Anti-social behaviour,2024,2733
+SHERINGHAM,North Norfolk,NORFOLK,Burglary,2024,2361
+SHERINGHAM,North Norfolk,NORFOLK,Criminal damage and arson,2024,1518
+SHERINGHAM,North Norfolk,NORFOLK,Drugs,2024,328
+SHERINGHAM,North Norfolk,NORFOLK,Other crime,2024,295
+SHERINGHAM,North Norfolk,NORFOLK,Other theft,2024,1765
+SHERINGHAM,North Norfolk,NORFOLK,Possession of weapons,2024,200
+SHERINGHAM,North Norfolk,NORFOLK,Public order,2024,1674
+SHERINGHAM,North Norfolk,NORFOLK,Shoplifting,2024,997
+SHERINGHAM,North Norfolk,NORFOLK,Theft from the person,2024,121
+SHERINGHAM,North Norfolk,NORFOLK,Vehicle crime,2024,200
+SHERINGHAM,North Norfolk,NORFOLK,Violence and sexual offences,2024,7410
+SHERINGHAM,North Norfolk,NORFOLK,Anti-social behaviour,2025,3323
+SHERINGHAM,North Norfolk,NORFOLK,Bicycle theft,2025,51
+SHERINGHAM,North Norfolk,NORFOLK,Burglary,2025,661
+SHERINGHAM,North Norfolk,NORFOLK,Criminal damage and arson,2025,2722
+SHERINGHAM,North Norfolk,NORFOLK,Drugs,2025,255
+SHERINGHAM,North Norfolk,NORFOLK,Other crime,2025,661
+SHERINGHAM,North Norfolk,NORFOLK,Other theft,2025,1228
+SHERINGHAM,North Norfolk,NORFOLK,Possession of weapons,2025,110
+SHERINGHAM,North Norfolk,NORFOLK,Public order,2025,1186
+SHERINGHAM,North Norfolk,NORFOLK,Shoplifting,2025,825
+SHERINGHAM,North Norfolk,NORFOLK,Theft from the person,2025,131
+SHERINGHAM,North Norfolk,NORFOLK,Vehicle crime,2025,297
+SHERINGHAM,North Norfolk,NORFOLK,Violence and sexual offences,2025,9495
+SHERINGHAM,North Norfolk,NORFOLK,Anti-social behaviour,2026,1217
+SHERINGHAM,North Norfolk,NORFOLK,Burglary,2026,172
+SHERINGHAM,North Norfolk,NORFOLK,Criminal damage and arson,2026,779
+SHERINGHAM,North Norfolk,NORFOLK,Drugs,2026,71
+SHERINGHAM,North Norfolk,NORFOLK,Other crime,2026,80
+SHERINGHAM,North Norfolk,NORFOLK,Other theft,2026,658
+SHERINGHAM,North Norfolk,NORFOLK,Possession of weapons,2026,167
+SHERINGHAM,North Norfolk,NORFOLK,Public order,2026,287
+SHERINGHAM,North Norfolk,NORFOLK,Robbery,2026,69
+SHERINGHAM,North Norfolk,NORFOLK,Shoplifting,2026,757
+SHERINGHAM,North Norfolk,NORFOLK,Vehicle crime,2026,149
+SHERINGHAM,North Norfolk,NORFOLK,Violence and sexual offences,2026,3708
+SWAFFHAM,Breckland,NORFOLK,Anti-social behaviour,2023,3363
+SWAFFHAM,Breckland,NORFOLK,Bicycle theft,2023,76
+SWAFFHAM,Breckland,NORFOLK,Burglary,2023,592
+SWAFFHAM,Breckland,NORFOLK,Criminal damage and arson,2023,2215
+SWAFFHAM,Breckland,NORFOLK,Drugs,2023,380
+SWAFFHAM,Breckland,NORFOLK,Other crime,2023,457
+SWAFFHAM,Breckland,NORFOLK,Other theft,2023,1665
+SWAFFHAM,Breckland,NORFOLK,Possession of weapons,2023,179
+SWAFFHAM,Breckland,NORFOLK,Public order,2023,799
+SWAFFHAM,Breckland,NORFOLK,Robbery,2023,87
+SWAFFHAM,Breckland,NORFOLK,Shoplifting,2023,1699
+SWAFFHAM,Breckland,NORFOLK,Theft from the person,2023,2
+SWAFFHAM,Breckland,NORFOLK,Vehicle crime,2023,381
+SWAFFHAM,Breckland,NORFOLK,Violence and sexual offences,2023,8103
+SWAFFHAM,Breckland,NORFOLK,Anti-social behaviour,2024,4578
+SWAFFHAM,Breckland,NORFOLK,Bicycle theft,2024,112
+SWAFFHAM,Breckland,NORFOLK,Burglary,2024,747
+SWAFFHAM,Breckland,NORFOLK,Criminal damage and arson,2024,3011
+SWAFFHAM,Breckland,NORFOLK,Drugs,2024,958
+SWAFFHAM,Breckland,NORFOLK,Other crime,2024,695
+SWAFFHAM,Breckland,NORFOLK,Other theft,2024,2552
+SWAFFHAM,Breckland,NORFOLK,Possession of weapons,2024,253
+SWAFFHAM,Breckland,NORFOLK,Public order,2024,2266
+SWAFFHAM,Breckland,NORFOLK,Shoplifting,2024,2416
+SWAFFHAM,Breckland,NORFOLK,Theft from the person,2024,91
+SWAFFHAM,Breckland,NORFOLK,Vehicle crime,2024,1059
+SWAFFHAM,Breckland,NORFOLK,Violence and sexual offences,2024,13648
+SWAFFHAM,Breckland,NORFOLK,Anti-social behaviour,2025,4917
+SWAFFHAM,Breckland,NORFOLK,Burglary,2025,719
+SWAFFHAM,Breckland,NORFOLK,Criminal damage and arson,2025,2988
+SWAFFHAM,Breckland,NORFOLK,Drugs,2025,544
+SWAFFHAM,Breckland,NORFOLK,Other crime,2025,992
+SWAFFHAM,Breckland,NORFOLK,Other theft,2025,2768
+SWAFFHAM,Breckland,NORFOLK,Possession of weapons,2025,189
+SWAFFHAM,Breckland,NORFOLK,Public order,2025,2377
+SWAFFHAM,Breckland,NORFOLK,Shoplifting,2025,2932
+SWAFFHAM,Breckland,NORFOLK,Theft from the person,2025,38
+SWAFFHAM,Breckland,NORFOLK,Vehicle crime,2025,452
+SWAFFHAM,Breckland,NORFOLK,Violence and sexual offences,2025,13415
+SWAFFHAM,Breckland,NORFOLK,Anti-social behaviour,2026,1132
+SWAFFHAM,Breckland,NORFOLK,Bicycle theft,2026,2
+SWAFFHAM,Breckland,NORFOLK,Burglary,2026,143
+SWAFFHAM,Breckland,NORFOLK,Criminal damage and arson,2026,995
+SWAFFHAM,Breckland,NORFOLK,Drugs,2026,336
+SWAFFHAM,Breckland,NORFOLK,Other crime,2026,254
+SWAFFHAM,Breckland,NORFOLK,Other theft,2026,578
+SWAFFHAM,Breckland,NORFOLK,Possession of weapons,2026,40
+SWAFFHAM,Breckland,NORFOLK,Public order,2026,548
+SWAFFHAM,Breckland,NORFOLK,Robbery,2026,28
+SWAFFHAM,Breckland,NORFOLK,Shoplifting,2026,1099
+SWAFFHAM,Breckland,NORFOLK,Vehicle crime,2026,183
+SWAFFHAM,Breckland,NORFOLK,Violence and sexual offences,2026,3758
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2023,10
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Burglary,2023,2
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2023,5
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Other crime,2023,2
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2023,2
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Public order,2023,9
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2023,28
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2024,13
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2024,1
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2024,6
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Drugs,2024,1
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Other crime,2024,4
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Other theft,2024,6
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Public order,2024,4
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2024,35
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2025,11
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2025,1
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2025,7
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Drugs,2025,2
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Other crime,2025,5
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Other theft,2025,4
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2025,3
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Public order,2025,14
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2025,42
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2026,3
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2026,1
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Drugs,2026,6
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Other crime,2026,1
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Other theft,2026,5
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Public order,2026,1
+TERRINGTON ST CLEMENT,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2026,15
+THETFORD,Breckland,NORFOLK,Anti-social behaviour,2023,16841
+THETFORD,Breckland,NORFOLK,Bicycle theft,2023,954
+THETFORD,Breckland,NORFOLK,Burglary,2023,3957
+THETFORD,Breckland,NORFOLK,Criminal damage and arson,2023,10709
+THETFORD,Breckland,NORFOLK,Drugs,2023,3952
+THETFORD,Breckland,NORFOLK,Other crime,2023,2842
+THETFORD,Breckland,NORFOLK,Other theft,2023,6823
+THETFORD,Breckland,NORFOLK,Possession of weapons,2023,1396
+THETFORD,Breckland,NORFOLK,Public order,2023,7555
+THETFORD,Breckland,NORFOLK,Robbery,2023,545
+THETFORD,Breckland,NORFOLK,Shoplifting,2023,5527
+THETFORD,Breckland,NORFOLK,Theft from the person,2023,395
+THETFORD,Breckland,NORFOLK,Vehicle crime,2023,3445
+THETFORD,Breckland,NORFOLK,Violence and sexual offences,2023,44341
+THETFORD,Breckland,NORFOLK,Anti-social behaviour,2024,22350
+THETFORD,Breckland,NORFOLK,Bicycle theft,2024,1237
+THETFORD,Breckland,NORFOLK,Burglary,2024,3928
+THETFORD,Breckland,NORFOLK,Criminal damage and arson,2024,15364
+THETFORD,Breckland,NORFOLK,Drugs,2024,4688
+THETFORD,Breckland,NORFOLK,Other crime,2024,6108
+THETFORD,Breckland,NORFOLK,Other theft,2024,9307
+THETFORD,Breckland,NORFOLK,Possession of weapons,2024,2264
+THETFORD,Breckland,NORFOLK,Public order,2024,10881
+THETFORD,Breckland,NORFOLK,Robbery,2024,486
+THETFORD,Breckland,NORFOLK,Shoplifting,2024,7275
+THETFORD,Breckland,NORFOLK,Theft from the person,2024,540
+THETFORD,Breckland,NORFOLK,Vehicle crime,2024,3223
+THETFORD,Breckland,NORFOLK,Violence and sexual offences,2024,65905
+THETFORD,Breckland,NORFOLK,Anti-social behaviour,2025,20389
+THETFORD,Breckland,NORFOLK,Bicycle theft,2025,1209
+THETFORD,Breckland,NORFOLK,Burglary,2025,4047
+THETFORD,Breckland,NORFOLK,Criminal damage and arson,2025,12980
+THETFORD,Breckland,NORFOLK,Drugs,2025,4431
+THETFORD,Breckland,NORFOLK,Other crime,2025,5921
+THETFORD,Breckland,NORFOLK,Other theft,2025,8217
+THETFORD,Breckland,NORFOLK,Possession of weapons,2025,2194
+THETFORD,Breckland,NORFOLK,Public order,2025,10072
+THETFORD,Breckland,NORFOLK,Robbery,2025,556
+THETFORD,Breckland,NORFOLK,Shoplifting,2025,6421
+THETFORD,Breckland,NORFOLK,Theft from the person,2025,404
+THETFORD,Breckland,NORFOLK,Vehicle crime,2025,4784
+THETFORD,Breckland,NORFOLK,Violence and sexual offences,2025,61302
+THETFORD,Breckland,NORFOLK,Anti-social behaviour,2026,6015
+THETFORD,Breckland,NORFOLK,Bicycle theft,2026,439
+THETFORD,Breckland,NORFOLK,Burglary,2026,1882
+THETFORD,Breckland,NORFOLK,Criminal damage and arson,2026,3167
+THETFORD,Breckland,NORFOLK,Drugs,2026,1570
+THETFORD,Breckland,NORFOLK,Other crime,2026,2024
+THETFORD,Breckland,NORFOLK,Other theft,2026,2472
+THETFORD,Breckland,NORFOLK,Possession of weapons,2026,858
+THETFORD,Breckland,NORFOLK,Public order,2026,2827
+THETFORD,Breckland,NORFOLK,Robbery,2026,103
+THETFORD,Breckland,NORFOLK,Shoplifting,2026,1971
+THETFORD,Breckland,NORFOLK,Theft from the person,2026,60
+THETFORD,Breckland,NORFOLK,Vehicle crime,2026,1393
+THETFORD,Breckland,NORFOLK,Violence and sexual offences,2026,19707
+WALSINGHAM,North Norfolk,NORFOLK,Anti-social behaviour,2023,280
+WALSINGHAM,North Norfolk,NORFOLK,Bicycle theft,2023,28
+WALSINGHAM,North Norfolk,NORFOLK,Burglary,2023,84
+WALSINGHAM,North Norfolk,NORFOLK,Criminal damage and arson,2023,140
+WALSINGHAM,North Norfolk,NORFOLK,Drugs,2023,56
+WALSINGHAM,North Norfolk,NORFOLK,Other crime,2023,28
+WALSINGHAM,North Norfolk,NORFOLK,Other theft,2023,196
+WALSINGHAM,North Norfolk,NORFOLK,Public order,2023,84
+WALSINGHAM,North Norfolk,NORFOLK,Vehicle crime,2023,56
+WALSINGHAM,North Norfolk,NORFOLK,Violence and sexual offences,2023,616
+WALSINGHAM,North Norfolk,NORFOLK,Anti-social behaviour,2024,672
+WALSINGHAM,North Norfolk,NORFOLK,Burglary,2024,84
+WALSINGHAM,North Norfolk,NORFOLK,Criminal damage and arson,2024,112
+WALSINGHAM,North Norfolk,NORFOLK,Other crime,2024,84
+WALSINGHAM,North Norfolk,NORFOLK,Other theft,2024,196
+WALSINGHAM,North Norfolk,NORFOLK,Public order,2024,112
+WALSINGHAM,North Norfolk,NORFOLK,Shoplifting,2024,28
+WALSINGHAM,North Norfolk,NORFOLK,Theft from the person,2024,28
+WALSINGHAM,North Norfolk,NORFOLK,Vehicle crime,2024,84
+WALSINGHAM,North Norfolk,NORFOLK,Violence and sexual offences,2024,840
+WALSINGHAM,North Norfolk,NORFOLK,Anti-social behaviour,2025,112
+WALSINGHAM,North Norfolk,NORFOLK,Bicycle theft,2025,28
+WALSINGHAM,North Norfolk,NORFOLK,Burglary,2025,168
+WALSINGHAM,North Norfolk,NORFOLK,Criminal damage and arson,2025,196
+WALSINGHAM,North Norfolk,NORFOLK,Drugs,2025,56
+WALSINGHAM,North Norfolk,NORFOLK,Other crime,2025,112
+WALSINGHAM,North Norfolk,NORFOLK,Other theft,2025,336
+WALSINGHAM,North Norfolk,NORFOLK,Possession of weapons,2025,28
+WALSINGHAM,North Norfolk,NORFOLK,Public order,2025,140
+WALSINGHAM,North Norfolk,NORFOLK,Robbery,2025,28
+WALSINGHAM,North Norfolk,NORFOLK,Shoplifting,2025,84
+WALSINGHAM,North Norfolk,NORFOLK,Violence and sexual offences,2025,896
+WALSINGHAM,North Norfolk,NORFOLK,Anti-social behaviour,2026,112
+WALSINGHAM,North Norfolk,NORFOLK,Criminal damage and arson,2026,56
+WALSINGHAM,North Norfolk,NORFOLK,Other theft,2026,56
+WALSINGHAM,North Norfolk,NORFOLK,Shoplifting,2026,56
+WALSINGHAM,North Norfolk,NORFOLK,Violence and sexual offences,2026,336
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Anti-social behaviour,2023,957
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Bicycle theft,2023,221
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Burglary,2023,537
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Criminal damage and arson,2023,665
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Drugs,2023,226
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Other crime,2023,149
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Other theft,2023,388
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Possession of weapons,2023,72
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Public order,2023,711
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Shoplifting,2023,288
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Vehicle crime,2023,91
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Violence and sexual offences,2023,3295
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Anti-social behaviour,2024,1815
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Bicycle theft,2024,216
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Burglary,2024,601
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Criminal damage and arson,2024,1293
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Drugs,2024,64
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Other crime,2024,119
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Other theft,2024,1136
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Possession of weapons,2024,41
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Public order,2024,1021
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Shoplifting,2024,77
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Theft from the person,2024,5
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Vehicle crime,2024,87
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Violence and sexual offences,2024,2485
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Anti-social behaviour,2025,1002
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Bicycle theft,2025,77
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Burglary,2025,554
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Criminal damage and arson,2025,875
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Drugs,2025,82
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Other crime,2025,604
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Other theft,2025,837
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Possession of weapons,2025,253
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Public order,2025,841
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Robbery,2025,77
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Shoplifting,2025,519
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Theft from the person,2025,9
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Vehicle crime,2025,32
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Violence and sexual offences,2025,3185
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Anti-social behaviour,2026,296
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Burglary,2026,72
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Criminal damage and arson,2026,42
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Other theft,2026,195
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Public order,2026,267
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Shoplifting,2026,10
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Vehicle crime,2026,90
+WELLS-NEXT-THE-SEA,North Norfolk,NORFOLK,Violence and sexual offences,2026,1672
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2023,3133
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2023,100
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Burglary,2023,1629
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2023,1747
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Drugs,2023,760
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Other crime,2023,1033
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Other theft,2023,1679
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2023,365
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Public order,2023,1719
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2023,240
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2023,35
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2023,1072
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2023,9238
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2024,2103
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2024,65
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Burglary,2024,1820
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2024,2880
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Drugs,2024,980
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Other crime,2024,1254
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Other theft,2024,2303
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2024,421
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Public order,2024,2253
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Robbery,2024,114
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2024,1193
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2024,95
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2024,1198
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2024,14916
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2025,2928
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Bicycle theft,2025,30
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Burglary,2025,1419
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2025,4163
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Drugs,2025,1015
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Other crime,2025,999
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Other theft,2025,2954
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2025,475
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Public order,2025,2376
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Robbery,2025,92
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2025,911
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Theft from the person,2025,139
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2025,1192
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2025,16713
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Anti-social behaviour,2026,812
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Burglary,2026,805
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Criminal damage and arson,2026,1255
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Drugs,2026,447
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Other crime,2026,343
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Other theft,2026,1137
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Possession of weapons,2026,216
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Public order,2026,345
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Shoplifting,2026,63
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Vehicle crime,2026,448
+WISBECH,King's Lynn and West Norfolk,NORFOLK,Violence and sexual offences,2026,4187
+WYMONDHAM,South Norfolk,NORFOLK,Anti-social behaviour,2023,4622
+WYMONDHAM,South Norfolk,NORFOLK,Bicycle theft,2023,688
+WYMONDHAM,South Norfolk,NORFOLK,Burglary,2023,859
+WYMONDHAM,South Norfolk,NORFOLK,Criminal damage and arson,2023,4739
+WYMONDHAM,South Norfolk,NORFOLK,Drugs,2023,1273
+WYMONDHAM,South Norfolk,NORFOLK,Other crime,2023,4246
+WYMONDHAM,South Norfolk,NORFOLK,Other theft,2023,2525
+WYMONDHAM,South Norfolk,NORFOLK,Possession of weapons,2023,315
+WYMONDHAM,South Norfolk,NORFOLK,Public order,2023,2459
+WYMONDHAM,South Norfolk,NORFOLK,Robbery,2023,138
+WYMONDHAM,South Norfolk,NORFOLK,Shoplifting,2023,2057
+WYMONDHAM,South Norfolk,NORFOLK,Theft from the person,2023,174
+WYMONDHAM,South Norfolk,NORFOLK,Vehicle crime,2023,770
+WYMONDHAM,South Norfolk,NORFOLK,Violence and sexual offences,2023,17678
+WYMONDHAM,South Norfolk,NORFOLK,Anti-social behaviour,2024,7921
+WYMONDHAM,South Norfolk,NORFOLK,Bicycle theft,2024,835
+WYMONDHAM,South Norfolk,NORFOLK,Burglary,2024,1301
+WYMONDHAM,South Norfolk,NORFOLK,Criminal damage and arson,2024,7114
+WYMONDHAM,South Norfolk,NORFOLK,Drugs,2024,1750
+WYMONDHAM,South Norfolk,NORFOLK,Other crime,2024,9407
+WYMONDHAM,South Norfolk,NORFOLK,Other theft,2024,3199
+WYMONDHAM,South Norfolk,NORFOLK,Possession of weapons,2024,372
+WYMONDHAM,South Norfolk,NORFOLK,Public order,2024,5844
+WYMONDHAM,South Norfolk,NORFOLK,Robbery,2024,124
+WYMONDHAM,South Norfolk,NORFOLK,Shoplifting,2024,5149
+WYMONDHAM,South Norfolk,NORFOLK,Theft from the person,2024,116
+WYMONDHAM,South Norfolk,NORFOLK,Vehicle crime,2024,1318
+WYMONDHAM,South Norfolk,NORFOLK,Violence and sexual offences,2024,29613
+WYMONDHAM,South Norfolk,NORFOLK,Anti-social behaviour,2025,7201
+WYMONDHAM,South Norfolk,NORFOLK,Bicycle theft,2025,457
+WYMONDHAM,South Norfolk,NORFOLK,Burglary,2025,1326
+WYMONDHAM,South Norfolk,NORFOLK,Criminal damage and arson,2025,5907
+WYMONDHAM,South Norfolk,NORFOLK,Drugs,2025,2720
+WYMONDHAM,South Norfolk,NORFOLK,Other crime,2025,13958
+WYMONDHAM,South Norfolk,NORFOLK,Other theft,2025,3483
+WYMONDHAM,South Norfolk,NORFOLK,Possession of weapons,2025,405
+WYMONDHAM,South Norfolk,NORFOLK,Public order,2025,4796
+WYMONDHAM,South Norfolk,NORFOLK,Robbery,2025,364
+WYMONDHAM,South Norfolk,NORFOLK,Shoplifting,2025,4748
+WYMONDHAM,South Norfolk,NORFOLK,Theft from the person,2025,118
+WYMONDHAM,South Norfolk,NORFOLK,Vehicle crime,2025,1232
+WYMONDHAM,South Norfolk,NORFOLK,Violence and sexual offences,2025,34206
+WYMONDHAM,South Norfolk,NORFOLK,Anti-social behaviour,2026,1953
+WYMONDHAM,South Norfolk,NORFOLK,Bicycle theft,2026,36
+WYMONDHAM,South Norfolk,NORFOLK,Burglary,2026,321
+WYMONDHAM,South Norfolk,NORFOLK,Criminal damage and arson,2026,1852
+WYMONDHAM,South Norfolk,NORFOLK,Drugs,2026,622
+WYMONDHAM,South Norfolk,NORFOLK,Other crime,2026,2549
+WYMONDHAM,South Norfolk,NORFOLK,Other theft,2026,1368
+WYMONDHAM,South Norfolk,NORFOLK,Possession of weapons,2026,256
+WYMONDHAM,South Norfolk,NORFOLK,Public order,2026,940
+WYMONDHAM,South Norfolk,NORFOLK,Robbery,2026,167
+WYMONDHAM,South Norfolk,NORFOLK,Shoplifting,2026,750
+WYMONDHAM,South Norfolk,NORFOLK,Theft from the person,2026,80
+WYMONDHAM,South Norfolk,NORFOLK,Vehicle crime,2026,220
+WYMONDHAM,South Norfolk,NORFOLK,Violence and sexual offences,2026,10809
+ALDEBURGH,East Suffolk,SUFFOLK,Anti-social behaviour,2023,1218
+ALDEBURGH,East Suffolk,SUFFOLK,Burglary,2023,290
+ALDEBURGH,East Suffolk,SUFFOLK,Criminal damage and arson,2023,522
+ALDEBURGH,East Suffolk,SUFFOLK,Drugs,2023,58
+ALDEBURGH,East Suffolk,SUFFOLK,Other crime,2023,116
+ALDEBURGH,East Suffolk,SUFFOLK,Other theft,2023,638
+ALDEBURGH,East Suffolk,SUFFOLK,Possession of weapons,2023,58
+ALDEBURGH,East Suffolk,SUFFOLK,Public order,2023,290
+ALDEBURGH,East Suffolk,SUFFOLK,Robbery,2023,58
+ALDEBURGH,East Suffolk,SUFFOLK,Shoplifting,2023,58
+ALDEBURGH,East Suffolk,SUFFOLK,Vehicle crime,2023,232
+ALDEBURGH,East Suffolk,SUFFOLK,Violence and sexual offences,2023,1856
+ALDEBURGH,East Suffolk,SUFFOLK,Anti-social behaviour,2024,348
+ALDEBURGH,East Suffolk,SUFFOLK,Bicycle theft,2024,58
+ALDEBURGH,East Suffolk,SUFFOLK,Burglary,2024,638
+ALDEBURGH,East Suffolk,SUFFOLK,Criminal damage and arson,2024,580
+ALDEBURGH,East Suffolk,SUFFOLK,Drugs,2024,116
+ALDEBURGH,East Suffolk,SUFFOLK,Other crime,2024,58
+ALDEBURGH,East Suffolk,SUFFOLK,Other theft,2024,812
+ALDEBURGH,East Suffolk,SUFFOLK,Possession of weapons,2024,58
+ALDEBURGH,East Suffolk,SUFFOLK,Public order,2024,406
+ALDEBURGH,East Suffolk,SUFFOLK,Shoplifting,2024,58
+ALDEBURGH,East Suffolk,SUFFOLK,Theft from the person,2024,58
+ALDEBURGH,East Suffolk,SUFFOLK,Vehicle crime,2024,232
+ALDEBURGH,East Suffolk,SUFFOLK,Violence and sexual offences,2024,2610
+ALDEBURGH,East Suffolk,SUFFOLK,Anti-social behaviour,2025,580
+ALDEBURGH,East Suffolk,SUFFOLK,Bicycle theft,2025,58
+ALDEBURGH,East Suffolk,SUFFOLK,Burglary,2025,174
+ALDEBURGH,East Suffolk,SUFFOLK,Criminal damage and arson,2025,812
+ALDEBURGH,East Suffolk,SUFFOLK,Drugs,2025,232
+ALDEBURGH,East Suffolk,SUFFOLK,Other crime,2025,116
+ALDEBURGH,East Suffolk,SUFFOLK,Other theft,2025,464
+ALDEBURGH,East Suffolk,SUFFOLK,Possession of weapons,2025,116
+ALDEBURGH,East Suffolk,SUFFOLK,Public order,2025,232
+ALDEBURGH,East Suffolk,SUFFOLK,Robbery,2025,58
+ALDEBURGH,East Suffolk,SUFFOLK,Shoplifting,2025,116
+ALDEBURGH,East Suffolk,SUFFOLK,Vehicle crime,2025,290
+ALDEBURGH,East Suffolk,SUFFOLK,Violence and sexual offences,2025,1740
+ALDEBURGH,East Suffolk,SUFFOLK,Anti-social behaviour,2026,116
+ALDEBURGH,East Suffolk,SUFFOLK,Burglary,2026,58
+ALDEBURGH,East Suffolk,SUFFOLK,Criminal damage and arson,2026,58
+ALDEBURGH,East Suffolk,SUFFOLK,Other theft,2026,116
+ALDEBURGH,East Suffolk,SUFFOLK,Theft from the person,2026,58
+ALDEBURGH,East Suffolk,SUFFOLK,Vehicle crime,2026,58
+ALDEBURGH,East Suffolk,SUFFOLK,Violence and sexual offences,2026,928
+BECCLES,East Suffolk,SUFFOLK,Anti-social behaviour,2023,6234
+BECCLES,East Suffolk,SUFFOLK,Bicycle theft,2023,48
+BECCLES,East Suffolk,SUFFOLK,Burglary,2023,2688
+BECCLES,East Suffolk,SUFFOLK,Criminal damage and arson,2023,3919
+BECCLES,East Suffolk,SUFFOLK,Drugs,2023,652
+BECCLES,East Suffolk,SUFFOLK,Other crime,2023,899
+BECCLES,East Suffolk,SUFFOLK,Other theft,2023,3476
+BECCLES,East Suffolk,SUFFOLK,Possession of weapons,2023,115
+BECCLES,East Suffolk,SUFFOLK,Public order,2023,2894
+BECCLES,East Suffolk,SUFFOLK,Robbery,2023,84
+BECCLES,East Suffolk,SUFFOLK,Shoplifting,2023,3111
+BECCLES,East Suffolk,SUFFOLK,Theft from the person,2023,264
+BECCLES,East Suffolk,SUFFOLK,Vehicle crime,2023,1926
+BECCLES,East Suffolk,SUFFOLK,Violence and sexual offences,2023,13886
+BECCLES,East Suffolk,SUFFOLK,Anti-social behaviour,2024,3901
+BECCLES,East Suffolk,SUFFOLK,Bicycle theft,2024,410
+BECCLES,East Suffolk,SUFFOLK,Burglary,2024,4288
+BECCLES,East Suffolk,SUFFOLK,Criminal damage and arson,2024,5604
+BECCLES,East Suffolk,SUFFOLK,Drugs,2024,666
+BECCLES,East Suffolk,SUFFOLK,Other crime,2024,1157
+BECCLES,East Suffolk,SUFFOLK,Other theft,2024,4622
+BECCLES,East Suffolk,SUFFOLK,Possession of weapons,2024,293
+BECCLES,East Suffolk,SUFFOLK,Public order,2024,3867
+BECCLES,East Suffolk,SUFFOLK,Robbery,2024,65
+BECCLES,East Suffolk,SUFFOLK,Shoplifting,2024,3773
+BECCLES,East Suffolk,SUFFOLK,Theft from the person,2024,362
+BECCLES,East Suffolk,SUFFOLK,Vehicle crime,2024,2140
+BECCLES,East Suffolk,SUFFOLK,Violence and sexual offences,2024,18171
+BECCLES,East Suffolk,SUFFOLK,Anti-social behaviour,2025,4184
+BECCLES,East Suffolk,SUFFOLK,Bicycle theft,2025,342
+BECCLES,East Suffolk,SUFFOLK,Burglary,2025,3829
+BECCLES,East Suffolk,SUFFOLK,Criminal damage and arson,2025,4905
+BECCLES,East Suffolk,SUFFOLK,Drugs,2025,745
+BECCLES,East Suffolk,SUFFOLK,Other crime,2025,1077
+BECCLES,East Suffolk,SUFFOLK,Other theft,2025,4405
+BECCLES,East Suffolk,SUFFOLK,Possession of weapons,2025,353
+BECCLES,East Suffolk,SUFFOLK,Public order,2025,2532
+BECCLES,East Suffolk,SUFFOLK,Robbery,2025,197
+BECCLES,East Suffolk,SUFFOLK,Shoplifting,2025,6075
+BECCLES,East Suffolk,SUFFOLK,Theft from the person,2025,216
+BECCLES,East Suffolk,SUFFOLK,Vehicle crime,2025,2071
+BECCLES,East Suffolk,SUFFOLK,Violence and sexual offences,2025,18210
+BECCLES,East Suffolk,SUFFOLK,Anti-social behaviour,2026,1185
+BECCLES,East Suffolk,SUFFOLK,Burglary,2026,977
+BECCLES,East Suffolk,SUFFOLK,Criminal damage and arson,2026,1543
+BECCLES,East Suffolk,SUFFOLK,Drugs,2026,164
+BECCLES,East Suffolk,SUFFOLK,Other crime,2026,697
+BECCLES,East Suffolk,SUFFOLK,Other theft,2026,1072
+BECCLES,East Suffolk,SUFFOLK,Possession of weapons,2026,154
+BECCLES,East Suffolk,SUFFOLK,Public order,2026,447
+BECCLES,East Suffolk,SUFFOLK,Shoplifting,2026,1418
+BECCLES,East Suffolk,SUFFOLK,Vehicle crime,2026,414
+BECCLES,East Suffolk,SUFFOLK,Violence and sexual offences,2026,5822
+BRANDON,West Suffolk,SUFFOLK,Anti-social behaviour,2023,2920
+BRANDON,West Suffolk,SUFFOLK,Bicycle theft,2023,268
+BRANDON,West Suffolk,SUFFOLK,Burglary,2023,872
+BRANDON,West Suffolk,SUFFOLK,Criminal damage and arson,2023,1805
+BRANDON,West Suffolk,SUFFOLK,Drugs,2023,328
+BRANDON,West Suffolk,SUFFOLK,Other crime,2023,593
+BRANDON,West Suffolk,SUFFOLK,Other theft,2023,1569
+BRANDON,West Suffolk,SUFFOLK,Possession of weapons,2023,160
+BRANDON,West Suffolk,SUFFOLK,Public order,2023,1693
+BRANDON,West Suffolk,SUFFOLK,Robbery,2023,39
+BRANDON,West Suffolk,SUFFOLK,Shoplifting,2023,552
+BRANDON,West Suffolk,SUFFOLK,Theft from the person,2023,187
+BRANDON,West Suffolk,SUFFOLK,Vehicle crime,2023,1005
+BRANDON,West Suffolk,SUFFOLK,Violence and sexual offences,2023,9904
+BRANDON,West Suffolk,SUFFOLK,Anti-social behaviour,2024,2800
+BRANDON,West Suffolk,SUFFOLK,Bicycle theft,2024,739
+BRANDON,West Suffolk,SUFFOLK,Burglary,2024,1963
+BRANDON,West Suffolk,SUFFOLK,Criminal damage and arson,2024,3536
+BRANDON,West Suffolk,SUFFOLK,Drugs,2024,698
+BRANDON,West Suffolk,SUFFOLK,Other crime,2024,1215
+BRANDON,West Suffolk,SUFFOLK,Other theft,2024,3412
+BRANDON,West Suffolk,SUFFOLK,Possession of weapons,2024,447
+BRANDON,West Suffolk,SUFFOLK,Public order,2024,3586
+BRANDON,West Suffolk,SUFFOLK,Robbery,2024,78
+BRANDON,West Suffolk,SUFFOLK,Shoplifting,2024,832
+BRANDON,West Suffolk,SUFFOLK,Vehicle crime,2024,1436
+BRANDON,West Suffolk,SUFFOLK,Violence and sexual offences,2024,14295
+BRANDON,West Suffolk,SUFFOLK,Anti-social behaviour,2025,2734
+BRANDON,West Suffolk,SUFFOLK,Bicycle theft,2025,478
+BRANDON,West Suffolk,SUFFOLK,Burglary,2025,1566
+BRANDON,West Suffolk,SUFFOLK,Criminal damage and arson,2025,3885
+BRANDON,West Suffolk,SUFFOLK,Drugs,2025,1151
+BRANDON,West Suffolk,SUFFOLK,Other crime,2025,1199
+BRANDON,West Suffolk,SUFFOLK,Other theft,2025,2946
+BRANDON,West Suffolk,SUFFOLK,Possession of weapons,2025,632
+BRANDON,West Suffolk,SUFFOLK,Public order,2025,2582
+BRANDON,West Suffolk,SUFFOLK,Robbery,2025,342
+BRANDON,West Suffolk,SUFFOLK,Shoplifting,2025,714
+BRANDON,West Suffolk,SUFFOLK,Theft from the person,2025,156
+BRANDON,West Suffolk,SUFFOLK,Vehicle crime,2025,1314
+BRANDON,West Suffolk,SUFFOLK,Violence and sexual offences,2025,17830
+BRANDON,West Suffolk,SUFFOLK,Anti-social behaviour,2026,489
+BRANDON,West Suffolk,SUFFOLK,Bicycle theft,2026,159
+BRANDON,West Suffolk,SUFFOLK,Burglary,2026,1019
+BRANDON,West Suffolk,SUFFOLK,Criminal damage and arson,2026,942
+BRANDON,West Suffolk,SUFFOLK,Drugs,2026,329
+BRANDON,West Suffolk,SUFFOLK,Other crime,2026,298
+BRANDON,West Suffolk,SUFFOLK,Other theft,2026,1215
+BRANDON,West Suffolk,SUFFOLK,Possession of weapons,2026,401
+BRANDON,West Suffolk,SUFFOLK,Public order,2026,350
+BRANDON,West Suffolk,SUFFOLK,Robbery,2026,28
+BRANDON,West Suffolk,SUFFOLK,Shoplifting,2026,413
+BRANDON,West Suffolk,SUFFOLK,Theft from the person,2026,74
+BRANDON,West Suffolk,SUFFOLK,Vehicle crime,2026,461
+BRANDON,West Suffolk,SUFFOLK,Violence and sexual offences,2026,4483
+BUNGAY,East Suffolk,SUFFOLK,Anti-social behaviour,2023,3176
+BUNGAY,East Suffolk,SUFFOLK,Bicycle theft,2023,63
+BUNGAY,East Suffolk,SUFFOLK,Burglary,2023,433
+BUNGAY,East Suffolk,SUFFOLK,Criminal damage and arson,2023,2404
+BUNGAY,East Suffolk,SUFFOLK,Drugs,2023,145
+BUNGAY,East Suffolk,SUFFOLK,Other crime,2023,438
+BUNGAY,East Suffolk,SUFFOLK,Other theft,2023,1014
+BUNGAY,East Suffolk,SUFFOLK,Possession of weapons,2023,58
+BUNGAY,East Suffolk,SUFFOLK,Public order,2023,1878
+BUNGAY,East Suffolk,SUFFOLK,Robbery,2023,92
+BUNGAY,East Suffolk,SUFFOLK,Shoplifting,2023,266
+BUNGAY,East Suffolk,SUFFOLK,Theft from the person,2023,50
+BUNGAY,East Suffolk,SUFFOLK,Vehicle crime,2023,577
+BUNGAY,East Suffolk,SUFFOLK,Violence and sexual offences,2023,7409
+BUNGAY,East Suffolk,SUFFOLK,Anti-social behaviour,2024,3801
+BUNGAY,East Suffolk,SUFFOLK,Bicycle theft,2024,92
+BUNGAY,East Suffolk,SUFFOLK,Burglary,2024,1268
+BUNGAY,East Suffolk,SUFFOLK,Criminal damage and arson,2024,4123
+BUNGAY,East Suffolk,SUFFOLK,Drugs,2024,311
+BUNGAY,East Suffolk,SUFFOLK,Other crime,2024,767
+BUNGAY,East Suffolk,SUFFOLK,Other theft,2024,1962
+BUNGAY,East Suffolk,SUFFOLK,Possession of weapons,2024,183
+BUNGAY,East Suffolk,SUFFOLK,Public order,2024,1836
+BUNGAY,East Suffolk,SUFFOLK,Robbery,2024,28
+BUNGAY,East Suffolk,SUFFOLK,Shoplifting,2024,389
+BUNGAY,East Suffolk,SUFFOLK,Theft from the person,2024,155
+BUNGAY,East Suffolk,SUFFOLK,Vehicle crime,2024,956
+BUNGAY,East Suffolk,SUFFOLK,Violence and sexual offences,2024,9242
+BUNGAY,East Suffolk,SUFFOLK,Anti-social behaviour,2025,3601
+BUNGAY,East Suffolk,SUFFOLK,Burglary,2025,958
+BUNGAY,East Suffolk,SUFFOLK,Criminal damage and arson,2025,2094
+BUNGAY,East Suffolk,SUFFOLK,Drugs,2025,265
+BUNGAY,East Suffolk,SUFFOLK,Other crime,2025,590
+BUNGAY,East Suffolk,SUFFOLK,Other theft,2025,1634
+BUNGAY,East Suffolk,SUFFOLK,Possession of weapons,2025,160
+BUNGAY,East Suffolk,SUFFOLK,Public order,2025,1069
+BUNGAY,East Suffolk,SUFFOLK,Robbery,2025,46
+BUNGAY,East Suffolk,SUFFOLK,Shoplifting,2025,79
+BUNGAY,East Suffolk,SUFFOLK,Theft from the person,2025,63
+BUNGAY,East Suffolk,SUFFOLK,Vehicle crime,2025,674
+BUNGAY,East Suffolk,SUFFOLK,Violence and sexual offences,2025,9281
+BUNGAY,East Suffolk,SUFFOLK,Anti-social behaviour,2026,930
+BUNGAY,East Suffolk,SUFFOLK,Burglary,2026,394
+BUNGAY,East Suffolk,SUFFOLK,Criminal damage and arson,2026,719
+BUNGAY,East Suffolk,SUFFOLK,Drugs,2026,99
+BUNGAY,East Suffolk,SUFFOLK,Other crime,2026,174
+BUNGAY,East Suffolk,SUFFOLK,Other theft,2026,316
+BUNGAY,East Suffolk,SUFFOLK,Possession of weapons,2026,52
+BUNGAY,East Suffolk,SUFFOLK,Public order,2026,235
+BUNGAY,East Suffolk,SUFFOLK,Shoplifting,2026,226
+BUNGAY,East Suffolk,SUFFOLK,Vehicle crime,2026,80
+BUNGAY,East Suffolk,SUFFOLK,Violence and sexual offences,2026,3252
+BURES,Babergh,SUFFOLK,Anti-social behaviour,2023,116
+BURES,Babergh,SUFFOLK,Burglary,2023,406
+BURES,Babergh,SUFFOLK,Criminal damage and arson,2023,145
+BURES,Babergh,SUFFOLK,Other crime,2023,87
+BURES,Babergh,SUFFOLK,Other theft,2023,116
+BURES,Babergh,SUFFOLK,Public order,2023,116
+BURES,Babergh,SUFFOLK,Vehicle crime,2023,29
+BURES,Babergh,SUFFOLK,Violence and sexual offences,2023,290
+BURES,Babergh,SUFFOLK,Anti-social behaviour,2024,203
+BURES,Babergh,SUFFOLK,Burglary,2024,290
+BURES,Babergh,SUFFOLK,Criminal damage and arson,2024,319
+BURES,Babergh,SUFFOLK,Drugs,2024,29
+BURES,Babergh,SUFFOLK,Other crime,2024,29
+BURES,Babergh,SUFFOLK,Other theft,2024,203
+BURES,Babergh,SUFFOLK,Public order,2024,116
+BURES,Babergh,SUFFOLK,Shoplifting,2024,29
+BURES,Babergh,SUFFOLK,Vehicle crime,2024,29
+BURES,Babergh,SUFFOLK,Violence and sexual offences,2024,667
+BURES,Babergh,SUFFOLK,Anti-social behaviour,2025,116
+BURES,Babergh,SUFFOLK,Burglary,2025,87
+BURES,Babergh,SUFFOLK,Criminal damage and arson,2025,174
+BURES,Babergh,SUFFOLK,Drugs,2025,87
+BURES,Babergh,SUFFOLK,Other crime,2025,29
+BURES,Babergh,SUFFOLK,Other theft,2025,87
+BURES,Babergh,SUFFOLK,Possession of weapons,2025,58
+BURES,Babergh,SUFFOLK,Public order,2025,116
+BURES,Babergh,SUFFOLK,Vehicle crime,2025,116
+BURES,Babergh,SUFFOLK,Violence and sexual offences,2025,725
+BURES,Babergh,SUFFOLK,Criminal damage and arson,2026,116
+BURES,Babergh,SUFFOLK,Possession of weapons,2026,29
+BURES,Babergh,SUFFOLK,Public order,2026,29
+BURES,Babergh,SUFFOLK,Vehicle crime,2026,58
+BURES,Babergh,SUFFOLK,Violence and sexual offences,2026,87
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Anti-social behaviour,2023,27805
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Bicycle theft,2023,1488
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Burglary,2023,6029
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Criminal damage and arson,2023,20142
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Drugs,2023,6283
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Other crime,2023,4394
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Other theft,2023,15735
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Possession of weapons,2023,2481
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Public order,2023,17591
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Robbery,2023,699
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Shoplifting,2023,14317
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Theft from the person,2023,1397
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Vehicle crime,2023,6007
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Violence and sexual offences,2023,85023
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Anti-social behaviour,2024,22396
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Bicycle theft,2024,2574
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Burglary,2024,11749
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Criminal damage and arson,2024,28585
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Drugs,2024,9613
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Other crime,2024,6674
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Other theft,2024,24739
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Possession of weapons,2024,3488
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Public order,2024,25649
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Robbery,2024,1020
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Shoplifting,2024,24923
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Theft from the person,2024,3237
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Vehicle crime,2024,8028
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Violence and sexual offences,2024,124627
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Anti-social behaviour,2025,19389
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Bicycle theft,2025,1657
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Burglary,2025,9804
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Criminal damage and arson,2025,23314
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Drugs,2025,11607
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Other crime,2025,8158
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Other theft,2025,21733
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Possession of weapons,2025,4531
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Public order,2025,22372
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Robbery,2025,875
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Shoplifting,2025,20978
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Theft from the person,2025,2110
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Vehicle crime,2025,9588
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Violence and sexual offences,2025,122280
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Anti-social behaviour,2026,5167
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Bicycle theft,2026,506
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Burglary,2026,4104
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Criminal damage and arson,2026,8389
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Drugs,2026,2498
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Other crime,2026,1848
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Other theft,2026,7409
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Possession of weapons,2026,1238
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Public order,2026,5338
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Robbery,2026,545
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Shoplifting,2026,6835
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Theft from the person,2026,344
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Vehicle crime,2026,3141
+BURY ST EDMUNDS,West Suffolk,SUFFOLK,Violence and sexual offences,2026,38099
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Anti-social behaviour,2023,42
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Burglary,2023,21
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Criminal damage and arson,2023,36
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Drugs,2023,14
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Other crime,2023,14
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Other theft,2023,32
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Possession of weapons,2023,2
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Public order,2023,30
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Shoplifting,2023,6
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Theft from the person,2023,2
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Vehicle crime,2023,17
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Violence and sexual offences,2023,192
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Anti-social behaviour,2024,47
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Bicycle theft,2024,1
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Burglary,2024,43
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Criminal damage and arson,2024,67
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Drugs,2024,10
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Other crime,2024,20
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Other theft,2024,68
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Possession of weapons,2024,10
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Public order,2024,44
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Shoplifting,2024,8
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Theft from the person,2024,2
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Vehicle crime,2024,26
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Violence and sexual offences,2024,309
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Anti-social behaviour,2025,63
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Bicycle theft,2025,4
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Burglary,2025,26
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Criminal damage and arson,2025,60
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Drugs,2025,24
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Other crime,2025,28
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Other theft,2025,56
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Possession of weapons,2025,12
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Public order,2025,61
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Robbery,2025,1
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Shoplifting,2025,12
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Vehicle crime,2025,26
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Violence and sexual offences,2025,390
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Anti-social behaviour,2026,15
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Burglary,2026,12
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Criminal damage and arson,2026,21
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Drugs,2026,6
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Other crime,2026,5
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Other theft,2026,29
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Possession of weapons,2026,1
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Public order,2026,14
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Robbery,2026,1
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Shoplifting,2026,4
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Vehicle crime,2026,10
+BURY ST. EDMUNDS,West Suffolk,SUFFOLK,Violence and sexual offences,2026,120
+COLCHESTER,Babergh,SUFFOLK,Anti-social behaviour,2023,825
+COLCHESTER,Babergh,SUFFOLK,Burglary,2023,872
+COLCHESTER,Babergh,SUFFOLK,Criminal damage and arson,2023,753
+COLCHESTER,Babergh,SUFFOLK,Drugs,2023,39
+COLCHESTER,Babergh,SUFFOLK,Other crime,2023,214
+COLCHESTER,Babergh,SUFFOLK,Other theft,2023,833
+COLCHESTER,Babergh,SUFFOLK,Possession of weapons,2023,62
+COLCHESTER,Babergh,SUFFOLK,Public order,2023,650
+COLCHESTER,Babergh,SUFFOLK,Vehicle crime,2023,391
+COLCHESTER,Babergh,SUFFOLK,Violence and sexual offences,2023,2486
+COLCHESTER,Babergh,SUFFOLK,Anti-social behaviour,2024,442
+COLCHESTER,Babergh,SUFFOLK,Burglary,2024,2203
+COLCHESTER,Babergh,SUFFOLK,Criminal damage and arson,2024,1331
+COLCHESTER,Babergh,SUFFOLK,Other crime,2024,305
+COLCHESTER,Babergh,SUFFOLK,Other theft,2024,1482
+COLCHESTER,Babergh,SUFFOLK,Possession of weapons,2024,175
+COLCHESTER,Babergh,SUFFOLK,Public order,2024,600
+COLCHESTER,Babergh,SUFFOLK,Theft from the person,2024,62
+COLCHESTER,Babergh,SUFFOLK,Vehicle crime,2024,521
+COLCHESTER,Babergh,SUFFOLK,Violence and sexual offences,2024,4710
+COLCHESTER,Babergh,SUFFOLK,Anti-social behaviour,2025,856
+COLCHESTER,Babergh,SUFFOLK,Burglary,2025,871
+COLCHESTER,Babergh,SUFFOLK,Criminal damage and arson,2025,1638
+COLCHESTER,Babergh,SUFFOLK,Drugs,2025,39
+COLCHESTER,Babergh,SUFFOLK,Other crime,2025,346
+COLCHESTER,Babergh,SUFFOLK,Other theft,2025,927
+COLCHESTER,Babergh,SUFFOLK,Possession of weapons,2025,349
+COLCHESTER,Babergh,SUFFOLK,Public order,2025,557
+COLCHESTER,Babergh,SUFFOLK,Robbery,2025,35
+COLCHESTER,Babergh,SUFFOLK,Vehicle crime,2025,823
+COLCHESTER,Babergh,SUFFOLK,Violence and sexual offences,2025,5636
+COLCHESTER,Babergh,SUFFOLK,Anti-social behaviour,2026,404
+COLCHESTER,Babergh,SUFFOLK,Burglary,2026,403
+COLCHESTER,Babergh,SUFFOLK,Criminal damage and arson,2026,345
+COLCHESTER,Babergh,SUFFOLK,Drugs,2026,39
+COLCHESTER,Babergh,SUFFOLK,Other crime,2026,144
+COLCHESTER,Babergh,SUFFOLK,Other theft,2026,437
+COLCHESTER,Babergh,SUFFOLK,Public order,2026,295
+COLCHESTER,Babergh,SUFFOLK,Robbery,2026,35
+COLCHESTER,Babergh,SUFFOLK,Shoplifting,2026,78
+COLCHESTER,Babergh,SUFFOLK,Vehicle crime,2026,387
+COLCHESTER,Babergh,SUFFOLK,Violence and sexual offences,2026,1875
+ELY,West Suffolk,SUFFOLK,Anti-social behaviour,2023,12
+ELY,West Suffolk,SUFFOLK,Bicycle theft,2023,2
+ELY,West Suffolk,SUFFOLK,Burglary,2023,14
+ELY,West Suffolk,SUFFOLK,Criminal damage and arson,2023,12
+ELY,West Suffolk,SUFFOLK,Drugs,2023,10
+ELY,West Suffolk,SUFFOLK,Other crime,2023,5
+ELY,West Suffolk,SUFFOLK,Other theft,2023,9
+ELY,West Suffolk,SUFFOLK,Possession of weapons,2023,2
+ELY,West Suffolk,SUFFOLK,Public order,2023,12
+ELY,West Suffolk,SUFFOLK,Vehicle crime,2023,20
+ELY,West Suffolk,SUFFOLK,Violence and sexual offences,2023,75
+ELY,West Suffolk,SUFFOLK,Anti-social behaviour,2024,4
+ELY,West Suffolk,SUFFOLK,Burglary,2024,12
+ELY,West Suffolk,SUFFOLK,Criminal damage and arson,2024,14
+ELY,West Suffolk,SUFFOLK,Drugs,2024,1
+ELY,West Suffolk,SUFFOLK,Other crime,2024,6
+ELY,West Suffolk,SUFFOLK,Other theft,2024,25
+ELY,West Suffolk,SUFFOLK,Possession of weapons,2024,4
+ELY,West Suffolk,SUFFOLK,Public order,2024,7
+ELY,West Suffolk,SUFFOLK,Vehicle crime,2024,13
+ELY,West Suffolk,SUFFOLK,Violence and sexual offences,2024,90
+ELY,West Suffolk,SUFFOLK,Anti-social behaviour,2025,20
+ELY,West Suffolk,SUFFOLK,Burglary,2025,12
+ELY,West Suffolk,SUFFOLK,Criminal damage and arson,2025,19
+ELY,West Suffolk,SUFFOLK,Drugs,2025,5
+ELY,West Suffolk,SUFFOLK,Other crime,2025,5
+ELY,West Suffolk,SUFFOLK,Other theft,2025,18
+ELY,West Suffolk,SUFFOLK,Possession of weapons,2025,6
+ELY,West Suffolk,SUFFOLK,Public order,2025,12
+ELY,West Suffolk,SUFFOLK,Shoplifting,2025,2
+ELY,West Suffolk,SUFFOLK,Theft from the person,2025,1
+ELY,West Suffolk,SUFFOLK,Vehicle crime,2025,11
+ELY,West Suffolk,SUFFOLK,Violence and sexual offences,2025,101
+ELY,West Suffolk,SUFFOLK,Anti-social behaviour,2026,3
+ELY,West Suffolk,SUFFOLK,Burglary,2026,7
+ELY,West Suffolk,SUFFOLK,Criminal damage and arson,2026,8
+ELY,West Suffolk,SUFFOLK,Drugs,2026,2
+ELY,West Suffolk,SUFFOLK,Other crime,2026,1
+ELY,West Suffolk,SUFFOLK,Other theft,2026,11
+ELY,West Suffolk,SUFFOLK,Possession of weapons,2026,4
+ELY,West Suffolk,SUFFOLK,Public order,2026,3
+ELY,West Suffolk,SUFFOLK,Robbery,2026,2
+ELY,West Suffolk,SUFFOLK,Vehicle crime,2026,2
+ELY,West Suffolk,SUFFOLK,Violence and sexual offences,2026,29
+EYE,Mid Suffolk,SUFFOLK,Anti-social behaviour,2023,2002
+EYE,Mid Suffolk,SUFFOLK,Burglary,2023,687
+EYE,Mid Suffolk,SUFFOLK,Criminal damage and arson,2023,1817
+EYE,Mid Suffolk,SUFFOLK,Drugs,2023,225
+EYE,Mid Suffolk,SUFFOLK,Other crime,2023,462
+EYE,Mid Suffolk,SUFFOLK,Other theft,2023,1149
+EYE,Mid Suffolk,SUFFOLK,Possession of weapons,2023,220
+EYE,Mid Suffolk,SUFFOLK,Public order,2023,1311
+EYE,Mid Suffolk,SUFFOLK,Robbery,2023,109
+EYE,Mid Suffolk,SUFFOLK,Shoplifting,2023,354
+EYE,Mid Suffolk,SUFFOLK,Theft from the person,2023,60
+EYE,Mid Suffolk,SUFFOLK,Vehicle crime,2023,457
+EYE,Mid Suffolk,SUFFOLK,Violence and sexual offences,2023,4794
+EYE,Mid Suffolk,SUFFOLK,Anti-social behaviour,2024,2196
+EYE,Mid Suffolk,SUFFOLK,Bicycle theft,2024,153
+EYE,Mid Suffolk,SUFFOLK,Burglary,2024,1408
+EYE,Mid Suffolk,SUFFOLK,Criminal damage and arson,2024,2107
+EYE,Mid Suffolk,SUFFOLK,Drugs,2024,284
+EYE,Mid Suffolk,SUFFOLK,Other crime,2024,413
+EYE,Mid Suffolk,SUFFOLK,Other theft,2024,1506
+EYE,Mid Suffolk,SUFFOLK,Possession of weapons,2024,322
+EYE,Mid Suffolk,SUFFOLK,Public order,2024,1267
+EYE,Mid Suffolk,SUFFOLK,Robbery,2024,50
+EYE,Mid Suffolk,SUFFOLK,Shoplifting,2024,236
+EYE,Mid Suffolk,SUFFOLK,Theft from the person,2024,110
+EYE,Mid Suffolk,SUFFOLK,Vehicle crime,2024,813
+EYE,Mid Suffolk,SUFFOLK,Violence and sexual offences,2024,9355
+EYE,Mid Suffolk,SUFFOLK,Anti-social behaviour,2025,1905
+EYE,Mid Suffolk,SUFFOLK,Bicycle theft,2025,49
+EYE,Mid Suffolk,SUFFOLK,Burglary,2025,1696
+EYE,Mid Suffolk,SUFFOLK,Criminal damage and arson,2025,1999
+EYE,Mid Suffolk,SUFFOLK,Drugs,2025,217
+EYE,Mid Suffolk,SUFFOLK,Other crime,2025,901
+EYE,Mid Suffolk,SUFFOLK,Other theft,2025,1997
+EYE,Mid Suffolk,SUFFOLK,Possession of weapons,2025,150
+EYE,Mid Suffolk,SUFFOLK,Public order,2025,1424
+EYE,Mid Suffolk,SUFFOLK,Robbery,2025,98
+EYE,Mid Suffolk,SUFFOLK,Shoplifting,2025,678
+EYE,Mid Suffolk,SUFFOLK,Vehicle crime,2025,921
+EYE,Mid Suffolk,SUFFOLK,Violence and sexual offences,2025,8639
+EYE,Mid Suffolk,SUFFOLK,Anti-social behaviour,2026,216
+EYE,Mid Suffolk,SUFFOLK,Bicycle theft,2026,120
+EYE,Mid Suffolk,SUFFOLK,Burglary,2026,411
+EYE,Mid Suffolk,SUFFOLK,Criminal damage and arson,2026,361
+EYE,Mid Suffolk,SUFFOLK,Drugs,2026,60
+EYE,Mid Suffolk,SUFFOLK,Other crime,2026,87
+EYE,Mid Suffolk,SUFFOLK,Other theft,2026,413
+EYE,Mid Suffolk,SUFFOLK,Possession of weapons,2026,99
+EYE,Mid Suffolk,SUFFOLK,Public order,2026,255
+EYE,Mid Suffolk,SUFFOLK,Vehicle crime,2026,167
+EYE,Mid Suffolk,SUFFOLK,Violence and sexual offences,2026,4056
+FELIXSTOWE,East Suffolk,SUFFOLK,Anti-social behaviour,2023,8030
+FELIXSTOWE,East Suffolk,SUFFOLK,Bicycle theft,2023,700
+FELIXSTOWE,East Suffolk,SUFFOLK,Burglary,2023,985
+FELIXSTOWE,East Suffolk,SUFFOLK,Criminal damage and arson,2023,5342
+FELIXSTOWE,East Suffolk,SUFFOLK,Drugs,2023,1651
+FELIXSTOWE,East Suffolk,SUFFOLK,Other crime,2023,899
+FELIXSTOWE,East Suffolk,SUFFOLK,Other theft,2023,3217
+FELIXSTOWE,East Suffolk,SUFFOLK,Possession of weapons,2023,819
+FELIXSTOWE,East Suffolk,SUFFOLK,Public order,2023,4529
+FELIXSTOWE,East Suffolk,SUFFOLK,Robbery,2023,356
+FELIXSTOWE,East Suffolk,SUFFOLK,Shoplifting,2023,1895
+FELIXSTOWE,East Suffolk,SUFFOLK,Theft from the person,2023,213
+FELIXSTOWE,East Suffolk,SUFFOLK,Vehicle crime,2023,756
+FELIXSTOWE,East Suffolk,SUFFOLK,Violence and sexual offences,2023,21699
+FELIXSTOWE,East Suffolk,SUFFOLK,Anti-social behaviour,2024,7633
+FELIXSTOWE,East Suffolk,SUFFOLK,Bicycle theft,2024,427
+FELIXSTOWE,East Suffolk,SUFFOLK,Burglary,2024,1012
+FELIXSTOWE,East Suffolk,SUFFOLK,Criminal damage and arson,2024,6011
+FELIXSTOWE,East Suffolk,SUFFOLK,Drugs,2024,2045
+FELIXSTOWE,East Suffolk,SUFFOLK,Other crime,2024,1502
+FELIXSTOWE,East Suffolk,SUFFOLK,Other theft,2024,5405
+FELIXSTOWE,East Suffolk,SUFFOLK,Possession of weapons,2024,752
+FELIXSTOWE,East Suffolk,SUFFOLK,Public order,2024,4701
+FELIXSTOWE,East Suffolk,SUFFOLK,Robbery,2024,396
+FELIXSTOWE,East Suffolk,SUFFOLK,Shoplifting,2024,4405
+FELIXSTOWE,East Suffolk,SUFFOLK,Theft from the person,2024,355
+FELIXSTOWE,East Suffolk,SUFFOLK,Vehicle crime,2024,1982
+FELIXSTOWE,East Suffolk,SUFFOLK,Violence and sexual offences,2024,28480
+FELIXSTOWE,East Suffolk,SUFFOLK,Anti-social behaviour,2025,5490
+FELIXSTOWE,East Suffolk,SUFFOLK,Bicycle theft,2025,828
+FELIXSTOWE,East Suffolk,SUFFOLK,Burglary,2025,1116
+FELIXSTOWE,East Suffolk,SUFFOLK,Criminal damage and arson,2025,5639
+FELIXSTOWE,East Suffolk,SUFFOLK,Drugs,2025,1681
+FELIXSTOWE,East Suffolk,SUFFOLK,Other crime,2025,1878
+FELIXSTOWE,East Suffolk,SUFFOLK,Other theft,2025,4200
+FELIXSTOWE,East Suffolk,SUFFOLK,Possession of weapons,2025,715
+FELIXSTOWE,East Suffolk,SUFFOLK,Public order,2025,4081
+FELIXSTOWE,East Suffolk,SUFFOLK,Robbery,2025,212
+FELIXSTOWE,East Suffolk,SUFFOLK,Shoplifting,2025,4567
+FELIXSTOWE,East Suffolk,SUFFOLK,Theft from the person,2025,199
+FELIXSTOWE,East Suffolk,SUFFOLK,Vehicle crime,2025,1344
+FELIXSTOWE,East Suffolk,SUFFOLK,Violence and sexual offences,2025,27295
+FELIXSTOWE,East Suffolk,SUFFOLK,Anti-social behaviour,2026,1766
+FELIXSTOWE,East Suffolk,SUFFOLK,Bicycle theft,2026,350
+FELIXSTOWE,East Suffolk,SUFFOLK,Burglary,2026,756
+FELIXSTOWE,East Suffolk,SUFFOLK,Criminal damage and arson,2026,1346
+FELIXSTOWE,East Suffolk,SUFFOLK,Drugs,2026,265
+FELIXSTOWE,East Suffolk,SUFFOLK,Other crime,2026,531
+FELIXSTOWE,East Suffolk,SUFFOLK,Other theft,2026,1292
+FELIXSTOWE,East Suffolk,SUFFOLK,Possession of weapons,2026,348
+FELIXSTOWE,East Suffolk,SUFFOLK,Public order,2026,1202
+FELIXSTOWE,East Suffolk,SUFFOLK,Robbery,2026,86
+FELIXSTOWE,East Suffolk,SUFFOLK,Shoplifting,2026,1222
+FELIXSTOWE,East Suffolk,SUFFOLK,Theft from the person,2026,93
+FELIXSTOWE,East Suffolk,SUFFOLK,Vehicle crime,2026,756
+FELIXSTOWE,East Suffolk,SUFFOLK,Violence and sexual offences,2026,8519
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Anti-social behaviour,2023,16
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Bicycle theft,2023,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Burglary,2023,5
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Criminal damage and arson,2023,5
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Other crime,2023,2
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Other theft,2023,4
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Possession of weapons,2023,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Public order,2023,9
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Shoplifting,2023,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Vehicle crime,2023,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Violence and sexual offences,2023,18
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Anti-social behaviour,2024,4
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Bicycle theft,2024,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Burglary,2024,5
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Criminal damage and arson,2024,9
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Drugs,2024,3
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Other crime,2024,2
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Other theft,2024,3
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Public order,2024,9
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Shoplifting,2024,9
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Theft from the person,2024,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Violence and sexual offences,2024,36
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Anti-social behaviour,2025,10
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Bicycle theft,2025,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Burglary,2025,4
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Criminal damage and arson,2025,5
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Other crime,2025,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Other theft,2025,3
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Possession of weapons,2025,3
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Public order,2025,4
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Shoplifting,2025,5
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Vehicle crime,2025,3
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Violence and sexual offences,2025,40
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Anti-social behaviour,2026,2
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Burglary,2026,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Criminal damage and arson,2026,3
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Other crime,2026,1
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Public order,2026,2
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Shoplifting,2026,2
+"FRAMLINGHAM, WOODBRIDGE",East Suffolk,SUFFOLK,Violence and sexual offences,2026,14
+HADLEIGH,Babergh,SUFFOLK,Anti-social behaviour,2023,18
+HADLEIGH,Babergh,SUFFOLK,Bicycle theft,2023,1
+HADLEIGH,Babergh,SUFFOLK,Burglary,2023,2
+HADLEIGH,Babergh,SUFFOLK,Criminal damage and arson,2023,4
+HADLEIGH,Babergh,SUFFOLK,Drugs,2023,2
+HADLEIGH,Babergh,SUFFOLK,Other crime,2023,3
+HADLEIGH,Babergh,SUFFOLK,Other theft,2023,5
+HADLEIGH,Babergh,SUFFOLK,Possession of weapons,2023,1
+HADLEIGH,Babergh,SUFFOLK,Public order,2023,10
+HADLEIGH,Babergh,SUFFOLK,Violence and sexual offences,2023,25
+HADLEIGH,Babergh,SUFFOLK,Anti-social behaviour,2024,9
+HADLEIGH,Babergh,SUFFOLK,Burglary,2024,4
+HADLEIGH,Babergh,SUFFOLK,Criminal damage and arson,2024,16
+HADLEIGH,Babergh,SUFFOLK,Drugs,2024,1
+HADLEIGH,Babergh,SUFFOLK,Other crime,2024,6
+HADLEIGH,Babergh,SUFFOLK,Other theft,2024,4
+HADLEIGH,Babergh,SUFFOLK,Possession of weapons,2024,2
+HADLEIGH,Babergh,SUFFOLK,Public order,2024,12
+HADLEIGH,Babergh,SUFFOLK,Vehicle crime,2024,3
+HADLEIGH,Babergh,SUFFOLK,Violence and sexual offences,2024,55
+HADLEIGH,Babergh,SUFFOLK,Anti-social behaviour,2025,9
+HADLEIGH,Babergh,SUFFOLK,Burglary,2025,5
+HADLEIGH,Babergh,SUFFOLK,Criminal damage and arson,2025,16
+HADLEIGH,Babergh,SUFFOLK,Other crime,2025,1
+HADLEIGH,Babergh,SUFFOLK,Other theft,2025,9
+HADLEIGH,Babergh,SUFFOLK,Possession of weapons,2025,1
+HADLEIGH,Babergh,SUFFOLK,Public order,2025,13
+HADLEIGH,Babergh,SUFFOLK,Vehicle crime,2025,3
+HADLEIGH,Babergh,SUFFOLK,Violence and sexual offences,2025,59
+HADLEIGH,Babergh,SUFFOLK,Anti-social behaviour,2026,2
+HADLEIGH,Babergh,SUFFOLK,Burglary,2026,2
+HADLEIGH,Babergh,SUFFOLK,Criminal damage and arson,2026,3
+HADLEIGH,Babergh,SUFFOLK,Other crime,2026,1
+HADLEIGH,Babergh,SUFFOLK,Other theft,2026,4
+HADLEIGH,Babergh,SUFFOLK,Public order,2026,1
+HADLEIGH,Babergh,SUFFOLK,Shoplifting,2026,1
+HADLEIGH,Babergh,SUFFOLK,Violence and sexual offences,2026,10
+HALESWORTH,East Suffolk,SUFFOLK,Anti-social behaviour,2023,2448
+HALESWORTH,East Suffolk,SUFFOLK,Bicycle theft,2023,68
+HALESWORTH,East Suffolk,SUFFOLK,Burglary,2023,1371
+HALESWORTH,East Suffolk,SUFFOLK,Criminal damage and arson,2023,2024
+HALESWORTH,East Suffolk,SUFFOLK,Drugs,2023,183
+HALESWORTH,East Suffolk,SUFFOLK,Other crime,2023,536
+HALESWORTH,East Suffolk,SUFFOLK,Other theft,2023,2002
+HALESWORTH,East Suffolk,SUFFOLK,Possession of weapons,2023,168
+HALESWORTH,East Suffolk,SUFFOLK,Public order,2023,1082
+HALESWORTH,East Suffolk,SUFFOLK,Robbery,2023,53
+HALESWORTH,East Suffolk,SUFFOLK,Shoplifting,2023,519
+HALESWORTH,East Suffolk,SUFFOLK,Vehicle crime,2023,736
+HALESWORTH,East Suffolk,SUFFOLK,Violence and sexual offences,2023,7001
+HALESWORTH,East Suffolk,SUFFOLK,Anti-social behaviour,2024,2583
+HALESWORTH,East Suffolk,SUFFOLK,Bicycle theft,2024,106
+HALESWORTH,East Suffolk,SUFFOLK,Burglary,2024,1539
+HALESWORTH,East Suffolk,SUFFOLK,Criminal damage and arson,2024,2820
+HALESWORTH,East Suffolk,SUFFOLK,Drugs,2024,435
+HALESWORTH,East Suffolk,SUFFOLK,Other crime,2024,1305
+HALESWORTH,East Suffolk,SUFFOLK,Other theft,2024,2838
+HALESWORTH,East Suffolk,SUFFOLK,Possession of weapons,2024,140
+HALESWORTH,East Suffolk,SUFFOLK,Public order,2024,1843
+HALESWORTH,East Suffolk,SUFFOLK,Shoplifting,2024,651
+HALESWORTH,East Suffolk,SUFFOLK,Theft from the person,2024,47
+HALESWORTH,East Suffolk,SUFFOLK,Vehicle crime,2024,648
+HALESWORTH,East Suffolk,SUFFOLK,Violence and sexual offences,2024,9464
+HALESWORTH,East Suffolk,SUFFOLK,Anti-social behaviour,2025,4179
+HALESWORTH,East Suffolk,SUFFOLK,Bicycle theft,2025,360
+HALESWORTH,East Suffolk,SUFFOLK,Burglary,2025,2757
+HALESWORTH,East Suffolk,SUFFOLK,Criminal damage and arson,2025,2466
+HALESWORTH,East Suffolk,SUFFOLK,Drugs,2025,536
+HALESWORTH,East Suffolk,SUFFOLK,Other crime,2025,942
+HALESWORTH,East Suffolk,SUFFOLK,Other theft,2025,2411
+HALESWORTH,East Suffolk,SUFFOLK,Possession of weapons,2025,280
+HALESWORTH,East Suffolk,SUFFOLK,Public order,2025,1165
+HALESWORTH,East Suffolk,SUFFOLK,Robbery,2025,59
+HALESWORTH,East Suffolk,SUFFOLK,Shoplifting,2025,598
+HALESWORTH,East Suffolk,SUFFOLK,Theft from the person,2025,612
+HALESWORTH,East Suffolk,SUFFOLK,Vehicle crime,2025,751
+HALESWORTH,East Suffolk,SUFFOLK,Violence and sexual offences,2025,12043
+HALESWORTH,East Suffolk,SUFFOLK,Anti-social behaviour,2026,578
+HALESWORTH,East Suffolk,SUFFOLK,Burglary,2026,606
+HALESWORTH,East Suffolk,SUFFOLK,Criminal damage and arson,2026,1400
+HALESWORTH,East Suffolk,SUFFOLK,Drugs,2026,305
+HALESWORTH,East Suffolk,SUFFOLK,Other crime,2026,357
+HALESWORTH,East Suffolk,SUFFOLK,Other theft,2026,732
+HALESWORTH,East Suffolk,SUFFOLK,Possession of weapons,2026,330
+HALESWORTH,East Suffolk,SUFFOLK,Public order,2026,573
+HALESWORTH,East Suffolk,SUFFOLK,Robbery,2026,53
+HALESWORTH,East Suffolk,SUFFOLK,Shoplifting,2026,53
+HALESWORTH,East Suffolk,SUFFOLK,Vehicle crime,2026,437
+HALESWORTH,East Suffolk,SUFFOLK,Violence and sexual offences,2026,4362
+HAVERHILL,West Suffolk,SUFFOLK,Anti-social behaviour,2023,6304
+HAVERHILL,West Suffolk,SUFFOLK,Bicycle theft,2023,81
+HAVERHILL,West Suffolk,SUFFOLK,Burglary,2023,1183
+HAVERHILL,West Suffolk,SUFFOLK,Criminal damage and arson,2023,4923
+HAVERHILL,West Suffolk,SUFFOLK,Drugs,2023,1495
+HAVERHILL,West Suffolk,SUFFOLK,Other crime,2023,1512
+HAVERHILL,West Suffolk,SUFFOLK,Other theft,2023,2746
+HAVERHILL,West Suffolk,SUFFOLK,Possession of weapons,2023,862
+HAVERHILL,West Suffolk,SUFFOLK,Public order,2023,4419
+HAVERHILL,West Suffolk,SUFFOLK,Robbery,2023,58
+HAVERHILL,West Suffolk,SUFFOLK,Shoplifting,2023,1670
+HAVERHILL,West Suffolk,SUFFOLK,Theft from the person,2023,97
+HAVERHILL,West Suffolk,SUFFOLK,Vehicle crime,2023,1023
+HAVERHILL,West Suffolk,SUFFOLK,Violence and sexual offences,2023,24043
+HAVERHILL,West Suffolk,SUFFOLK,Anti-social behaviour,2024,5459
+HAVERHILL,West Suffolk,SUFFOLK,Bicycle theft,2024,263
+HAVERHILL,West Suffolk,SUFFOLK,Burglary,2024,2789
+HAVERHILL,West Suffolk,SUFFOLK,Criminal damage and arson,2024,7873
+HAVERHILL,West Suffolk,SUFFOLK,Drugs,2024,2185
+HAVERHILL,West Suffolk,SUFFOLK,Other crime,2024,1537
+HAVERHILL,West Suffolk,SUFFOLK,Other theft,2024,4519
+HAVERHILL,West Suffolk,SUFFOLK,Possession of weapons,2024,1295
+HAVERHILL,West Suffolk,SUFFOLK,Public order,2024,5250
+HAVERHILL,West Suffolk,SUFFOLK,Robbery,2024,330
+HAVERHILL,West Suffolk,SUFFOLK,Shoplifting,2024,2652
+HAVERHILL,West Suffolk,SUFFOLK,Theft from the person,2024,408
+HAVERHILL,West Suffolk,SUFFOLK,Vehicle crime,2024,3057
+HAVERHILL,West Suffolk,SUFFOLK,Violence and sexual offences,2024,32936
+HAVERHILL,West Suffolk,SUFFOLK,Anti-social behaviour,2025,5095
+HAVERHILL,West Suffolk,SUFFOLK,Bicycle theft,2025,333
+HAVERHILL,West Suffolk,SUFFOLK,Burglary,2025,2712
+HAVERHILL,West Suffolk,SUFFOLK,Criminal damage and arson,2025,7133
+HAVERHILL,West Suffolk,SUFFOLK,Drugs,2025,2004
+HAVERHILL,West Suffolk,SUFFOLK,Other crime,2025,2155
+HAVERHILL,West Suffolk,SUFFOLK,Other theft,2025,5634
+HAVERHILL,West Suffolk,SUFFOLK,Possession of weapons,2025,1606
+HAVERHILL,West Suffolk,SUFFOLK,Public order,2025,6226
+HAVERHILL,West Suffolk,SUFFOLK,Robbery,2025,400
+HAVERHILL,West Suffolk,SUFFOLK,Shoplifting,2025,3341
+HAVERHILL,West Suffolk,SUFFOLK,Theft from the person,2025,240
+HAVERHILL,West Suffolk,SUFFOLK,Vehicle crime,2025,2560
+HAVERHILL,West Suffolk,SUFFOLK,Violence and sexual offences,2025,35063
+HAVERHILL,West Suffolk,SUFFOLK,Anti-social behaviour,2026,1846
+HAVERHILL,West Suffolk,SUFFOLK,Bicycle theft,2026,55
+HAVERHILL,West Suffolk,SUFFOLK,Burglary,2026,1263
+HAVERHILL,West Suffolk,SUFFOLK,Criminal damage and arson,2026,2949
+HAVERHILL,West Suffolk,SUFFOLK,Drugs,2026,798
+HAVERHILL,West Suffolk,SUFFOLK,Other crime,2026,1087
+HAVERHILL,West Suffolk,SUFFOLK,Other theft,2026,2474
+HAVERHILL,West Suffolk,SUFFOLK,Possession of weapons,2026,572
+HAVERHILL,West Suffolk,SUFFOLK,Public order,2026,1784
+HAVERHILL,West Suffolk,SUFFOLK,Robbery,2026,253
+HAVERHILL,West Suffolk,SUFFOLK,Shoplifting,2026,1124
+HAVERHILL,West Suffolk,SUFFOLK,Theft from the person,2026,38
+HAVERHILL,West Suffolk,SUFFOLK,Vehicle crime,2026,789
+HAVERHILL,West Suffolk,SUFFOLK,Violence and sexual offences,2026,12672
+HITCHAM,Babergh,SUFFOLK,Anti-social behaviour,2023,4
+HITCHAM,Babergh,SUFFOLK,Burglary,2023,2
+HITCHAM,Babergh,SUFFOLK,Criminal damage and arson,2023,5
+HITCHAM,Babergh,SUFFOLK,Other crime,2023,1
+HITCHAM,Babergh,SUFFOLK,Other theft,2023,1
+HITCHAM,Babergh,SUFFOLK,Public order,2023,7
+HITCHAM,Babergh,SUFFOLK,Vehicle crime,2023,1
+HITCHAM,Babergh,SUFFOLK,Violence and sexual offences,2023,19
+HITCHAM,Babergh,SUFFOLK,Anti-social behaviour,2024,2
+HITCHAM,Babergh,SUFFOLK,Burglary,2024,7
+HITCHAM,Babergh,SUFFOLK,Criminal damage and arson,2024,9
+HITCHAM,Babergh,SUFFOLK,Other crime,2024,1
+HITCHAM,Babergh,SUFFOLK,Other theft,2024,10
+HITCHAM,Babergh,SUFFOLK,Public order,2024,2
+HITCHAM,Babergh,SUFFOLK,Robbery,2024,2
+HITCHAM,Babergh,SUFFOLK,Violence and sexual offences,2024,35
+HITCHAM,Babergh,SUFFOLK,Anti-social behaviour,2025,2
+HITCHAM,Babergh,SUFFOLK,Burglary,2025,7
+HITCHAM,Babergh,SUFFOLK,Criminal damage and arson,2025,5
+HITCHAM,Babergh,SUFFOLK,Other crime,2025,5
+HITCHAM,Babergh,SUFFOLK,Other theft,2025,5
+HITCHAM,Babergh,SUFFOLK,Possession of weapons,2025,1
+HITCHAM,Babergh,SUFFOLK,Public order,2025,2
+HITCHAM,Babergh,SUFFOLK,Vehicle crime,2025,2
+HITCHAM,Babergh,SUFFOLK,Violence and sexual offences,2025,36
+HITCHAM,Babergh,SUFFOLK,Burglary,2026,2
+HITCHAM,Babergh,SUFFOLK,Other crime,2026,1
+HITCHAM,Babergh,SUFFOLK,Other theft,2026,4
+HITCHAM,Babergh,SUFFOLK,Public order,2026,2
+HITCHAM,Babergh,SUFFOLK,Vehicle crime,2026,2
+HITCHAM,Babergh,SUFFOLK,Violence and sexual offences,2026,8
+IPSWICH,Ipswich,SUFFOLK,Anti-social behaviour,2023,64326
+IPSWICH,Ipswich,SUFFOLK,Bicycle theft,2023,6327
+IPSWICH,Ipswich,SUFFOLK,Burglary,2023,15381
+IPSWICH,Ipswich,SUFFOLK,Criminal damage and arson,2023,37691
+IPSWICH,Ipswich,SUFFOLK,Drugs,2023,11095
+IPSWICH,Ipswich,SUFFOLK,Other crime,2023,8719
+IPSWICH,Ipswich,SUFFOLK,Other theft,2023,29098
+IPSWICH,Ipswich,SUFFOLK,Possession of weapons,2023,5567
+IPSWICH,Ipswich,SUFFOLK,Public order,2023,38949
+IPSWICH,Ipswich,SUFFOLK,Robbery,2023,3254
+IPSWICH,Ipswich,SUFFOLK,Shoplifting,2023,49996
+IPSWICH,Ipswich,SUFFOLK,Theft from the person,2023,4488
+IPSWICH,Ipswich,SUFFOLK,Vehicle crime,2023,14576
+IPSWICH,Ipswich,SUFFOLK,Violence and sexual offences,2023,179017
+IPSWICH,Ipswich,SUFFOLK,Anti-social behaviour,2024,48181
+IPSWICH,Ipswich,SUFFOLK,Bicycle theft,2024,6305
+IPSWICH,Ipswich,SUFFOLK,Burglary,2024,20514
+IPSWICH,Ipswich,SUFFOLK,Criminal damage and arson,2024,57309
+IPSWICH,Ipswich,SUFFOLK,Drugs,2024,15720
+IPSWICH,Ipswich,SUFFOLK,Other crime,2024,16615
+IPSWICH,Ipswich,SUFFOLK,Other theft,2024,41293
+IPSWICH,Ipswich,SUFFOLK,Possession of weapons,2024,8324
+IPSWICH,Ipswich,SUFFOLK,Public order,2024,52828
+IPSWICH,Ipswich,SUFFOLK,Robbery,2024,4459
+IPSWICH,Ipswich,SUFFOLK,Shoplifting,2024,70141
+IPSWICH,Ipswich,SUFFOLK,Theft from the person,2024,6533
+IPSWICH,Ipswich,SUFFOLK,Vehicle crime,2024,27249
+IPSWICH,Ipswich,SUFFOLK,Violence and sexual offences,2024,258644
+IPSWICH,Ipswich,SUFFOLK,Anti-social behaviour,2025,47286
+IPSWICH,Ipswich,SUFFOLK,Bicycle theft,2025,6670
+IPSWICH,Ipswich,SUFFOLK,Burglary,2025,16344
+IPSWICH,Ipswich,SUFFOLK,Criminal damage and arson,2025,51812
+IPSWICH,Ipswich,SUFFOLK,Drugs,2025,19033
+IPSWICH,Ipswich,SUFFOLK,Other crime,2025,15629
+IPSWICH,Ipswich,SUFFOLK,Other theft,2025,40749
+IPSWICH,Ipswich,SUFFOLK,Possession of weapons,2025,9162
+IPSWICH,Ipswich,SUFFOLK,Public order,2025,43702
+IPSWICH,Ipswich,SUFFOLK,Robbery,2025,4642
+IPSWICH,Ipswich,SUFFOLK,Shoplifting,2025,81172
+IPSWICH,Ipswich,SUFFOLK,Theft from the person,2025,4826
+IPSWICH,Ipswich,SUFFOLK,Vehicle crime,2025,28175
+IPSWICH,Ipswich,SUFFOLK,Violence and sexual offences,2025,246979
+IPSWICH,Ipswich,SUFFOLK,Anti-social behaviour,2026,12636
+IPSWICH,Ipswich,SUFFOLK,Bicycle theft,2026,1525
+IPSWICH,Ipswich,SUFFOLK,Burglary,2026,7086
+IPSWICH,Ipswich,SUFFOLK,Criminal damage and arson,2026,15793
+IPSWICH,Ipswich,SUFFOLK,Drugs,2026,4808
+IPSWICH,Ipswich,SUFFOLK,Other crime,2026,5793
+IPSWICH,Ipswich,SUFFOLK,Other theft,2026,13569
+IPSWICH,Ipswich,SUFFOLK,Possession of weapons,2026,2586
+IPSWICH,Ipswich,SUFFOLK,Public order,2026,12974
+IPSWICH,Ipswich,SUFFOLK,Robbery,2026,1441
+IPSWICH,Ipswich,SUFFOLK,Shoplifting,2026,35226
+IPSWICH,Ipswich,SUFFOLK,Theft from the person,2026,1383
+IPSWICH,Ipswich,SUFFOLK,Vehicle crime,2026,10164
+IPSWICH,Ipswich,SUFFOLK,Violence and sexual offences,2026,86850
+LEISTON,East Suffolk,SUFFOLK,Anti-social behaviour,2023,2104
+LEISTON,East Suffolk,SUFFOLK,Burglary,2023,481
+LEISTON,East Suffolk,SUFFOLK,Criminal damage and arson,2023,1044
+LEISTON,East Suffolk,SUFFOLK,Drugs,2023,247
+LEISTON,East Suffolk,SUFFOLK,Other crime,2023,294
+LEISTON,East Suffolk,SUFFOLK,Other theft,2023,921
+LEISTON,East Suffolk,SUFFOLK,Possession of weapons,2023,129
+LEISTON,East Suffolk,SUFFOLK,Public order,2023,799
+LEISTON,East Suffolk,SUFFOLK,Robbery,2023,51
+LEISTON,East Suffolk,SUFFOLK,Shoplifting,2023,595
+LEISTON,East Suffolk,SUFFOLK,Theft from the person,2023,69
+LEISTON,East Suffolk,SUFFOLK,Vehicle crime,2023,207
+LEISTON,East Suffolk,SUFFOLK,Violence and sexual offences,2023,5659
+LEISTON,East Suffolk,SUFFOLK,Anti-social behaviour,2024,1283
+LEISTON,East Suffolk,SUFFOLK,Burglary,2024,716
+LEISTON,East Suffolk,SUFFOLK,Criminal damage and arson,2024,1982
+LEISTON,East Suffolk,SUFFOLK,Drugs,2024,517
+LEISTON,East Suffolk,SUFFOLK,Other crime,2024,343
+LEISTON,East Suffolk,SUFFOLK,Other theft,2024,1351
+LEISTON,East Suffolk,SUFFOLK,Possession of weapons,2024,363
+LEISTON,East Suffolk,SUFFOLK,Public order,2024,1439
+LEISTON,East Suffolk,SUFFOLK,Shoplifting,2024,261
+LEISTON,East Suffolk,SUFFOLK,Vehicle crime,2024,633
+LEISTON,East Suffolk,SUFFOLK,Violence and sexual offences,2024,8132
+LEISTON,East Suffolk,SUFFOLK,Anti-social behaviour,2025,1419
+LEISTON,East Suffolk,SUFFOLK,Bicycle theft,2025,109
+LEISTON,East Suffolk,SUFFOLK,Burglary,2025,387
+LEISTON,East Suffolk,SUFFOLK,Criminal damage and arson,2025,1289
+LEISTON,East Suffolk,SUFFOLK,Drugs,2025,408
+LEISTON,East Suffolk,SUFFOLK,Other crime,2025,443
+LEISTON,East Suffolk,SUFFOLK,Other theft,2025,881
+LEISTON,East Suffolk,SUFFOLK,Possession of weapons,2025,209
+LEISTON,East Suffolk,SUFFOLK,Public order,2025,873
+LEISTON,East Suffolk,SUFFOLK,Robbery,2025,156
+LEISTON,East Suffolk,SUFFOLK,Shoplifting,2025,735
+LEISTON,East Suffolk,SUFFOLK,Theft from the person,2025,44
+LEISTON,East Suffolk,SUFFOLK,Vehicle crime,2025,493
+LEISTON,East Suffolk,SUFFOLK,Violence and sexual offences,2025,8307
+LEISTON,East Suffolk,SUFFOLK,Anti-social behaviour,2026,414
+LEISTON,East Suffolk,SUFFOLK,Bicycle theft,2026,35
+LEISTON,East Suffolk,SUFFOLK,Burglary,2026,148
+LEISTON,East Suffolk,SUFFOLK,Criminal damage and arson,2026,620
+LEISTON,East Suffolk,SUFFOLK,Drugs,2026,139
+LEISTON,East Suffolk,SUFFOLK,Other crime,2026,102
+LEISTON,East Suffolk,SUFFOLK,Other theft,2026,438
+LEISTON,East Suffolk,SUFFOLK,Possession of weapons,2026,50
+LEISTON,East Suffolk,SUFFOLK,Public order,2026,182
+LEISTON,East Suffolk,SUFFOLK,Shoplifting,2026,175
+LEISTON,East Suffolk,SUFFOLK,Theft from the person,2026,51
+LEISTON,East Suffolk,SUFFOLK,Vehicle crime,2026,86
+LEISTON,East Suffolk,SUFFOLK,Violence and sexual offences,2026,2798
+LOWESTOFT,East Suffolk,SUFFOLK,Anti-social behaviour,2023,24914
+LOWESTOFT,East Suffolk,SUFFOLK,Bicycle theft,2023,2442
+LOWESTOFT,East Suffolk,SUFFOLK,Burglary,2023,5878
+LOWESTOFT,East Suffolk,SUFFOLK,Criminal damage and arson,2023,18166
+LOWESTOFT,East Suffolk,SUFFOLK,Drugs,2023,3710
+LOWESTOFT,East Suffolk,SUFFOLK,Other crime,2023,3845
+LOWESTOFT,East Suffolk,SUFFOLK,Other theft,2023,9359
+LOWESTOFT,East Suffolk,SUFFOLK,Possession of weapons,2023,1970
+LOWESTOFT,East Suffolk,SUFFOLK,Public order,2023,11859
+LOWESTOFT,East Suffolk,SUFFOLK,Robbery,2023,683
+LOWESTOFT,East Suffolk,SUFFOLK,Shoplifting,2023,9535
+LOWESTOFT,East Suffolk,SUFFOLK,Theft from the person,2023,740
+LOWESTOFT,East Suffolk,SUFFOLK,Vehicle crime,2023,6354
+LOWESTOFT,East Suffolk,SUFFOLK,Violence and sexual offences,2023,70147
+LOWESTOFT,East Suffolk,SUFFOLK,Anti-social behaviour,2024,21684
+LOWESTOFT,East Suffolk,SUFFOLK,Bicycle theft,2024,3174
+LOWESTOFT,East Suffolk,SUFFOLK,Burglary,2024,7646
+LOWESTOFT,East Suffolk,SUFFOLK,Criminal damage and arson,2024,23542
+LOWESTOFT,East Suffolk,SUFFOLK,Drugs,2024,5109
+LOWESTOFT,East Suffolk,SUFFOLK,Other crime,2024,5149
+LOWESTOFT,East Suffolk,SUFFOLK,Other theft,2024,14855
+LOWESTOFT,East Suffolk,SUFFOLK,Possession of weapons,2024,2590
+LOWESTOFT,East Suffolk,SUFFOLK,Public order,2024,13140
+LOWESTOFT,East Suffolk,SUFFOLK,Robbery,2024,1022
+LOWESTOFT,East Suffolk,SUFFOLK,Shoplifting,2024,16223
+LOWESTOFT,East Suffolk,SUFFOLK,Theft from the person,2024,1485
+LOWESTOFT,East Suffolk,SUFFOLK,Vehicle crime,2024,8910
+LOWESTOFT,East Suffolk,SUFFOLK,Violence and sexual offences,2024,94618
+LOWESTOFT,East Suffolk,SUFFOLK,Anti-social behaviour,2025,23721
+LOWESTOFT,East Suffolk,SUFFOLK,Bicycle theft,2025,2772
+LOWESTOFT,East Suffolk,SUFFOLK,Burglary,2025,8258
+LOWESTOFT,East Suffolk,SUFFOLK,Criminal damage and arson,2025,22286
+LOWESTOFT,East Suffolk,SUFFOLK,Drugs,2025,5188
+LOWESTOFT,East Suffolk,SUFFOLK,Other crime,2025,5131
+LOWESTOFT,East Suffolk,SUFFOLK,Other theft,2025,11952
+LOWESTOFT,East Suffolk,SUFFOLK,Possession of weapons,2025,2233
+LOWESTOFT,East Suffolk,SUFFOLK,Public order,2025,11239
+LOWESTOFT,East Suffolk,SUFFOLK,Robbery,2025,1226
+LOWESTOFT,East Suffolk,SUFFOLK,Shoplifting,2025,15910
+LOWESTOFT,East Suffolk,SUFFOLK,Theft from the person,2025,1169
+LOWESTOFT,East Suffolk,SUFFOLK,Vehicle crime,2025,8453
+LOWESTOFT,East Suffolk,SUFFOLK,Violence and sexual offences,2025,87433
+LOWESTOFT,East Suffolk,SUFFOLK,Anti-social behaviour,2026,7862
+LOWESTOFT,East Suffolk,SUFFOLK,Bicycle theft,2026,1133
+LOWESTOFT,East Suffolk,SUFFOLK,Burglary,2026,2622
+LOWESTOFT,East Suffolk,SUFFOLK,Criminal damage and arson,2026,8123
+LOWESTOFT,East Suffolk,SUFFOLK,Drugs,2026,1651
+LOWESTOFT,East Suffolk,SUFFOLK,Other crime,2026,1403
+LOWESTOFT,East Suffolk,SUFFOLK,Other theft,2026,3848
+LOWESTOFT,East Suffolk,SUFFOLK,Possession of weapons,2026,1138
+LOWESTOFT,East Suffolk,SUFFOLK,Public order,2026,3590
+LOWESTOFT,East Suffolk,SUFFOLK,Robbery,2026,375
+LOWESTOFT,East Suffolk,SUFFOLK,Shoplifting,2026,5958
+LOWESTOFT,East Suffolk,SUFFOLK,Theft from the person,2026,637
+LOWESTOFT,East Suffolk,SUFFOLK,Vehicle crime,2026,4023
+LOWESTOFT,East Suffolk,SUFFOLK,Violence and sexual offences,2026,28511
+MANNINGTREE,Babergh,SUFFOLK,Anti-social behaviour,2023,294
+MANNINGTREE,Babergh,SUFFOLK,Burglary,2023,56
+MANNINGTREE,Babergh,SUFFOLK,Criminal damage and arson,2023,230
+MANNINGTREE,Babergh,SUFFOLK,Drugs,2023,2
+MANNINGTREE,Babergh,SUFFOLK,Other crime,2023,6
+MANNINGTREE,Babergh,SUFFOLK,Other theft,2023,120
+MANNINGTREE,Babergh,SUFFOLK,Possession of weapons,2023,56
+MANNINGTREE,Babergh,SUFFOLK,Public order,2023,290
+MANNINGTREE,Babergh,SUFFOLK,Violence and sexual offences,2023,1200
+MANNINGTREE,Babergh,SUFFOLK,Anti-social behaviour,2024,215
+MANNINGTREE,Babergh,SUFFOLK,Burglary,2024,284
+MANNINGTREE,Babergh,SUFFOLK,Criminal damage and arson,2024,14
+MANNINGTREE,Babergh,SUFFOLK,Other crime,2024,172
+MANNINGTREE,Babergh,SUFFOLK,Other theft,2024,215
+MANNINGTREE,Babergh,SUFFOLK,Possession of weapons,2024,35
+MANNINGTREE,Babergh,SUFFOLK,Public order,2024,178
+MANNINGTREE,Babergh,SUFFOLK,Vehicle crime,2024,352
+MANNINGTREE,Babergh,SUFFOLK,Violence and sexual offences,2024,1105
+MANNINGTREE,Babergh,SUFFOLK,Anti-social behaviour,2025,860
+MANNINGTREE,Babergh,SUFFOLK,Bicycle theft,2025,56
+MANNINGTREE,Babergh,SUFFOLK,Burglary,2025,145
+MANNINGTREE,Babergh,SUFFOLK,Criminal damage and arson,2025,420
+MANNINGTREE,Babergh,SUFFOLK,Drugs,2025,89
+MANNINGTREE,Babergh,SUFFOLK,Other crime,2025,114
+MANNINGTREE,Babergh,SUFFOLK,Other theft,2025,232
+MANNINGTREE,Babergh,SUFFOLK,Possession of weapons,2025,2
+MANNINGTREE,Babergh,SUFFOLK,Public order,2025,58
+MANNINGTREE,Babergh,SUFFOLK,Shoplifting,2025,56
+MANNINGTREE,Babergh,SUFFOLK,Vehicle crime,2025,118
+MANNINGTREE,Babergh,SUFFOLK,Violence and sexual offences,2025,1167
+MANNINGTREE,Babergh,SUFFOLK,Anti-social behaviour,2026,112
+MANNINGTREE,Babergh,SUFFOLK,Burglary,2026,120
+MANNINGTREE,Babergh,SUFFOLK,Criminal damage and arson,2026,31
+MANNINGTREE,Babergh,SUFFOLK,Drugs,2026,33
+MANNINGTREE,Babergh,SUFFOLK,Other crime,2026,99
+MANNINGTREE,Babergh,SUFFOLK,Other theft,2026,31
+MANNINGTREE,Babergh,SUFFOLK,Possession of weapons,2026,31
+MANNINGTREE,Babergh,SUFFOLK,Public order,2026,2
+MANNINGTREE,Babergh,SUFFOLK,Shoplifting,2026,60
+MANNINGTREE,Babergh,SUFFOLK,Vehicle crime,2026,62
+MANNINGTREE,Babergh,SUFFOLK,Violence and sexual offences,2026,312
+MILDENHALL,West Suffolk,SUFFOLK,Anti-social behaviour,2023,37
+MILDENHALL,West Suffolk,SUFFOLK,Bicycle theft,2023,2
+MILDENHALL,West Suffolk,SUFFOLK,Burglary,2023,3
+MILDENHALL,West Suffolk,SUFFOLK,Criminal damage and arson,2023,24
+MILDENHALL,West Suffolk,SUFFOLK,Drugs,2023,6
+MILDENHALL,West Suffolk,SUFFOLK,Other crime,2023,5
+MILDENHALL,West Suffolk,SUFFOLK,Other theft,2023,10
+MILDENHALL,West Suffolk,SUFFOLK,Possession of weapons,2023,2
+MILDENHALL,West Suffolk,SUFFOLK,Public order,2023,30
+MILDENHALL,West Suffolk,SUFFOLK,Shoplifting,2023,15
+MILDENHALL,West Suffolk,SUFFOLK,Theft from the person,2023,1
+MILDENHALL,West Suffolk,SUFFOLK,Vehicle crime,2023,3
+MILDENHALL,West Suffolk,SUFFOLK,Violence and sexual offences,2023,96
+MILDENHALL,West Suffolk,SUFFOLK,Anti-social behaviour,2024,23
+MILDENHALL,West Suffolk,SUFFOLK,Bicycle theft,2024,2
+MILDENHALL,West Suffolk,SUFFOLK,Burglary,2024,6
+MILDENHALL,West Suffolk,SUFFOLK,Criminal damage and arson,2024,36
+MILDENHALL,West Suffolk,SUFFOLK,Drugs,2024,6
+MILDENHALL,West Suffolk,SUFFOLK,Other crime,2024,7
+MILDENHALL,West Suffolk,SUFFOLK,Other theft,2024,27
+MILDENHALL,West Suffolk,SUFFOLK,Possession of weapons,2024,2
+MILDENHALL,West Suffolk,SUFFOLK,Public order,2024,41
+MILDENHALL,West Suffolk,SUFFOLK,Robbery,2024,1
+MILDENHALL,West Suffolk,SUFFOLK,Shoplifting,2024,39
+MILDENHALL,West Suffolk,SUFFOLK,Theft from the person,2024,4
+MILDENHALL,West Suffolk,SUFFOLK,Vehicle crime,2024,8
+MILDENHALL,West Suffolk,SUFFOLK,Violence and sexual offences,2024,101
+MILDENHALL,West Suffolk,SUFFOLK,Anti-social behaviour,2025,21
+MILDENHALL,West Suffolk,SUFFOLK,Bicycle theft,2025,5
+MILDENHALL,West Suffolk,SUFFOLK,Burglary,2025,10
+MILDENHALL,West Suffolk,SUFFOLK,Criminal damage and arson,2025,23
+MILDENHALL,West Suffolk,SUFFOLK,Drugs,2025,7
+MILDENHALL,West Suffolk,SUFFOLK,Other crime,2025,8
+MILDENHALL,West Suffolk,SUFFOLK,Other theft,2025,32
+MILDENHALL,West Suffolk,SUFFOLK,Possession of weapons,2025,5
+MILDENHALL,West Suffolk,SUFFOLK,Public order,2025,40
+MILDENHALL,West Suffolk,SUFFOLK,Robbery,2025,2
+MILDENHALL,West Suffolk,SUFFOLK,Shoplifting,2025,56
+MILDENHALL,West Suffolk,SUFFOLK,Theft from the person,2025,4
+MILDENHALL,West Suffolk,SUFFOLK,Vehicle crime,2025,6
+MILDENHALL,West Suffolk,SUFFOLK,Violence and sexual offences,2025,121
+MILDENHALL,West Suffolk,SUFFOLK,Anti-social behaviour,2026,1
+MILDENHALL,West Suffolk,SUFFOLK,Bicycle theft,2026,1
+MILDENHALL,West Suffolk,SUFFOLK,Burglary,2026,3
+MILDENHALL,West Suffolk,SUFFOLK,Criminal damage and arson,2026,8
+MILDENHALL,West Suffolk,SUFFOLK,Drugs,2026,1
+MILDENHALL,West Suffolk,SUFFOLK,Other crime,2026,3
+MILDENHALL,West Suffolk,SUFFOLK,Other theft,2026,6
+MILDENHALL,West Suffolk,SUFFOLK,Possession of weapons,2026,1
+MILDENHALL,West Suffolk,SUFFOLK,Public order,2026,2
+MILDENHALL,West Suffolk,SUFFOLK,Shoplifting,2026,17
+MILDENHALL,West Suffolk,SUFFOLK,Theft from the person,2026,3
+MILDENHALL,West Suffolk,SUFFOLK,Vehicle crime,2026,4
+MILDENHALL,West Suffolk,SUFFOLK,Violence and sexual offences,2026,31
+NEWMARKET,West Suffolk,SUFFOLK,Anti-social behaviour,2023,4370
+NEWMARKET,West Suffolk,SUFFOLK,Bicycle theft,2023,452
+NEWMARKET,West Suffolk,SUFFOLK,Burglary,2023,1791
+NEWMARKET,West Suffolk,SUFFOLK,Criminal damage and arson,2023,4327
+NEWMARKET,West Suffolk,SUFFOLK,Drugs,2023,1382
+NEWMARKET,West Suffolk,SUFFOLK,Other crime,2023,884
+NEWMARKET,West Suffolk,SUFFOLK,Other theft,2023,3265
+NEWMARKET,West Suffolk,SUFFOLK,Possession of weapons,2023,418
+NEWMARKET,West Suffolk,SUFFOLK,Public order,2023,3682
+NEWMARKET,West Suffolk,SUFFOLK,Robbery,2023,221
+NEWMARKET,West Suffolk,SUFFOLK,Shoplifting,2023,4442
+NEWMARKET,West Suffolk,SUFFOLK,Theft from the person,2023,277
+NEWMARKET,West Suffolk,SUFFOLK,Vehicle crime,2023,2103
+NEWMARKET,West Suffolk,SUFFOLK,Violence and sexual offences,2023,19221
+NEWMARKET,West Suffolk,SUFFOLK,Anti-social behaviour,2024,3587
+NEWMARKET,West Suffolk,SUFFOLK,Bicycle theft,2024,516
+NEWMARKET,West Suffolk,SUFFOLK,Burglary,2024,2681
+NEWMARKET,West Suffolk,SUFFOLK,Criminal damage and arson,2024,4980
+NEWMARKET,West Suffolk,SUFFOLK,Drugs,2024,2410
+NEWMARKET,West Suffolk,SUFFOLK,Other crime,2024,2341
+NEWMARKET,West Suffolk,SUFFOLK,Other theft,2024,6138
+NEWMARKET,West Suffolk,SUFFOLK,Possession of weapons,2024,1094
+NEWMARKET,West Suffolk,SUFFOLK,Public order,2024,4064
+NEWMARKET,West Suffolk,SUFFOLK,Robbery,2024,225
+NEWMARKET,West Suffolk,SUFFOLK,Shoplifting,2024,6825
+NEWMARKET,West Suffolk,SUFFOLK,Theft from the person,2024,612
+NEWMARKET,West Suffolk,SUFFOLK,Vehicle crime,2024,3000
+NEWMARKET,West Suffolk,SUFFOLK,Violence and sexual offences,2024,27933
+NEWMARKET,West Suffolk,SUFFOLK,Anti-social behaviour,2025,3221
+NEWMARKET,West Suffolk,SUFFOLK,Bicycle theft,2025,769
+NEWMARKET,West Suffolk,SUFFOLK,Burglary,2025,3568
+NEWMARKET,West Suffolk,SUFFOLK,Criminal damage and arson,2025,6425
+NEWMARKET,West Suffolk,SUFFOLK,Drugs,2025,2236
+NEWMARKET,West Suffolk,SUFFOLK,Other crime,2025,2374
+NEWMARKET,West Suffolk,SUFFOLK,Other theft,2025,4424
+NEWMARKET,West Suffolk,SUFFOLK,Possession of weapons,2025,1177
+NEWMARKET,West Suffolk,SUFFOLK,Public order,2025,4974
+NEWMARKET,West Suffolk,SUFFOLK,Robbery,2025,463
+NEWMARKET,West Suffolk,SUFFOLK,Shoplifting,2025,5720
+NEWMARKET,West Suffolk,SUFFOLK,Theft from the person,2025,561
+NEWMARKET,West Suffolk,SUFFOLK,Vehicle crime,2025,3058
+NEWMARKET,West Suffolk,SUFFOLK,Violence and sexual offences,2025,29250
+NEWMARKET,West Suffolk,SUFFOLK,Anti-social behaviour,2026,730
+NEWMARKET,West Suffolk,SUFFOLK,Bicycle theft,2026,194
+NEWMARKET,West Suffolk,SUFFOLK,Burglary,2026,1653
+NEWMARKET,West Suffolk,SUFFOLK,Criminal damage and arson,2026,1502
+NEWMARKET,West Suffolk,SUFFOLK,Drugs,2026,782
+NEWMARKET,West Suffolk,SUFFOLK,Other crime,2026,844
+NEWMARKET,West Suffolk,SUFFOLK,Other theft,2026,1959
+NEWMARKET,West Suffolk,SUFFOLK,Possession of weapons,2026,255
+NEWMARKET,West Suffolk,SUFFOLK,Public order,2026,1271
+NEWMARKET,West Suffolk,SUFFOLK,Robbery,2026,175
+NEWMARKET,West Suffolk,SUFFOLK,Shoplifting,2026,1868
+NEWMARKET,West Suffolk,SUFFOLK,Theft from the person,2026,93
+NEWMARKET,West Suffolk,SUFFOLK,Vehicle crime,2026,1460
+NEWMARKET,West Suffolk,SUFFOLK,Violence and sexual offences,2026,8576
+NR COLCHESTER,Babergh,SUFFOLK,Anti-social behaviour,2023,3
+NR COLCHESTER,Babergh,SUFFOLK,Burglary,2023,3
+NR COLCHESTER,Babergh,SUFFOLK,Criminal damage and arson,2023,3
+NR COLCHESTER,Babergh,SUFFOLK,Other crime,2023,1
+NR COLCHESTER,Babergh,SUFFOLK,Other theft,2023,3
+NR COLCHESTER,Babergh,SUFFOLK,Possession of weapons,2023,1
+NR COLCHESTER,Babergh,SUFFOLK,Public order,2023,4
+NR COLCHESTER,Babergh,SUFFOLK,Vehicle crime,2023,3
+NR COLCHESTER,Babergh,SUFFOLK,Violence and sexual offences,2023,9
+NR COLCHESTER,Babergh,SUFFOLK,Anti-social behaviour,2024,1
+NR COLCHESTER,Babergh,SUFFOLK,Burglary,2024,20
+NR COLCHESTER,Babergh,SUFFOLK,Criminal damage and arson,2024,4
+NR COLCHESTER,Babergh,SUFFOLK,Other crime,2024,1
+NR COLCHESTER,Babergh,SUFFOLK,Other theft,2024,7
+NR COLCHESTER,Babergh,SUFFOLK,Possession of weapons,2024,1
+NR COLCHESTER,Babergh,SUFFOLK,Public order,2024,2
+NR COLCHESTER,Babergh,SUFFOLK,Vehicle crime,2024,3
+NR COLCHESTER,Babergh,SUFFOLK,Violence and sexual offences,2024,30
+NR COLCHESTER,Babergh,SUFFOLK,Anti-social behaviour,2025,6
+NR COLCHESTER,Babergh,SUFFOLK,Burglary,2025,4
+NR COLCHESTER,Babergh,SUFFOLK,Criminal damage and arson,2025,7
+NR COLCHESTER,Babergh,SUFFOLK,Other crime,2025,1
+NR COLCHESTER,Babergh,SUFFOLK,Other theft,2025,5
+NR COLCHESTER,Babergh,SUFFOLK,Possession of weapons,2025,3
+NR COLCHESTER,Babergh,SUFFOLK,Public order,2025,3
+NR COLCHESTER,Babergh,SUFFOLK,Vehicle crime,2025,6
+NR COLCHESTER,Babergh,SUFFOLK,Violence and sexual offences,2025,21
+NR COLCHESTER,Babergh,SUFFOLK,Burglary,2026,1
+NR COLCHESTER,Babergh,SUFFOLK,Criminal damage and arson,2026,2
+NR COLCHESTER,Babergh,SUFFOLK,Other theft,2026,3
+NR COLCHESTER,Babergh,SUFFOLK,Vehicle crime,2026,1
+NR COLCHESTER,Babergh,SUFFOLK,Violence and sexual offences,2026,3
+NR THETFORD,West Suffolk,SUFFOLK,Anti-social behaviour,2023,7
+NR THETFORD,West Suffolk,SUFFOLK,Criminal damage and arson,2023,1
+NR THETFORD,West Suffolk,SUFFOLK,Drugs,2023,1
+NR THETFORD,West Suffolk,SUFFOLK,Other theft,2023,5
+NR THETFORD,West Suffolk,SUFFOLK,Public order,2023,2
+NR THETFORD,West Suffolk,SUFFOLK,Vehicle crime,2023,3
+NR THETFORD,West Suffolk,SUFFOLK,Violence and sexual offences,2023,33
+NR THETFORD,West Suffolk,SUFFOLK,Anti-social behaviour,2024,3
+NR THETFORD,West Suffolk,SUFFOLK,Burglary,2024,7
+NR THETFORD,West Suffolk,SUFFOLK,Criminal damage and arson,2024,5
+NR THETFORD,West Suffolk,SUFFOLK,Other crime,2024,1
+NR THETFORD,West Suffolk,SUFFOLK,Other theft,2024,6
+NR THETFORD,West Suffolk,SUFFOLK,Possession of weapons,2024,1
+NR THETFORD,West Suffolk,SUFFOLK,Public order,2024,6
+NR THETFORD,West Suffolk,SUFFOLK,Shoplifting,2024,1
+NR THETFORD,West Suffolk,SUFFOLK,Vehicle crime,2024,2
+NR THETFORD,West Suffolk,SUFFOLK,Violence and sexual offences,2024,34
+NR THETFORD,West Suffolk,SUFFOLK,Anti-social behaviour,2025,2
+NR THETFORD,West Suffolk,SUFFOLK,Burglary,2025,6
+NR THETFORD,West Suffolk,SUFFOLK,Criminal damage and arson,2025,7
+NR THETFORD,West Suffolk,SUFFOLK,Drugs,2025,4
+NR THETFORD,West Suffolk,SUFFOLK,Other crime,2025,2
+NR THETFORD,West Suffolk,SUFFOLK,Other theft,2025,5
+NR THETFORD,West Suffolk,SUFFOLK,Possession of weapons,2025,2
+NR THETFORD,West Suffolk,SUFFOLK,Public order,2025,2
+NR THETFORD,West Suffolk,SUFFOLK,Shoplifting,2025,1
+NR THETFORD,West Suffolk,SUFFOLK,Vehicle crime,2025,2
+NR THETFORD,West Suffolk,SUFFOLK,Violence and sexual offences,2025,25
+NR THETFORD,West Suffolk,SUFFOLK,Anti-social behaviour,2026,2
+NR THETFORD,West Suffolk,SUFFOLK,Burglary,2026,6
+NR THETFORD,West Suffolk,SUFFOLK,Other theft,2026,3
+NR THETFORD,West Suffolk,SUFFOLK,Public order,2026,1
+NR THETFORD,West Suffolk,SUFFOLK,Violence and sexual offences,2026,5
+ROUGHAM,West Suffolk,SUFFOLK,Anti-social behaviour,2023,6
+ROUGHAM,West Suffolk,SUFFOLK,Burglary,2023,5
+ROUGHAM,West Suffolk,SUFFOLK,Criminal damage and arson,2023,9
+ROUGHAM,West Suffolk,SUFFOLK,Drugs,2023,3
+ROUGHAM,West Suffolk,SUFFOLK,Other crime,2023,3
+ROUGHAM,West Suffolk,SUFFOLK,Other theft,2023,7
+ROUGHAM,West Suffolk,SUFFOLK,Public order,2023,1
+ROUGHAM,West Suffolk,SUFFOLK,Shoplifting,2023,2
+ROUGHAM,West Suffolk,SUFFOLK,Vehicle crime,2023,1
+ROUGHAM,West Suffolk,SUFFOLK,Violence and sexual offences,2023,31
+ROUGHAM,West Suffolk,SUFFOLK,Anti-social behaviour,2024,9
+ROUGHAM,West Suffolk,SUFFOLK,Burglary,2024,10
+ROUGHAM,West Suffolk,SUFFOLK,Criminal damage and arson,2024,17
+ROUGHAM,West Suffolk,SUFFOLK,Other crime,2024,2
+ROUGHAM,West Suffolk,SUFFOLK,Other theft,2024,16
+ROUGHAM,West Suffolk,SUFFOLK,Possession of weapons,2024,1
+ROUGHAM,West Suffolk,SUFFOLK,Public order,2024,7
+ROUGHAM,West Suffolk,SUFFOLK,Shoplifting,2024,2
+ROUGHAM,West Suffolk,SUFFOLK,Vehicle crime,2024,8
+ROUGHAM,West Suffolk,SUFFOLK,Violence and sexual offences,2024,60
+ROUGHAM,West Suffolk,SUFFOLK,Anti-social behaviour,2025,17
+ROUGHAM,West Suffolk,SUFFOLK,Bicycle theft,2025,2
+ROUGHAM,West Suffolk,SUFFOLK,Burglary,2025,3
+ROUGHAM,West Suffolk,SUFFOLK,Criminal damage and arson,2025,22
+ROUGHAM,West Suffolk,SUFFOLK,Drugs,2025,6
+ROUGHAM,West Suffolk,SUFFOLK,Other crime,2025,6
+ROUGHAM,West Suffolk,SUFFOLK,Other theft,2025,15
+ROUGHAM,West Suffolk,SUFFOLK,Possession of weapons,2025,2
+ROUGHAM,West Suffolk,SUFFOLK,Public order,2025,20
+ROUGHAM,West Suffolk,SUFFOLK,Shoplifting,2025,2
+ROUGHAM,West Suffolk,SUFFOLK,Vehicle crime,2025,7
+ROUGHAM,West Suffolk,SUFFOLK,Violence and sexual offences,2025,81
+ROUGHAM,West Suffolk,SUFFOLK,Anti-social behaviour,2026,1
+ROUGHAM,West Suffolk,SUFFOLK,Burglary,2026,2
+ROUGHAM,West Suffolk,SUFFOLK,Criminal damage and arson,2026,3
+ROUGHAM,West Suffolk,SUFFOLK,Drugs,2026,1
+ROUGHAM,West Suffolk,SUFFOLK,Other crime,2026,1
+ROUGHAM,West Suffolk,SUFFOLK,Other theft,2026,7
+ROUGHAM,West Suffolk,SUFFOLK,Public order,2026,4
+ROUGHAM,West Suffolk,SUFFOLK,Vehicle crime,2026,1
+ROUGHAM,West Suffolk,SUFFOLK,Violence and sexual offences,2026,23
+SAXMUNDHAM,East Suffolk,SUFFOLK,Anti-social behaviour,2023,3721
+SAXMUNDHAM,East Suffolk,SUFFOLK,Bicycle theft,2023,132
+SAXMUNDHAM,East Suffolk,SUFFOLK,Burglary,2023,1831
+SAXMUNDHAM,East Suffolk,SUFFOLK,Criminal damage and arson,2023,2180
+SAXMUNDHAM,East Suffolk,SUFFOLK,Drugs,2023,836
+SAXMUNDHAM,East Suffolk,SUFFOLK,Other crime,2023,671
+SAXMUNDHAM,East Suffolk,SUFFOLK,Other theft,2023,2674
+SAXMUNDHAM,East Suffolk,SUFFOLK,Possession of weapons,2023,283
+SAXMUNDHAM,East Suffolk,SUFFOLK,Public order,2023,1897
+SAXMUNDHAM,East Suffolk,SUFFOLK,Robbery,2023,65
+SAXMUNDHAM,East Suffolk,SUFFOLK,Shoplifting,2023,260
+SAXMUNDHAM,East Suffolk,SUFFOLK,Theft from the person,2023,64
+SAXMUNDHAM,East Suffolk,SUFFOLK,Vehicle crime,2023,1386
+SAXMUNDHAM,East Suffolk,SUFFOLK,Violence and sexual offences,2023,10144
+SAXMUNDHAM,East Suffolk,SUFFOLK,Anti-social behaviour,2024,3285
+SAXMUNDHAM,East Suffolk,SUFFOLK,Bicycle theft,2024,149
+SAXMUNDHAM,East Suffolk,SUFFOLK,Burglary,2024,2626
+SAXMUNDHAM,East Suffolk,SUFFOLK,Criminal damage and arson,2024,4972
+SAXMUNDHAM,East Suffolk,SUFFOLK,Drugs,2024,1088
+SAXMUNDHAM,East Suffolk,SUFFOLK,Other crime,2024,1046
+SAXMUNDHAM,East Suffolk,SUFFOLK,Other theft,2024,3846
+SAXMUNDHAM,East Suffolk,SUFFOLK,Possession of weapons,2024,402
+SAXMUNDHAM,East Suffolk,SUFFOLK,Public order,2024,2752
+SAXMUNDHAM,East Suffolk,SUFFOLK,Robbery,2024,36
+SAXMUNDHAM,East Suffolk,SUFFOLK,Shoplifting,2024,2062
+SAXMUNDHAM,East Suffolk,SUFFOLK,Vehicle crime,2024,1321
+SAXMUNDHAM,East Suffolk,SUFFOLK,Violence and sexual offences,2024,14275
+SAXMUNDHAM,East Suffolk,SUFFOLK,Anti-social behaviour,2025,2845
+SAXMUNDHAM,East Suffolk,SUFFOLK,Bicycle theft,2025,114
+SAXMUNDHAM,East Suffolk,SUFFOLK,Burglary,2025,2288
+SAXMUNDHAM,East Suffolk,SUFFOLK,Criminal damage and arson,2025,3890
+SAXMUNDHAM,East Suffolk,SUFFOLK,Drugs,2025,1524
+SAXMUNDHAM,East Suffolk,SUFFOLK,Other crime,2025,1399
+SAXMUNDHAM,East Suffolk,SUFFOLK,Other theft,2025,2632
+SAXMUNDHAM,East Suffolk,SUFFOLK,Possession of weapons,2025,471
+SAXMUNDHAM,East Suffolk,SUFFOLK,Public order,2025,1842
+SAXMUNDHAM,East Suffolk,SUFFOLK,Robbery,2025,94
+SAXMUNDHAM,East Suffolk,SUFFOLK,Shoplifting,2025,516
+SAXMUNDHAM,East Suffolk,SUFFOLK,Theft from the person,2025,245
+SAXMUNDHAM,East Suffolk,SUFFOLK,Vehicle crime,2025,1377
+SAXMUNDHAM,East Suffolk,SUFFOLK,Violence and sexual offences,2025,17030
+SAXMUNDHAM,East Suffolk,SUFFOLK,Anti-social behaviour,2026,936
+SAXMUNDHAM,East Suffolk,SUFFOLK,Bicycle theft,2026,100
+SAXMUNDHAM,East Suffolk,SUFFOLK,Burglary,2026,604
+SAXMUNDHAM,East Suffolk,SUFFOLK,Criminal damage and arson,2026,644
+SAXMUNDHAM,East Suffolk,SUFFOLK,Drugs,2026,65
+SAXMUNDHAM,East Suffolk,SUFFOLK,Other crime,2026,345
+SAXMUNDHAM,East Suffolk,SUFFOLK,Other theft,2026,826
+SAXMUNDHAM,East Suffolk,SUFFOLK,Possession of weapons,2026,37
+SAXMUNDHAM,East Suffolk,SUFFOLK,Public order,2026,537
+SAXMUNDHAM,East Suffolk,SUFFOLK,Shoplifting,2026,341
+SAXMUNDHAM,East Suffolk,SUFFOLK,Theft from the person,2026,1
+SAXMUNDHAM,East Suffolk,SUFFOLK,Vehicle crime,2026,397
+SAXMUNDHAM,East Suffolk,SUFFOLK,Violence and sexual offences,2026,4930
+SOUTHWOLD,East Suffolk,SUFFOLK,Anti-social behaviour,2023,1206
+SOUTHWOLD,East Suffolk,SUFFOLK,Bicycle theft,2023,154
+SOUTHWOLD,East Suffolk,SUFFOLK,Burglary,2023,2958
+SOUTHWOLD,East Suffolk,SUFFOLK,Criminal damage and arson,2023,1827
+SOUTHWOLD,East Suffolk,SUFFOLK,Drugs,2023,71
+SOUTHWOLD,East Suffolk,SUFFOLK,Other crime,2023,128
+SOUTHWOLD,East Suffolk,SUFFOLK,Other theft,2023,1142
+SOUTHWOLD,East Suffolk,SUFFOLK,Possession of weapons,2023,71
+SOUTHWOLD,East Suffolk,SUFFOLK,Public order,2023,533
+SOUTHWOLD,East Suffolk,SUFFOLK,Robbery,2023,256
+SOUTHWOLD,East Suffolk,SUFFOLK,Shoplifting,2023,256
+SOUTHWOLD,East Suffolk,SUFFOLK,Vehicle crime,2023,71
+SOUTHWOLD,East Suffolk,SUFFOLK,Violence and sexual offences,2023,3688
+SOUTHWOLD,East Suffolk,SUFFOLK,Anti-social behaviour,2024,891
+SOUTHWOLD,East Suffolk,SUFFOLK,Bicycle theft,2024,256
+SOUTHWOLD,East Suffolk,SUFFOLK,Burglary,2024,2659
+SOUTHWOLD,East Suffolk,SUFFOLK,Criminal damage and arson,2024,3377
+SOUTHWOLD,East Suffolk,SUFFOLK,Drugs,2024,713
+SOUTHWOLD,East Suffolk,SUFFOLK,Other crime,2024,668
+SOUTHWOLD,East Suffolk,SUFFOLK,Other theft,2024,2007
+SOUTHWOLD,East Suffolk,SUFFOLK,Possession of weapons,2024,45
+SOUTHWOLD,East Suffolk,SUFFOLK,Public order,2024,682
+SOUTHWOLD,East Suffolk,SUFFOLK,Shoplifting,2024,922
+SOUTHWOLD,East Suffolk,SUFFOLK,Theft from the person,2024,128
+SOUTHWOLD,East Suffolk,SUFFOLK,Vehicle crime,2024,801
+SOUTHWOLD,East Suffolk,SUFFOLK,Violence and sexual offences,2024,6535
+SOUTHWOLD,East Suffolk,SUFFOLK,Anti-social behaviour,2025,2891
+SOUTHWOLD,East Suffolk,SUFFOLK,Bicycle theft,2025,45
+SOUTHWOLD,East Suffolk,SUFFOLK,Burglary,2025,3941
+SOUTHWOLD,East Suffolk,SUFFOLK,Criminal damage and arson,2025,3716
+SOUTHWOLD,East Suffolk,SUFFOLK,Drugs,2025,346
+SOUTHWOLD,East Suffolk,SUFFOLK,Other crime,2025,180
+SOUTHWOLD,East Suffolk,SUFFOLK,Other theft,2025,2483
+SOUTHWOLD,East Suffolk,SUFFOLK,Possession of weapons,2025,154
+SOUTHWOLD,East Suffolk,SUFFOLK,Public order,2025,1173
+SOUTHWOLD,East Suffolk,SUFFOLK,Shoplifting,2025,282
+SOUTHWOLD,East Suffolk,SUFFOLK,Theft from the person,2025,279
+SOUTHWOLD,East Suffolk,SUFFOLK,Vehicle crime,2025,891
+SOUTHWOLD,East Suffolk,SUFFOLK,Violence and sexual offences,2025,7624
+SOUTHWOLD,East Suffolk,SUFFOLK,Anti-social behaviour,2026,1109
+SOUTHWOLD,East Suffolk,SUFFOLK,Bicycle theft,2026,173
+SOUTHWOLD,East Suffolk,SUFFOLK,Burglary,2026,379
+SOUTHWOLD,East Suffolk,SUFFOLK,Criminal damage and arson,2026,862
+SOUTHWOLD,East Suffolk,SUFFOLK,Drugs,2026,71
+SOUTHWOLD,East Suffolk,SUFFOLK,Other crime,2026,225
+SOUTHWOLD,East Suffolk,SUFFOLK,Other theft,2026,597
+SOUTHWOLD,East Suffolk,SUFFOLK,Public order,2026,1102
+SOUTHWOLD,East Suffolk,SUFFOLK,Shoplifting,2026,512
+SOUTHWOLD,East Suffolk,SUFFOLK,Vehicle crime,2026,52
+SOUTHWOLD,East Suffolk,SUFFOLK,Violence and sexual offences,2026,1905
+STOWMARKET,Mid Suffolk,SUFFOLK,Anti-social behaviour,2023,8116
+STOWMARKET,Mid Suffolk,SUFFOLK,Bicycle theft,2023,767
+STOWMARKET,Mid Suffolk,SUFFOLK,Burglary,2023,3598
+STOWMARKET,Mid Suffolk,SUFFOLK,Criminal damage and arson,2023,4996
+STOWMARKET,Mid Suffolk,SUFFOLK,Drugs,2023,1442
+STOWMARKET,Mid Suffolk,SUFFOLK,Other crime,2023,1702
+STOWMARKET,Mid Suffolk,SUFFOLK,Other theft,2023,5390
+STOWMARKET,Mid Suffolk,SUFFOLK,Possession of weapons,2023,429
+STOWMARKET,Mid Suffolk,SUFFOLK,Public order,2023,5223
+STOWMARKET,Mid Suffolk,SUFFOLK,Robbery,2023,267
+STOWMARKET,Mid Suffolk,SUFFOLK,Shoplifting,2023,3083
+STOWMARKET,Mid Suffolk,SUFFOLK,Theft from the person,2023,199
+STOWMARKET,Mid Suffolk,SUFFOLK,Vehicle crime,2023,1859
+STOWMARKET,Mid Suffolk,SUFFOLK,Violence and sexual offences,2023,27720
+STOWMARKET,Mid Suffolk,SUFFOLK,Anti-social behaviour,2024,6039
+STOWMARKET,Mid Suffolk,SUFFOLK,Bicycle theft,2024,474
+STOWMARKET,Mid Suffolk,SUFFOLK,Burglary,2024,5120
+STOWMARKET,Mid Suffolk,SUFFOLK,Criminal damage and arson,2024,10746
+STOWMARKET,Mid Suffolk,SUFFOLK,Drugs,2024,2135
+STOWMARKET,Mid Suffolk,SUFFOLK,Other crime,2024,2660
+STOWMARKET,Mid Suffolk,SUFFOLK,Other theft,2024,9394
+STOWMARKET,Mid Suffolk,SUFFOLK,Possession of weapons,2024,1324
+STOWMARKET,Mid Suffolk,SUFFOLK,Public order,2024,6189
+STOWMARKET,Mid Suffolk,SUFFOLK,Robbery,2024,162
+STOWMARKET,Mid Suffolk,SUFFOLK,Shoplifting,2024,5956
+STOWMARKET,Mid Suffolk,SUFFOLK,Theft from the person,2024,536
+STOWMARKET,Mid Suffolk,SUFFOLK,Vehicle crime,2024,3521
+STOWMARKET,Mid Suffolk,SUFFOLK,Violence and sexual offences,2024,42806
+STOWMARKET,Mid Suffolk,SUFFOLK,Anti-social behaviour,2025,6434
+STOWMARKET,Mid Suffolk,SUFFOLK,Bicycle theft,2025,791
+STOWMARKET,Mid Suffolk,SUFFOLK,Burglary,2025,3800
+STOWMARKET,Mid Suffolk,SUFFOLK,Criminal damage and arson,2025,8951
+STOWMARKET,Mid Suffolk,SUFFOLK,Drugs,2025,3772
+STOWMARKET,Mid Suffolk,SUFFOLK,Other crime,2025,4716
+STOWMARKET,Mid Suffolk,SUFFOLK,Other theft,2025,8417
+STOWMARKET,Mid Suffolk,SUFFOLK,Possession of weapons,2025,1020
+STOWMARKET,Mid Suffolk,SUFFOLK,Public order,2025,6921
+STOWMARKET,Mid Suffolk,SUFFOLK,Robbery,2025,581
+STOWMARKET,Mid Suffolk,SUFFOLK,Shoplifting,2025,6175
+STOWMARKET,Mid Suffolk,SUFFOLK,Theft from the person,2025,132
+STOWMARKET,Mid Suffolk,SUFFOLK,Vehicle crime,2025,2957
+STOWMARKET,Mid Suffolk,SUFFOLK,Violence and sexual offences,2025,47252
+STOWMARKET,Mid Suffolk,SUFFOLK,Anti-social behaviour,2026,2351
+STOWMARKET,Mid Suffolk,SUFFOLK,Bicycle theft,2026,229
+STOWMARKET,Mid Suffolk,SUFFOLK,Burglary,2026,579
+STOWMARKET,Mid Suffolk,SUFFOLK,Criminal damage and arson,2026,1860
+STOWMARKET,Mid Suffolk,SUFFOLK,Drugs,2026,892
+STOWMARKET,Mid Suffolk,SUFFOLK,Other crime,2026,1021
+STOWMARKET,Mid Suffolk,SUFFOLK,Other theft,2026,1973
+STOWMARKET,Mid Suffolk,SUFFOLK,Possession of weapons,2026,250
+STOWMARKET,Mid Suffolk,SUFFOLK,Public order,2026,1510
+STOWMARKET,Mid Suffolk,SUFFOLK,Robbery,2026,437
+STOWMARKET,Mid Suffolk,SUFFOLK,Shoplifting,2026,2318
+STOWMARKET,Mid Suffolk,SUFFOLK,Theft from the person,2026,82
+STOWMARKET,Mid Suffolk,SUFFOLK,Vehicle crime,2026,1010
+STOWMARKET,Mid Suffolk,SUFFOLK,Violence and sexual offences,2026,16035
+SUDBURY,Babergh,SUFFOLK,Anti-social behaviour,2023,10090
+SUDBURY,Babergh,SUFFOLK,Bicycle theft,2023,620
+SUDBURY,Babergh,SUFFOLK,Burglary,2023,3201
+SUDBURY,Babergh,SUFFOLK,Criminal damage and arson,2023,7331
+SUDBURY,Babergh,SUFFOLK,Drugs,2023,1881
+SUDBURY,Babergh,SUFFOLK,Other crime,2023,2327
+SUDBURY,Babergh,SUFFOLK,Other theft,2023,6362
+SUDBURY,Babergh,SUFFOLK,Possession of weapons,2023,517
+SUDBURY,Babergh,SUFFOLK,Public order,2023,6348
+SUDBURY,Babergh,SUFFOLK,Robbery,2023,73
+SUDBURY,Babergh,SUFFOLK,Shoplifting,2023,4754
+SUDBURY,Babergh,SUFFOLK,Theft from the person,2023,637
+SUDBURY,Babergh,SUFFOLK,Vehicle crime,2023,2094
+SUDBURY,Babergh,SUFFOLK,Violence and sexual offences,2023,31486
+SUDBURY,Babergh,SUFFOLK,Anti-social behaviour,2024,9070
+SUDBURY,Babergh,SUFFOLK,Bicycle theft,2024,407
+SUDBURY,Babergh,SUFFOLK,Burglary,2024,4765
+SUDBURY,Babergh,SUFFOLK,Criminal damage and arson,2024,11639
+SUDBURY,Babergh,SUFFOLK,Drugs,2024,2408
+SUDBURY,Babergh,SUFFOLK,Other crime,2024,3307
+SUDBURY,Babergh,SUFFOLK,Other theft,2024,9642
+SUDBURY,Babergh,SUFFOLK,Possession of weapons,2024,1018
+SUDBURY,Babergh,SUFFOLK,Public order,2024,8627
+SUDBURY,Babergh,SUFFOLK,Robbery,2024,429
+SUDBURY,Babergh,SUFFOLK,Shoplifting,2024,9135
+SUDBURY,Babergh,SUFFOLK,Theft from the person,2024,1228
+SUDBURY,Babergh,SUFFOLK,Vehicle crime,2024,4029
+SUDBURY,Babergh,SUFFOLK,Violence and sexual offences,2024,48834
+SUDBURY,Babergh,SUFFOLK,Anti-social behaviour,2025,7988
+SUDBURY,Babergh,SUFFOLK,Bicycle theft,2025,356
+SUDBURY,Babergh,SUFFOLK,Burglary,2025,3294
+SUDBURY,Babergh,SUFFOLK,Criminal damage and arson,2025,9226
+SUDBURY,Babergh,SUFFOLK,Drugs,2025,3158
+SUDBURY,Babergh,SUFFOLK,Other crime,2025,3819
+SUDBURY,Babergh,SUFFOLK,Other theft,2025,6712
+SUDBURY,Babergh,SUFFOLK,Possession of weapons,2025,1717
+SUDBURY,Babergh,SUFFOLK,Public order,2025,7622
+SUDBURY,Babergh,SUFFOLK,Robbery,2025,305
+SUDBURY,Babergh,SUFFOLK,Shoplifting,2025,7789
+SUDBURY,Babergh,SUFFOLK,Theft from the person,2025,497
+SUDBURY,Babergh,SUFFOLK,Vehicle crime,2025,3130
+SUDBURY,Babergh,SUFFOLK,Violence and sexual offences,2025,51338
+SUDBURY,Babergh,SUFFOLK,Anti-social behaviour,2026,2605
+SUDBURY,Babergh,SUFFOLK,Bicycle theft,2026,79
+SUDBURY,Babergh,SUFFOLK,Burglary,2026,947
+SUDBURY,Babergh,SUFFOLK,Criminal damage and arson,2026,4194
+SUDBURY,Babergh,SUFFOLK,Drugs,2026,1131
+SUDBURY,Babergh,SUFFOLK,Other crime,2026,1038
+SUDBURY,Babergh,SUFFOLK,Other theft,2026,2436
+SUDBURY,Babergh,SUFFOLK,Possession of weapons,2026,878
+SUDBURY,Babergh,SUFFOLK,Public order,2026,2260
+SUDBURY,Babergh,SUFFOLK,Robbery,2026,164
+SUDBURY,Babergh,SUFFOLK,Shoplifting,2026,2094
+SUDBURY,Babergh,SUFFOLK,Theft from the person,2026,22
+SUDBURY,Babergh,SUFFOLK,Vehicle crime,2026,1153
+SUDBURY,Babergh,SUFFOLK,Violence and sexual offences,2026,16591
+WOODBRIDGE,East Suffolk,SUFFOLK,Anti-social behaviour,2023,9670
+WOODBRIDGE,East Suffolk,SUFFOLK,Bicycle theft,2023,339
+WOODBRIDGE,East Suffolk,SUFFOLK,Burglary,2023,5488
+WOODBRIDGE,East Suffolk,SUFFOLK,Criminal damage and arson,2023,6941
+WOODBRIDGE,East Suffolk,SUFFOLK,Drugs,2023,840
+WOODBRIDGE,East Suffolk,SUFFOLK,Other crime,2023,3270
+WOODBRIDGE,East Suffolk,SUFFOLK,Other theft,2023,6153
+WOODBRIDGE,East Suffolk,SUFFOLK,Possession of weapons,2023,257
+WOODBRIDGE,East Suffolk,SUFFOLK,Public order,2023,3696
+WOODBRIDGE,East Suffolk,SUFFOLK,Robbery,2023,147
+WOODBRIDGE,East Suffolk,SUFFOLK,Shoplifting,2023,1305
+WOODBRIDGE,East Suffolk,SUFFOLK,Theft from the person,2023,35
+WOODBRIDGE,East Suffolk,SUFFOLK,Vehicle crime,2023,1810
+WOODBRIDGE,East Suffolk,SUFFOLK,Violence and sexual offences,2023,25259
+WOODBRIDGE,East Suffolk,SUFFOLK,Anti-social behaviour,2024,6159
+WOODBRIDGE,East Suffolk,SUFFOLK,Bicycle theft,2024,684
+WOODBRIDGE,East Suffolk,SUFFOLK,Burglary,2024,6313
+WOODBRIDGE,East Suffolk,SUFFOLK,Criminal damage and arson,2024,11606
+WOODBRIDGE,East Suffolk,SUFFOLK,Drugs,2024,1774
+WOODBRIDGE,East Suffolk,SUFFOLK,Other crime,2024,3440
+WOODBRIDGE,East Suffolk,SUFFOLK,Other theft,2024,6146
+WOODBRIDGE,East Suffolk,SUFFOLK,Possession of weapons,2024,808
+WOODBRIDGE,East Suffolk,SUFFOLK,Public order,2024,6101
+WOODBRIDGE,East Suffolk,SUFFOLK,Robbery,2024,427
+WOODBRIDGE,East Suffolk,SUFFOLK,Shoplifting,2024,5814
+WOODBRIDGE,East Suffolk,SUFFOLK,Theft from the person,2024,390
+WOODBRIDGE,East Suffolk,SUFFOLK,Vehicle crime,2024,2953
+WOODBRIDGE,East Suffolk,SUFFOLK,Violence and sexual offences,2024,38295
+WOODBRIDGE,East Suffolk,SUFFOLK,Anti-social behaviour,2025,8113
+WOODBRIDGE,East Suffolk,SUFFOLK,Bicycle theft,2025,659
+WOODBRIDGE,East Suffolk,SUFFOLK,Burglary,2025,7317
+WOODBRIDGE,East Suffolk,SUFFOLK,Criminal damage and arson,2025,11324
+WOODBRIDGE,East Suffolk,SUFFOLK,Drugs,2025,1535
+WOODBRIDGE,East Suffolk,SUFFOLK,Other crime,2025,4245
+WOODBRIDGE,East Suffolk,SUFFOLK,Other theft,2025,7165
+WOODBRIDGE,East Suffolk,SUFFOLK,Possession of weapons,2025,1028
+WOODBRIDGE,East Suffolk,SUFFOLK,Public order,2025,5121
+WOODBRIDGE,East Suffolk,SUFFOLK,Robbery,2025,199
+WOODBRIDGE,East Suffolk,SUFFOLK,Shoplifting,2025,2902
+WOODBRIDGE,East Suffolk,SUFFOLK,Theft from the person,2025,163
+WOODBRIDGE,East Suffolk,SUFFOLK,Vehicle crime,2025,4258
+WOODBRIDGE,East Suffolk,SUFFOLK,Violence and sexual offences,2025,39541
+WOODBRIDGE,East Suffolk,SUFFOLK,Anti-social behaviour,2026,2781
+WOODBRIDGE,East Suffolk,SUFFOLK,Bicycle theft,2026,71
+WOODBRIDGE,East Suffolk,SUFFOLK,Burglary,2026,3029
+WOODBRIDGE,East Suffolk,SUFFOLK,Criminal damage and arson,2026,3044
+WOODBRIDGE,East Suffolk,SUFFOLK,Drugs,2026,540
+WOODBRIDGE,East Suffolk,SUFFOLK,Other crime,2026,1901
+WOODBRIDGE,East Suffolk,SUFFOLK,Other theft,2026,2337
+WOODBRIDGE,East Suffolk,SUFFOLK,Possession of weapons,2026,168
+WOODBRIDGE,East Suffolk,SUFFOLK,Public order,2026,1289
+WOODBRIDGE,East Suffolk,SUFFOLK,Robbery,2026,35
+WOODBRIDGE,East Suffolk,SUFFOLK,Shoplifting,2026,800
+WOODBRIDGE,East Suffolk,SUFFOLK,Vehicle crime,2026,782
+WOODBRIDGE,East Suffolk,SUFFOLK,Violence and sexual offences,2026,10065

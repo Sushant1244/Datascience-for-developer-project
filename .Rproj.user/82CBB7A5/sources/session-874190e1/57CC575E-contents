@@ -1,0 +1,512 @@
+filter(!is.na(postcode))
+write_csv(fact_broadband_perf, file.path(cleaned_path, "broadband_perf_cleaned.csv"))
+cat(sprintf("  ✓ fact_broadband_perf: %s rows\n\n", format(nrow(fact_broadband_perf), big.mark = ",")))
+View(fact_broadband_perf)
+# ============================================================
+# C1. Clean Crime Data
+# ============================================================
+cat("# C1. Cleaning Crime Data\n")
+cat("────────────────────────────────────────────────────────\n")
+raw_crime <- readRDS(file.path(cleaned_path, "raw_crime.rds"))
+cat("  Raw rows:", format(nrow(raw_crime), big.mark = ","), "\n")
+# Standardise column names (Police UK CSVs use consistent headers)
+crime_clean <- raw_crime %>%
+select(
+month          = Month,
+lsoa_code      = `LSOA code`,
+lsoa_name      = `LSOA name`,
+crime_type     = `Crime type`,
+last_outcome   = `Last outcome category`
+) %>%
+filter(!is.na(lsoa_code), !is.na(crime_type)) %>%
+mutate(
+year  = as.integer(str_sub(month, 1, 4)),
+month = as.integer(str_sub(month, 6, 7))
+)
+write_csv(crime_clean, file.path(cleaned_path, "crime_cleaned.csv"))
+cat(sprintf("  ✓ crime_cleaned.csv: %s rows\n\n", format(nrow(crime_clean), big.mark = ",")))
+View(crime_clean)
+# ============================================================
+# D1. Clean School Attainment Data
+# ============================================================
+cat("# D1. Cleaning School Data\n")
+cat("────────────────────────────────────────────────────────\n")
+raw_school <- readRDS(file.path(cleaned_path, "raw_school.rds"))
+cat("  Raw rows:", format(nrow(raw_school), big.mark = ","), "\n")
+cat("  Columns :", paste(head(names(raw_school), 20), collapse = ", "), "...\n")
+# Detect attainment column — it changes name across years
+att8_col <- intersect(c("ATT8SCR", "ATT8SCR_FSM6CL", "P8MEA", "ATT8SCR_NFSM",
+"ATTAINMENT8", "Att8Scr"), names(raw_school))[1]
+urn_col  <- intersect(c("URN", "Urn"), names(raw_school))[1]
+pcd_col2 <- intersect(c("POSTCODE", "Postcode", "postcode"), names(raw_school))[1]
+town_col <- intersect(c("TOWN", "Town"), names(raw_school))[1]
+school_clean <- raw_school %>%
+filter(!is.na(.[[urn_col]])) %>%
+mutate(
+urn              = as.character(.[[urn_col]]),
+postcode         = clean_postcode(.[[pcd_col2]]),
+town             = str_to_upper(str_trim(if (!is.null(town_col) && town_col %in% names(.)) .[[town_col]] else NA_character_)),
+attainment_8     = supp_to_na(if (!is.null(att8_col) && att8_col %in% names(.)) .[[att8_col]] else NA_real_),
+academic_year    = academic_year,
+county           = county
+) %>%
+filter(!is.na(urn), !is.na(postcode)) %>%
+select(urn, postcode, town, attainment_8, academic_year, county) %>%
+distinct()
+write_csv(school_clean, file.path(cleaned_path, "school_cleaned.csv"))
+cat(sprintf("  ✓ school_cleaned.csv: %s rows\n\n", format(nrow(school_clean), big.mark = ",")))
+View(school_clean)
+# ============================================================
+# E. Save summary of all cleaned tables
+# ============================================================
+cat("# E. Saving cleaned tables locally\n")
+cat("────────────────────────────────────────────────────────\n")
+saveRDS(house_clean,         file.path(cleaned_path, "house_clean.rds"))
+# E. Save summary of all cleaned tables
+# ============================================================
+cat("# E. Saving cleaned tables locally\n")
+cat("────────────────────────────────────────────────────────\n")
+saveRDS(house_clean,         file.path(cleaned_path, "house_clean.rds"))
+# ============================================================
+cat("\n╔═══════════════════════════════════════════════════════╗\n")
+cat("║       ✅ CLEAN DATA COMPLETE!                         ║\n")
+cat("╚═══════════════════════════════════════════════════════╝\n\n")
+cat("📁 Cleaned files saved to:", cleaned_path, "\n")
+cat("  • house_prices_yearly.csv\n")
+cat("  • house_prices_monthly.csv\n")
+cat("  • broadband_perf_cleaned.csv\n")
+cat("  • crime_cleaned.csv\n")
+cat("  • school_cleaned.csv\n\n")
+cat("  • house_clean.rds\n")
+cat("  • broadband_clean.rds\n")
+cat("  • crime_clean.rds\n")
+cat("  • school_clean.rds\n\n")
+cat("Next step: Run db_builder.R or individual EDA_*.R scripts\n\n")
+library(DBI)
+library(RSQLite)
+library(dplyr)
+library(readr)
+library(stringr)
+cat("=== PROPERTY INVESTMENT DATABASE BUILDER ===\n")
+db_file <- "property_investment.db"
+if (file.exists(db_file)) {
+cat("Deleting existing database...\n")
+file.remove(db_file)
+}
+con <- dbConnect(SQLite(), db_file)
+# Enable foreign keys
+dbExecute(con, "PRAGMA foreign_keys = ON;")
+# ----------------------------------------------------
+# 1. Download & Extract Census 2021 Population Data
+# ----------------------------------------------------
+cat("\n--- Step 1: Downloading 2021 Census Population by LSOA ---\n")
+zip_url <- "https://www.nomisweb.co.uk/output/census/2021/census2021-ts001.zip"
+zip_file <- "census2021-ts001.zip"
+lsoa_pop_csv <- "census2021-ts001-lsoa.csv"
+if (!file.exists(lsoa_pop_csv)) {
+cat("Downloading ONS ZIP...\n")
+download.file(zip_url, zip_file, mode = "wb")
+cat("Extracting LSOA CSV...\n")
+unzip(zip_file, files = lsoa_pop_csv)
+if (file.exists(zip_file)) file.remove(zip_file)
+} else {
+cat("LSOA Population CSV already exists.\n")
+}
+cat("Reading LSOA population data...\n")
+pop_df <- read_csv(lsoa_pop_csv, show_col_types = FALSE) %>%
+select(
+lsoa_code = `geography code`,
+population_2021 = `Residence type: Total; measures: Value`
+)
+# ----------------------------------------------------
+# 2. Define Counties and Districts
+# ----------------------------------------------------
+cat("\n--- Step 2: Defining Counties and Districts ---\n")
+counties_df <- data.frame(
+county_id = c(1, 2),
+county_name = c("NORFOLK", "SUFFOLK"),
+stringsAsFactors = FALSE
+)
+districts_df <- data.frame(
+district_id = 1:12,
+district_name = c(
+"Norwich", "Breckland", "Broadland", "Great Yarmouth",
+"King's Lynn and West Norfolk", "North Norfolk", "South Norfolk", # Norfolk
+"Ipswich", "East Suffolk", "West Suffolk", "Mid Suffolk", "Babergh" # Suffolk
+),
+county_id = c(rep(1, 7), rep(2, 5)),
+stringsAsFactors = FALSE
+)
+# Write static tables
+dbWriteTable(con, "counties", counties_df, overwrite = TRUE)
+dbWriteTable(con, "districts", districts_df, overwrite = TRUE)
+# Create indices on static tables
+dbExecute(con, "CREATE UNIQUE INDEX idx_county_name ON counties(county_name);")
+dbExecute(con, "CREATE UNIQUE INDEX idx_district_name ON districts(district_name);")
+# Write static tables
+dbWriteTable(con, "counties", counties_df, overwrite = TRUE)
+dbWriteTable(con, "districts", districts_df, overwrite = TRUE)
+# Create indices on static tables
+dbExecute(con, "CREATE UNIQUE INDEX idx_county_name ON counties(county_name);")
+dbExecute(con, "CREATE UNIQUE INDEX idx_district_name ON districts(district_name);")
+# ----------------------------------------------------
+# 3. Load Postcode Lookup and Build LSOAs & Towns
+# ----------------------------------------------------
+cat("\n--- Step 3: Loading Postcode Lookup & Building LSOAs and Towns ---\n")
+lookup_file <- "PCD_OA21_LSOA21_MSOA21_LAD_MAY26_UK_LU.csv"
+cat("Reading lookup file (this may take a few seconds)...\n")
+# Read lookup and filter for Norfolk/Suffolk districts
+lookup_raw <- read_csv(
+lookup_file,
+col_select = c(pcds, ladnm, lsoa21cd, lsoa21nm),
+show_col_types = FALSE
+) %>%
+filter(ladnm %in% districts_df$district_name)
+cat("Building LSOAs table...\n")
+lsoas_df <- lookup_raw %>%
+select(lsoa_code = lsoa21cd, lsoa_name = lsoa21nm, district_name = ladnm) %>%
+distinct() %>%
+inner_join(districts_df, by = c("district_name" = "district_name")) %>%
+select(lsoa_code, lsoa_name, district_id)
+# Load House clean data to build the postcodes-to-towns mapping
+cat("Loading house sales to build towns mapping...\n")
+house_raw <- read_csv("House_Data_Clean.csv", show_col_types = FALSE)
+cat("Determining primary town for each postcode...\n")
+pcd_town_raw <- house_raw %>%
+filter(!is.na(Postcode) & !is.na(TownCity)) %>%
+mutate(pcd_clean = gsub(" ", "", Postcode)) %>%
+group_by(pcd_clean) %>%
+summarise(
+town_name = names(which.max(table(TownCity))),
+.groups = "drop"
+)
+cat("# A1. Cleaning House Price Data\n")
+cat("────────────────────────────────────────────────────────\n")
+raw_house <- readRDS(file.path(cleaned_path, "raw_house.rds"))
+cat("  Raw rows:", format(nrow(raw_house), big.mark = ","), "\n")
+house_clean <- raw_house %>%
+rename_with(str_to_lower) %>%
+rename_with(~ str_replace_all(., "\\s+", "_")) %>%
+mutate(
+postcode    = clean_postcode(if ("postcode" %in% names(.)) postcode else `town/city`),
+price       = supp_to_na(price),
+year        = as.integer(str_sub(dateoftransfer, 1, 4)),
+month       = as.integer(str_sub(dateoftransfer, 6, 7)),
+town        = str_to_upper(str_trim(if ("town/city" %in% names(.) ) `town/city` else town))
+) %>%
+filter(!is.na(price), !is.na(year), price > 0, price < 5e6) %>%
+select(any_of(c("postcode", "price", "year", "month", "town",
+"propertytype", "oldnew", "duration")))
+# Monthly aggregation (for boxplots — more data points)
+hp_monthly <- house_clean %>%
+group_by(town, year, month) %>%
+summarise(
+avg_house_price    = mean(price, na.rm = TRUE),
+median_house_price = median(price, na.rm = TRUE),
+transaction_count  = n(),
+.groups = "drop"
+)
+# Monthly aggregation (for boxplots — more data points)
+hp_monthly <- house_clean %>%
+group_by(town, year, month) %>%
+summarise(
+avg_house_price    = mean(price, na.rm = TRUE),
+median_house_price = median(price, na.rm = TRUE),
+transaction_count  = n(),
+.groups = "drop"
+)
+# Monthly aggregation
+hp_monthly <- house_clean %>%
+group_by(town, year, month) %>%
+summarise(avg_house_price    = mean(price, na.rm=TRUE),
+median_house_price = median(price, na.rm=TRUE),
+transaction_count  = n(), .groups="drop")
+# Yearly aggregation
+hp_yearly <- house_clean %>%
+group_by(town, year) %>%
+summarise(avg_house_price    = mean(price, na.rm=TRUE),
+median_house_price = median(price, na.rm=TRUE),
+transaction_count  = n(), .groups="drop")
+library(tidyverse)
+library(stringr)
+BASE         <- "/Users/sumitshah/Developer/Assigment task"   # ← Project folder path
+cleaned_path <- file.path(BASE, "cleaned_data")
+cat("\n╔═══════════════════════════════════════════════════════╗\n")
+cat("║         CLEAN DATA — DATA STANDARDISATION             ║\n")
+cat("╚═══════════════════════════════════════════════════════╝\n\n")
+# ─── Helper: suppress-to-NA coercion ────────────────────────
+supp_to_na <- function(x) suppressWarnings(as.numeric(x))
+# ─── Target Norfolk/Suffolk districts ───────────────────────
+target_districts <- c(
+"Norwich", "Breckland", "Broadland", "Great Yarmouth",
+"King's Lynn and West Norfolk", "North Norfolk", "South Norfolk",
+"Ipswich", "East Suffolk", "West Suffolk", "Mid Suffolk", "Babergh"
+)
+# ─── Helper: clean postcode ──────────────────────────────────
+clean_postcode <- function(x) str_trim(str_to_upper(gsub("\\s+", "", x)))
+# ─── Check cleaned_data folder ──────────────────────────────
+if (!dir.exists(cleaned_path)) {
+stop("cleaned_data/ folder not found. Run import_data.R first.")
+}
+cat("✓ cleaned_data/ folder found\n\n")
+# ============================================================
+# A1. Clean House Price Data
+# The Land Registry Price Paid CSV has NO header row.
+# Columns are positional (16 columns per record):
+#   1=TransactionID  2=Price       3=DateOfTransfer  4=Postcode
+#   5=PropertyType   6=OldNew      7=Duration        8=PAON
+#   9=SAON           10=Street     11=Locality       12=Town/City
+#   13=District      14=County     15=PPDCategory    16=RecordStatus
+# ============================================================
+cat("# A1. Cleaning House Price Data\n")
+cat("────────────────────────────────────────────────────────\n")
+raw_house <- readRDS(file.path(cleaned_path, "raw_house.rds"))
+cat("  Raw rows  :", format(nrow(raw_house), big.mark = ","), "\n")
+cat("  Num cols  :", ncol(raw_house), "\n")
+LAND_REG_COLS <- c(
+"transaction_id","price","transfer_date","postcode",
+"property_type","old_new","duration","paon","saon",
+"street","locality","town","district","county",
+"ppd_category","record_status"
+)
+# Build house_clean with correct column names
+house_clean <- raw_house %>%
+mutate(
+postcode = clean_postcode(postcode),
+price    = supp_to_na(price),
+year     = as.integer(str_sub(as.character(transfer_date), 1, 4)),
+month    = as.integer(str_sub(as.character(transfer_date), 6, 7)),
+town     = str_to_upper(str_trim(as.character(town)))
+) %>%
+filter(!is.na(price), !is.na(year), price > 0, price < 5e6,
+!is.na(postcode), nchar(postcode) >= 5) %>%
+select(postcode, price, year, month, town,
+property_type, old_new, duration)
+# Yearly aggregation
+hp_yearly <- house_clean %>%
+group_by(town, year) %>%
+summarise(avg_house_price    = mean(price, na.rm=TRUE),
+median_house_price = median(price, na.rm=TRUE),
+transaction_count  = n(), .groups="drop")
+cat("# B1. Cleaning Broadband Performance Data\n")
+cat("────────────────────────────────────────────────────────\n")
+raw_bb <- readRDS(file.path(cleaned_path, "raw_broadband.rds"))
+cat("  Raw rows:", format(nrow(raw_bb), big.mark = ","), "\n")
+# Try to detect the postcode column (different files use different names)
+pcd_col <- intersect(c("postcode", "Postcode", "postcode_space", "Postcode.Space"), names(raw_bb))[1]
+# Load our valid postcode list to filter
+if (file.exists(file.path(cleaned_path, "raw_postcodes.rds"))) {
+nfk_sfk_postcodes <- readRDS(file.path(cleaned_path, "raw_postcodes.rds")) %>%
+mutate(pcd_clean = clean_postcode(pcds)) %>%
+pull(pcd_clean)
+} else {
+nfk_sfk_postcodes <- character(0)
+message("  ⚠ No postcode filter available — keeping all rows")
+}
+# B2. Clean fact_broadband_perf
+cat("# B2. Cleaning fact_broadband_perf\n")
+cat("────────────────────────────────────────────────────────\n")
+fact_broadband_perf <- raw_bb %>%
+mutate(postcode = clean_postcode(.[[pcd_col]])) %>%
+filter(if (length(nfk_sfk_postcodes) > 0) postcode %in% nfk_sfk_postcodes else TRUE) %>%
+mutate(
+median_download_mbps = supp_to_na(`Median download speed (Mbit/s)`),
+avg_download_mbps    = supp_to_na(`Average download speed (Mbit/s)`),
+avg_upload_mbps      = supp_to_na(`Average upload speed (Mbit/s)`),
+min_download_mbps    = supp_to_na(`Minimum download speed (Mbit/s)`),
+max_download_mbps    = supp_to_na(`Maximum download speed (Mbit/s)`)
+) %>%
+select(postcode, median_download_mbps, avg_download_mbps,
+avg_upload_mbps, min_download_mbps, max_download_mbps) %>%
+distinct(postcode, .keep_all = TRUE) %>%
+filter(!is.na(postcode))
+write_csv(fact_broadband_perf, file.path(cleaned_path, "broadband_perf_cleaned.csv"))
+cat(sprintf("  ✓ fact_broadband_perf: %s rows\n\n", format(nrow(fact_broadband_perf), big.mark = ",")))
+# ============================================================
+#  RUN_ALL.R  —  MASTER SCRIPT
+#  Comparative Property Investment: Norfolk vs Suffolk
+#  Data Science Lifecycle Coursework
+# ============================================================
+#
+#  HOW TO RUN THIS PROJECT (Step-by-step):
+#  ─────────────────────────────────────────
+#  OPTION A — Run everything at once (recommended):
+#    1. Open RStudio
+#    2. Open this file (RUN_ALL.R)
+#    3. Click the "Source" button at the top right of the editor
+#       OR press Ctrl+Shift+S (Windows) / Cmd+Shift+S (Mac)
+#
+#  OPTION B — Run section by section in the console:
+#    Type:  source("RUN_ALL.R")
+#
+#  REQUIREMENTS:
+#    - R version 4.0 or higher
+#    - Internet connection (for first run — downloads census data)
+#    - All raw data files in the project folder (House Pricing, Crime Data, etc.)
+#
+# ============================================================
+# ── STEP 0: Install all required packages automatically ──────
+# This checks if each package is installed. If not, it installs it.
+# You only need internet for this step on the first run.
+required_packages <- c(
+"DBI",        # Database interface — connects R to SQLite
+"RSQLite",    # SQLite driver — our local database engine
+"dplyr",      # Data manipulation — filter, group, join
+"tidyr",      # Data reshaping — pivot_longer, pivot_wider
+"readr",      # Fast CSV reading
+"stringr",    # String cleaning — remove spaces, upper case
+"ggplot2",    # All charts and visualisations
+"lubridate",  # Date handling — extract year/month
+"fmsb",       # Radar/spider charts for crime analysis
+"broom",      # Tidy model summaries
+"knitr",      # Table formatting for report
+"rmarkdown",  # Report generation (PDF/HTML)
+"kableExtra", # Styled tables in PDF report
+"scales"      # Number formatting (£ symbols, commas)
+)
+# Loop through each package — install if missing, then load it
+for (pkg in required_packages) {
+if (!requireNamespace(pkg, quietly = TRUE)) {
+message("Installing missing package: ", pkg, " ...")
+install.packages(pkg, repos = "https://cloud.r-project.org/")
+}
+library(pkg, character.only = TRUE)
+}
+cat("\n")
+cat("╔════════════════════════════════════════════════════════╗\n")
+cat("║    PROPERTY INVESTMENT COURSEWORK PIPELINE             ║\n")
+cat("║    Norfolk vs Suffolk — Data Science Analysis          ║\n")
+cat("╚════════════════════════════════════════════════════════╝\n\n")
+# Record start time so we can show total run time at the end
+start_time <- Sys.time()
+# ── STEP 1: Build the Database ───────────────────────────────
+# This script:
+#   - Downloads 2021 Census population data from ONS
+#   - Reads your raw house price, broadband, crime, school CSVs
+#   - Cleans and normalises everything into a 3NF SQLite database
+#   - Creates the file: property_investment.db
+#
+# NOTE: This step takes ~2-3 minutes on first run because it
+#       downloads census data and processes large CSV files.
+#       On re-runs it is much faster.
+cat("[1/5] Building Database (property_investment.db)...\n")
+cat("      This may take 2-3 minutes on first run.\n\n")
+source("db_builder.R")
+cat("\n✓ Database ready: property_investment.db\n\n")
+# ── STEP 2: Exploratory Data Analysis (18 Plots) ────────────
+# This script queries the database and produces 18 charts:
+#   House Prices (5):  2 boxplots, 2 bar charts, 1 line chart
+#   Broadband (4):     2 boxplots, 2 stacked bar charts
+#   Crime (5):         2 boxplots, 2 radar charts, 1 drug line chart
+#   School (4):        2 boxplots, 2 trend line charts
+#
+# All plots are saved as PNG files in the output_plots/ folder.
+cat("[2/5] Running EDA — Generating 18 Plots...\n\n")
+source("eda.R")
+cat("\n✓ All 18 EDA plots saved to: output_plots/\n\n")
+# ── STEP 3: Linear Regression Models (6 Models) ─────────────
+# This script builds 6 linear models to find statistical
+# relationships between our 4 key variables:
+#   Model 1: House Price        ~ Download Speed
+#   Model 2: House Price        ~ Drug Offence Rate
+#   Model 3: Attainment 8 Score ~ House Price
+#   Model 4: Attainment 8 Score ~ Drug Offence Rate
+#   Model 5: Download Speed     ~ Drug Offence Rate
+#   Model 6: Attainment 8 Score ~ Download Speed
+#
+# For each model it produces:
+#   - Scatter plot with regression line
+#   - Residual vs Fitted diagnostic plot
+#   - Model summary table (R², p-value, coefficients)
+cat("[3/5] Running Regression Analysis — 6 Linear Models...\n\n")
+source("regression.R")
+cat("\n✓ All 6 model plots saved to: output_plots/\n\n")
+# ── STEP 4: Recommendation System ───────────────────────────
+# This script:
+#   - Takes the 12 main towns across Norfolk and Suffolk
+#   - Scores each town 0-10 on 4 characteristics:
+#       Affordability (house price)   — weight: 40%
+#       Connectivity  (broadband)     — weight: 20%
+#       Safety        (crime rate)    — weight: 20%
+#       School Quality (Attainment 8) — weight: 20%
+#   - Calculates an overall weighted score
+#   - Outputs the TOP 3 towns for property investment
+#   - Saves results to: output_plots/recommendation_results.csv
+cat("[4/5] Running Recommendation System...\n\n")
+source("recommendation.R")
+cat("\n✓ Recommendation results saved to: output_plots/recommendation_results.csv\n\n")
+# ── STEP 5: Compile PDF Report ──────────────────────────────
+# This step knits report.Rmd into a professional PDF document.
+# It includes all 18 EDA plots, 6 regression models,
+# the recommendation tables, and the full analysis write-up.
+#
+# If PDF fails (needs LaTeX), it falls back to HTML.
+cat("[5/5] Compiling Final Report...\n\n")
+# Find RStudio's built-in Pandoc (needed for PDF/HTML rendering)
+pandoc_path <- tryCatch({
+pandoc_candidates <- c(
+Sys.getenv("RSTUDIO_PANDOC"),
+"/usr/local/bin",
+"/usr/bin"
+)
+# Also search inside RStudio app bundle on Mac
+rstudio_pandoc <- system(
+"find /Applications/RStudio.app -name pandoc -type f 2>/dev/null | head -1",
+intern = TRUE
+)
+if (length(rstudio_pandoc) > 0 && nchar(rstudio_pandoc[1]) > 0) {
+dirname(rstudio_pandoc[1])
+} else {
+""
+}
+}, error = function(e) "")
+if (nchar(pandoc_path) > 0) {
+Sys.setenv(RSTUDIO_PANDOC = pandoc_path)
+}
+if (file.exists("report.Rmd")) {
+tryCatch({
+# Try PDF first (requires TinyTeX/LaTeX)
+rmarkdown::render("report.Rmd",
+output_format = "pdf_document",
+output_file   = "report.pdf")
+cat("✓ PDF Report generated: report.pdf\n\n")
+}, error = function(e1) {
+message("PDF generation failed (LaTeX not found). Trying HTML...\n")
+tryCatch({
+rmarkdown::render("report.Rmd",
+output_format = "html_document",
+output_file   = "report.html")
+cat("✓ HTML Report generated: report.html\n")
+cat("  (Open report.html in your browser to view it)\n\n")
+}, error = function(e2) {
+cat("⚠ Could not auto-render report.\n")
+cat("  → Open report.Rmd in RStudio and click the 'Knit' button.\n\n")
+})
+})
+} else {
+cat("⚠ report.Rmd not found — skipping report generation.\n\n")
+}
+# ── DONE — Show summary ──────────────────────────────────────
+end_time  <- Sys.time()
+elapsed   <- round(difftime(end_time, start_time, units = "mins"), 1)
+cat("╔════════════════════════════════════════════════════════╗\n")
+cat("║   ✅  PIPELINE COMPLETE!                               ║\n")
+cat(sprintf("║   Total runtime: %.1f minutes                           ║\n", as.numeric(elapsed)))
+cat("╚════════════════════════════════════════════════════════╝\n\n")
+cat("📁 Output files:\n")
+cat("   output_plots/plot01-18_*.png   — 18 EDA charts\n")
+cat("   output_plots/model1-6_*.png    — 6 regression charts\n")
+cat("   output_plots/recommendation_results.csv\n")
+cat("   report.pdf  (or report.html)   — Final report\n\n")
+cat("📌 Top 3 Towns for Property Investment:\n")
+tryCatch({
+res <- readr::read_csv("output_plots/recommendation_results.csv",
+show_col_types = FALSE)
+top3 <- head(res[order(-res$overall_score), ], 3)
+for (i in 1:nrow(top3)) {
+cat(sprintf("   %d. %-18s (%s)  — Overall Score: %.2f\n",
+i, top3$town_name[i], top3$county_name[i],
+top3$overall_score[i]))
+}
+}, error = function(e) cat("   (Run recommendation.R to see results)\n"))
+cat("\n")

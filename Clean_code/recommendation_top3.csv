@@ -1,0 +1,4 @@
+rank,town,district,county,house_price,house_price_score,bb_speed_mbps,internet_speed_score,annual_crime_rate_per10k,drug_crimes,robbery_crimes,vehicle_crimes,total_crimes,crime_score,avg_attainment_8,school_score,overall_score
+1,GREAT YARMOUTH,Great Yarmouth,NORFOLK,232172.40256959305,10,45.141693989071,8.56,31.229468752952652,908,195,822,34110,6.89,42.02,5.8,8.63
+2,FELIXSTOWE,East Suffolk,SUFFOLK,321847.3634719712,4.13,46.98989726027397,9.32,15.01748268404455,146,26,122,5044,9.94,38.5,4.62,7.43
+3,LOWESTOFT,East Suffolk,SUFFOLK,257002.54509803915,8.37,34.96801994301995,4.38,28.294216416922236,476,102,919,21367,8.23,27.733333333333334,1,7.13

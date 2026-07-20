@@ -1,0 +1,262 @@
+# ==============================================================================
+# DATA SCIENCE COURSEWORK - FULL R SCRIPT
+# Description: This script contains all phases of the data science lifecycle
+#              including data cleaning, database normalisation (3NF), 
+#              Exploratory Data Analysis (EDA), Linear Modeling, and a 
+#              Recommendation System.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 0. SETUP AND LIBRARIES
+# ------------------------------------------------------------------------------
+# Uncomment and run the line below to install packages if you don't have them:
+# install.packages(c("ggplot2", "dplyr", "tidyr", "fmsb", "readr", "stringr", "lubridate", "RSQLite"))
+
+library(ggplot2)
+library(dplyr)
+library(tidyr)
+library(fmsb)
+library(readr)
+library(stringr)
+library(lubridate)
+library(DBI)
+library(RSQLite)
+
+# ------------------------------------------------------------------------------
+# 1. DATA CLEANING & PRE-PROCESSING
+# ------------------------------------------------------------------------------
+# Note: Replace these file names with your actual downloaded datasets.
+# raw_house_prices <- read_csv("raw_house_prices.csv") 
+# raw_crime <- read_csv("raw_crime.csv")
+# raw_broadband <- read_csv("raw_broadband.csv")
+# raw_schools <- read_csv("raw_schools.csv")
+# ons_lookup <- read_csv("ons_geography_lookup.csv") 
+
+# -- MOCK DATA CREATION FOR TESTING PURPOSES --
+# Added 'Town' to accommodate the rule: "when district is less we use town"
+df <- data.frame(
+  County = rep(c("Norfolk", "Suffolk"), each=60),
+  District = rep(c("Norwich", "King's Lynn", "Great Yarmouth", "Ipswich", "Bury St Edmunds", "Lowestoft"), each=20),
+  Town = rep(c("TownA", "TownB", "TownC", "TownD", "TownE", "TownF", "TownG", "TownH", "TownI", "TownJ", "TownK", "TownL"), each=10),
+  Year = rep(2021:2025, times=24),
+  Month = rep(1:12, length.out=120),
+  HousePrice = runif(120, 150000, 450000),
+  DownloadSpeed = runif(120, 30, 150),
+  MaxDownloadSpeed = runif(120, 100, 300),
+  CrimeRate = runif(120, 20, 100),
+  VehicleCrimeRate = runif(120, 5, 25), # This represents rate per 10,000 people
+  DrugOffenseRate = runif(120, 2, 15),
+  Attainment8 = runif(120, 35, 60)
+)
+# ---------------------------------------------
+
+# Helper function to dynamically choose between District and Town
+# Requirement: "when district is less we use town"
+get_location_col <- function(data, county_name) {
+  num_districts <- length(unique(data$District[data$County == county_name]))
+  # If there are fewer than 4 districts in the county, drill down to Town level
+  if(num_districts < 4) { 
+    return("Town")
+  } else {
+    return("District")
+  }
+}
+
+# ------------------------------------------------------------------------------
+# 2. 3NF DATABASE NORMALISATION & STORAGE
+# ------------------------------------------------------------------------------
+dim_location <- df %>% select(District, Town, County) %>% distinct() %>% mutate(LocationID = row_number())
+dim_time <- df %>% select(Year, Month) %>% distinct() %>% mutate(TimeID = row_number())
+fact_hp <- df %>% inner_join(dim_location, by=c("District", "Town", "County")) %>% inner_join(dim_time, by=c("Year", "Month")) %>% select(LocationID, TimeID, HousePrice)
+
+con <- dbConnect(RSQLite::SQLite(), "coursework_database.sqlite")
+dbWriteTable(con, "Location", dim_location, overwrite = TRUE)
+dbWriteTable(con, "Time", dim_time, overwrite = TRUE)
+dbWriteTable(con, "HousePrices", fact_hp, overwrite = TRUE)
+dbDisconnect(con)
+
+
+# ------------------------------------------------------------------------------
+# 3. EXPLORATORY DATA ANALYSIS (EDA) - 18 Diagrams
+# ------------------------------------------------------------------------------
+
+# --- A. House Prices ---
+# 1 & 2. Box plots of average house prices (2024)
+ggplot(df %>% filter(County == "Norfolk", Year == 2024), aes_string(x = get_location_col(df, "Norfolk"), y = "HousePrice", fill = get_location_col(df, "Norfolk"))) + geom_boxplot() + labs(title = "Average House Prices in Norfolk (2024)") + theme_minimal()
+ggplot(df %>% filter(County == "Suffolk", Year == 2024), aes_string(x = get_location_col(df, "Suffolk"), y = "HousePrice", fill = get_location_col(df, "Suffolk"))) + geom_boxplot() + labs(title = "Average House Prices in Suffolk (2024)") + theme_minimal()
+
+# 3 & 4. Bar charts of average house prices (2024)
+hp_summary_n <- df %>% filter(County == "Norfolk", Year == 2024) %>% group_by_at(get_location_col(df, "Norfolk")) %>% summarise(AvgPrice = mean(HousePrice), .groups="drop")
+ggplot(hp_summary_n, aes_string(x = get_location_col(df, "Norfolk"), y = "AvgPrice", fill = get_location_col(df, "Norfolk"))) + geom_bar(stat = "identity") + labs(title = "Bar Chart: House Prices in Norfolk (2024)") + theme_minimal()
+
+hp_summary_s <- df %>% filter(County == "Suffolk", Year == 2024) %>% group_by_at(get_location_col(df, "Suffolk")) %>% summarise(AvgPrice = mean(HousePrice), .groups="drop")
+ggplot(hp_summary_s, aes_string(x = get_location_col(df, "Suffolk"), y = "AvgPrice", fill = get_location_col(df, "Suffolk"))) + geom_bar(stat = "identity") + labs(title = "Bar Chart: House Prices in Suffolk (2024)") + theme_minimal()
+
+# 5. Line chart of average house prices (2021-2025)
+ggplot(df %>% group_by(Year, County) %>% summarise(Avg = mean(HousePrice), .groups="drop"), aes(x = Year, y = Avg, color = County)) + geom_line(size = 1.2) + geom_point() + labs(title = "House Prices Trend (2021-2025)") + theme_minimal()
+
+
+# --- B. Broadband Speed ---
+# 6 & 7. Box plot of average download speed
+plot_bb_box <- function(county_name) {
+  c_data <- df %>% filter(County == county_name)
+  loc_col <- get_location_col(c_data, county_name)
+  
+  p <- ggplot(c_data, aes_string(x = loc_col, y = "DownloadSpeed", fill = loc_col)) + 
+    geom_boxplot() + 
+    labs(title = paste("Download Speed in", county_name), x = loc_col, y = "Avg Download Speed") + 
+    theme_minimal()
+  print(p)
+}
+plot_bb_box("Norfolk")
+plot_bb_box("Suffolk")
+
+# 8 & 9. Stacked Bar chart of avg vs max download speed
+plot_bb_stack <- function(county_name) {
+  c_data <- df %>% filter(County == county_name)
+  loc_col <- get_location_col(c_data, county_name)
+  
+  bb_summary <- c_data %>% 
+    group_by_at(loc_col) %>% 
+    summarise(AvgSpeed = mean(DownloadSpeed), MaxSpeed = mean(MaxDownloadSpeed), .groups="drop") %>% 
+    pivot_longer(cols = c(AvgSpeed, MaxSpeed), names_to = "Type", values_to = "Speed")
+    
+  p <- ggplot(bb_summary, aes_string(x = loc_col, y = "Speed", fill = "Type")) + 
+    geom_bar(stat = "identity", position = "stack") + 
+    labs(title = paste("Avg & Max Download Speed:", county_name), x = loc_col) + 
+    theme_minimal()
+  print(p)
+}
+plot_bb_stack("Norfolk")
+plot_bb_stack("Suffolk")
+
+print(plot_bb_stack("Norfolk"))
+print(plot_bb_stack("Suffolk"))
+
+# --- C. Crime Rate ---
+# 10 & 11. Box plot of overall crime (2024)
+plot_crime_box <- function(county_name) {
+  c_data <- df %>% filter(County == county_name, Year == 2024)
+  loc_col <- get_location_col(c_data, county_name)
+  
+  p <- ggplot(c_data, aes_string(x = loc_col, y = "CrimeRate", fill = loc_col)) + 
+    geom_boxplot() + 
+    labs(title = paste("Crime Rate in", county_name, "(2024)"), x = loc_col, y = "Crime Rate") + 
+    theme_minimal()
+  print(p)
+}
+plot_crime_box("Norfolk")
+plot_crime_box("Suffolk")
+
+# 12 & 13. Radar chart for vehicle crime (Jan 2024) PER 10,000 PEOPLE
+prep_radar <- function(county_name) {
+  c_data <- df %>% filter(County == county_name, Year == 2024, Month == 1)
+  loc_col <- get_location_col(c_data, county_name)
+  
+  r_df <- c_data %>% 
+    select(all_of(c(loc_col, "VehicleCrimeRate"))) %>% 
+    distinct_at(loc_col, .keep_all=TRUE) %>% 
+    pivot_wider(names_from = all_of(loc_col), values_from = VehicleCrimeRate)
+    
+  rbind(rep(max(df$VehicleCrimeRate)+5, ncol(r_df)), rep(0, ncol(r_df)), r_df)
+}
+radarchart(prep_radar("Norfolk"), title = "Vehicle Crime Rate (per 10000 people) in Norfolk (Jan 2024)")
+radarchart(prep_radar("Suffolk"), title = "Vehicle Crime Rate (per 10000 people) in Suffolk (Jan 2024)")
+
+# 14. Line chart of drug offense rate
+df_date <- df %>% mutate(Date = as.Date(paste(Year, Month, "01", sep="-")))
+ggplot(df_date %>% group_by(Date, County) %>% summarise(Drug = mean(DrugOffenseRate), .groups="drop"), aes(x = Date, y = Drug, color = County)) + geom_line(size = 1) + labs(title = "Drug Offense Rate Trend") + theme_minimal()
+
+
+# --- D. Schools (Attainment 8) ---
+# 15 & 16. Box plot of Attainment 8 (2024)
+plot_school_box <- function(county_name) {
+  c_data <- df %>% filter(County == county_name, Year == 2024)
+  loc_col <- get_location_col(c_data, county_name)
+  
+  p <- ggplot(c_data, aes_string(x = loc_col, y = "Attainment8", fill = loc_col)) + 
+    geom_boxplot() + 
+    labs(title = paste("Attainment 8 Score in", county_name, "(2024)"), x = loc_col) + 
+    theme_minimal()
+  print(p)
+}
+plot_school_box("Norfolk")
+plot_school_box("Suffolk")
+
+# 17 & 18. Line chart of Attainment 8 (2021-2025)
+ggplot(df %>% filter(County == "Norfolk") %>% group_by(Year, District) %>% summarise(Score=mean(Attainment8), .groups="drop"), aes(x=Year, y=Score, color=District)) + geom_line() + geom_point() + labs(title="Attainment 8 Norfolk (2021-2025)") + theme_minimal()
+ggplot(df %>% filter(County == "Suffolk") %>% group_by(Year, District) %>% summarise(Score=mean(Attainment8), .groups="drop"), aes(x=Year, y=Score, color=District)) + geom_line() + geom_point() + labs(title="Attainment 8 Suffolk (2021-2025)") + theme_minimal()
+
+
+# ------------------------------------------------------------------------------
+# 4. LINEAR MODELS
+# ------------------------------------------------------------------------------
+run_model <- function(formula, title) {
+  model <- lm(as.formula(formula), data = df)
+  cat("\n--- Summary:", title, "---\n")
+  print(summary(model))
+  
+  # Scatter Plot
+  vars <- all.vars(as.formula(formula))
+  y_v <- vars[1]; x_v <- vars[2]
+  p <- ggplot(df, aes_string(x = x_v, y = y_v)) + geom_point(alpha = 0.5) + geom_smooth(method = "lm", color = "red") + labs(title = title) + theme_minimal()
+  print(p)
+  
+  # Diagnostic Plot (Residuals vs Fitted)
+  plot(model, which = 1, main = paste("Residuals vs Fitted:", title))
+}
+
+run_model("HousePrice ~ DownloadSpeed", "1. House Price vs Download Speed")
+run_model("HousePrice ~ DrugOffenseRate", "2. House Price vs Drug Rate")
+run_model("Attainment8 ~ HousePrice", "3. Attainment 8 vs House Price")
+run_model("Attainment8 ~ DrugOffenseRate", "4. Attainment 8 vs Drug Rate")
+run_model("DownloadSpeed ~ DrugOffenseRate", "5. Download Speed vs Drug Offense")
+run_model("Attainment8 ~ DownloadSpeed", "6. Attainment 8 vs Download Speed")
+
+
+# ------------------------------------------------------------------------------
+# 5. RECOMMENDATION SYSTEM
+# ------------------------------------------------------------------------------
+cat("\n--- Running Recommendation System ---\n")
+# Aggregate data for each Location (Using latest year, e.g., 2024)
+rec_data <- df %>%
+  filter(Year == 2024) %>%
+  # We group by Town as well to give detailed recommendations
+  group_by(District, Town, County) %>%
+  summarise(
+    AvgPrice = mean(HousePrice, na.rm = TRUE),
+    AvgSpeed = mean(DownloadSpeed, na.rm = TRUE),
+    AvgCrime = mean(CrimeRate, na.rm = TRUE),
+    AvgSchool = mean(Attainment8, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+# Function to scale values from 0 to 10
+scale_0_10 <- function(x, reverse = FALSE) {
+  scaled <- (x - min(x)) / (max(x) - min(x)) * 10
+  if(reverse) {
+    return(10 - scaled)
+  }
+  return(scaled)
+}
+
+# Apply scoring logic
+rec_system <- rec_data %>%
+  mutate(
+    Score_Price = scale_0_10(AvgPrice, reverse = TRUE), # Lower price = Higher score
+    Score_Speed = scale_0_10(AvgSpeed, reverse = FALSE),# Higher speed = Higher score
+    Score_Crime = scale_0_10(AvgCrime, reverse = TRUE), # Lower crime = Higher score
+    Score_School= scale_0_10(AvgSchool, reverse = FALSE)# Higher school score = Higher score
+  ) %>%
+  mutate(Overall_Score = (Score_Price + Score_Speed + Score_Crime + Score_School) / 4) %>%
+  arrange(desc(Overall_Score)) 
+
+# Display Top 3 Places
+cat("\n======================================================\n")
+cat("TOP 3 RECOMMENDED PLACES FOR INVESTMENT:\n")
+cat("======================================================\n")
+top_3 <- head(rec_system, 3)
+for(i in 1:3) {
+  cat(i, ". ", top_3$Town[i], " in ", top_3$District[i], " (", top_3$County[i], ") - Score: ", round(top_3$Overall_Score[i], 2), "/10\n", sep = "")
+}
+cat("======================================================\n")

@@ -1,0 +1,11 @@
+Model 3: Attainment 8 Score vs House Price
+
+Coefficients:
+  Term                     Estimate  Std.Error    t value   Pr(>|t|)
+  (Intercept)               31.2400     7.7382      4.037     0.0003
+  hp_k                       0.0225     0.0221      1.017     0.3168
+
+Multiple R-squared:  0.0304
+Adjusted R-squared: 0.0010
+F-statistic: 1.033  p-value: 0.3168
+

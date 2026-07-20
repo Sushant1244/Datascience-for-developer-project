@@ -1,0 +1,11 @@
+Model 6: Attainment 8 Score vs Download Speed
+
+Coefficients:
+  Term                     Estimate  Std.Error    t value   Pr(>|t|)
+  (Intercept)               36.1468     8.2582      4.377     0.0001
+  avg_download_speed         0.0870     0.2526      0.344     0.7329
+
+Multiple R-squared:  0.0036
+Adjusted R-squared: -0.0266
+F-statistic: 0.118  p-value: 0.7329
+

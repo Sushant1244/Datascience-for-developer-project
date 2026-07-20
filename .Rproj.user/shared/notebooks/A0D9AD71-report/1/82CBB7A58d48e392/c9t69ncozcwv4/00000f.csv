@@ -1,0 +1,3 @@
+"0","results <- read_csv(""output_plots/recommendation_results.csv"")"
+"0","kable(results %>% select(town_name, county_name, overall_score, affordability_score, connectivity_score, safety_score, school_score),"
+"0","      col.names = c(""Town"", ""County"", ""Overall Score"", ""Affordability"", ""Connectivity"", ""Safety"", ""Schools""), digits = 2)"

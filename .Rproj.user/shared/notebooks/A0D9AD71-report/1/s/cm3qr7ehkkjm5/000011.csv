@@ -1,0 +1,4 @@
+"0","cat(""#### Broadband Performance Preview (First 5 Rows)\n"")"
+"1","#### Broadband Performance Preview (First 5 Rows)
+"
+"0","kable(head(dbGetQuery(con, ""SELECT * FROM broadband_performance""), 5))"

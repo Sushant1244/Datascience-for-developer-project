@@ -1,0 +1,11 @@
+Model 1: House Price vs Download Speed
+
+Coefficients:
+  Term                     Estimate  Std.Error    t value   Pr(>|t|)
+  (Intercept)              377.9895    63.8501      5.920     0.0000
+  avg_download_speed        -1.1106     1.9532     -0.569     0.5735
+
+Multiple R-squared:  0.0097
+Adjusted R-squared: -0.0203
+F-statistic: 0.323  p-value: 0.5735
+

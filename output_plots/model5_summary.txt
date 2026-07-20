@@ -1,0 +1,11 @@
+Model 5: Download Speed vs Drug Offence Rate
+
+Coefficients:
+  Term                     Estimate  Std.Error    t value   Pr(>|t|)
+  (Intercept)               30.0760     1.0651     28.239     0.0000
+  drug_rate                  0.0027     0.0007      3.866     0.0005
+
+Multiple R-squared:  0.3117
+Adjusted R-squared: 0.2908
+F-statistic: 14.945  p-value: 0.0005
+

@@ -1,0 +1,388 @@
+library(tidyverse)
+library(ggplot2)
+library(dplyr)
+library(lubridate)
+
+#Import Datasets
+
+house2021 <- read.csv("House Pricing 2021.csv", header = FALSE)
+house2022 <- read.csv("House Pricing 2022.csv", header = FALSE)
+house2023 <- read.csv("House Pricing 2023.csv", header = FALSE)
+house2024 <- read.csv("House Pricing 2024.csv", header = FALSE)
+house2025 <- read.csv("House Pricing 2025.csv", header = FALSE)
+
+#Assign Column Names
+cols <- c(
+  "TransactionID","Price","DateOfTransfer","Postcode",
+  "PropertyType","OldNew","Duration","PAON","SAON",
+  "Street","Locality","TownCity","District","County",
+  "PPDCategory","RecordStatus"
+)
+
+colnames(house2021) <- cols
+colnames(house2022) <- cols
+colnames(house2023) <- cols
+colnames(house2024) <- cols
+colnames(house2025) <- cols
+
+#Add Year Variable
+
+house2021$Year <- 2021
+house2022$Year <- 2022
+house2023$Year <- 2023
+house2024$Year <- 2024
+house2025$Year <- 2025
+
+
+#Merge All Datasets
+house_data <- bind_rows(
+  house2021,
+  house2022,
+  house2023,
+  house2024,
+  house2025
+)
+
+
+#Data Cleaning
+house_data$Price <- as.numeric(house_data$Price)
+
+house_data <- house_data %>%
+  filter(County %in% c("NORFOLK","SUFFOLK")) %>%
+  drop_na()
+
+
+#Exploratory Data Analysis
+str(house_data)
+summary(house_data)
+dim(house_data)
+head(house_data)
+
+#Missing Values
+colSums(is.na(house_data))
+
+#Summary Statistics Average House Price by Town
+house_summary <- house_data %>%
+  group_by(TownCity) %>%
+  summarise(
+    AveragePrice = mean(Price),
+    MedianPrice = median(Price),
+    TotalSales = n()
+  )
+
+
+#Average House Price by County
+
+county_summary <- house_data %>%
+  group_by(County) %>%
+  summarise(
+    AveragePrice = mean(Price)
+  )
+
+
+#Data Visualisation 1. Boxplot
+
+ggplot(house_data,
+       aes(x = County,
+           y = Price,
+           fill = County)) +
+  geom_boxplot() +
+  labs(
+    title = "House Price Distribution",
+    x = "County",
+    y = "Price (£)"
+  ) +
+  theme_minimal()
+
+
+#Bar Chart
+ggplot(house_summary,
+       aes(x = reorder(TownCity, AveragePrice),
+           y = AveragePrice,
+           fill = AveragePrice)) +
+  geom_col() +
+  coord_flip() +
+  labs(
+    title = "Average House Price by Town"
+  )
+
+#Line Chart (2021–2025)
+year_summary <- house_data %>%
+  group_by(Year, County) %>%
+  summarise(
+    AveragePrice = mean(Price)
+  )
+
+ggplot(year_summary,
+       aes(x = Year,
+           y = AveragePrice,
+           colour = County)) +
+  geom_line(size = 1) +
+  geom_point(size = 3)
+
+#Histogram
+ggplot(house_data,
+       aes(Price)) +
+  geom_histogram(
+    bins = 30,
+    fill = "steelblue"
+  ) +
+  labs(title = "Distribution of House Prices")
+
+
+
+#Scatter Plot
+ggplot(house_data,
+       aes(Year,
+           Price,
+           colour = County)) +
+  geom_point(alpha = 0.4)
+
+
+#Statistical Analysis Correlation
+cor(house_data$Price,
+    house_data$Year)
+#Linear Regression
+model <- lm(Price ~ Year,
+            data = house_data)
+
+summary(model)
+
+
+#Save Clean Dataset
+write.csv(
+  house_data,
+  "House_Data_Clean.csv",
+  row.names = FALSE
+)
+
+#Crime Data Analysis
+library(tidyverse)
+library(dplyr)
+library(ggplot2)
+
+
+#Import Crime Data
+files <- list.files(
+  "Crime Data",
+  pattern = "\\.csv$",
+  recursive = TRUE,
+  full.names = TRUE
+)
+
+crime_list <- lapply(files, read.csv)
+
+crime_data <- bind_rows(crime_list)
+
+#Explore Dataset
+
+str(crime_data)
+
+head(crime_data)
+
+summary(crime_data)
+
+dim(crime_data)
+
+names(crime_data)
+
+
+#Data Cleaning
+crime_clean <- crime_data %>%
+  select(
+    Month,
+    LSOA.name,
+    Crime.type
+  ) %>%
+  drop_na()
+
+
+#Missing Values
+colSums(is.na(crime_clean))
+
+
+#Summary Statistics
+crime_summary <- crime_clean %>%
+  group_by(LSOA.name) %>%
+  summarise(
+    CrimeCount = n()
+  )
+
+
+
+
+#Visualisation Crime Count
+ggplot(crime_summary,
+       aes(reorder(LSOA.name, CrimeCount),
+           CrimeCount,
+           fill = CrimeCount)) +
+  geom_col() +
+  coord_flip()
+
+
+
+
+#Crime Type Distribution
+crime_clean %>%
+  count(Crime.type) %>%
+  ggplot(aes(reorder(Crime.type,n),
+             n,
+             fill=n))+
+  geom_col()+
+  coord_flip()
+
+
+#Monthly Crime Trend
+crime_clean %>%
+  count(Month) %>%
+  ggplot(aes(Month,n,group=1))+
+  geom_line()+
+  geom_point()
+
+
+#School Performance Analysis
+Step 1: Load Packages
+library(tidyverse)
+library(dplyr)
+
+#Broadband Data Analysis
+#Import Broadband Data
+broadband1 <- read.csv("Boardband/Broadband Speed 1.csv")
+
+broadband2 <- read.csv("Boardband/Broadband Speed 2.csv")
+
+
+#Check Dataset Structure
+str(broadband1)
+str(broadband2)
+
+head(broadband1)
+head(broadband2)
+
+dim(broadband1)
+dim(broadband2)
+
+names(broadband1)
+names(broadband2)
+
+
+#Merge Broadband Datasets
+common_cols <- intersect(
+  names(broadband1),
+  names(broadband2)
+)
+
+broadband1 <- broadband1[, common_cols]
+broadband2 <- broadband2[, common_cols]
+
+broadband_data <- bind_rows(
+  broadband1,
+  broadband2
+)
+
+# Check the object
+class(broadband1)
+class(broadband2)
+
+
+#Check after selecting columns
+  is.data.frame(broadband1)
+is.data.frame(broadband2)
+
+
+head(broadband1)
+head(broadband2)
+
+#Check what common_cols contains
+common_cols
+length(common_cols)
+
+names(broadband1)
+names(broadband2)
+
+
+getwd()
+
+list.files()
+
+broadband1 <- read.csv(file.choose())
+broadband2 <- read.csv(file.choose())
+
+class(broadband1)
+dim(broadband1)
+names(broadband1)
+head(broadband1)
+
+
+class(broadband1)
+class(broadband2)
+
+head(broadband2)
+
+dim(broadband1)
+dim(broadband2)
+
+
+
+
+common_cols <- intersect(names(broadband1), names(broadband2))
+
+length(common_cols)
+
+broadband1_new <- broadband1[, common_cols, drop = FALSE]
+broadband2_new <- broadband2[, common_cols, drop = FALSE]
+
+library(dplyr)
+
+broadband_data <- bind_rows(broadband1_new, broadband2_new)
+
+dim(broadband_data)
+head(broadband_data)
+
+
+
+class(broadband2)
+head(broadband2)
+names(broadband2)
+
+
+#Merge Broadband Datasets
+common_cols <- intersect(
+  names(broadband1),
+  names(broadband2)
+)
+
+broadband1 <- broadband1[, common_cols]
+broadband2 <- broadband2[, common_cols]
+
+broadband_data <- bind_rows(
+  broadband1,
+  broadband2
+)
+
+
+class(broadband1)
+class(broadband2)
+
+is.data.frame(broadband1)
+is.data.frame(broadband2)
+
+str(broadband1)
+str(broadband2)
+
+length(common_cols)
+common_cols
+
+
+class(broadband1)
+class(broadband1)
+class(broadband2)
+
+common_cols <- intersect(names(broadband1), names(broadband2))
+
+bb1 <- broadband1[, common_cols, drop = FALSE]
+bb2 <- broadband2[, common_cols, drop = FALSE]
+
+broadband_data <- dplyr::bind_rows(bb1, bb2)
+
+list.files()

@@ -1,0 +1,7 @@
+.RData
+.RDataTmp1
+*.db
+*.rds
+Boardband/
+House Pricing*.csv
+PCD_OA21_LSOA21_MSOA21_LAD_MAY26_UK_LU.csv

@@ -1,0 +1,226 @@
+---
+title: "Comparative Property Investment Analysis: Norfolk vs. Suffolk"
+subtitle: "Applied Data Science Lifecycle Coursework"
+author: "Antigravity Data Science Group"
+date: "July 2026"
+output:
+  pdf_document:
+    toc: true
+    toc_depth: 3
+    highlight: tango
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+library(DBI)
+library(RSQLite)
+library(dplyr)
+library(readr)
+library(knitr)
+```
+
+## Introduction
+
+Your international friends are planning to invest in property in the UK and have narrowed their choices down to **Norfolk** and **Suffolk**. They are seeking a location that strikes the right balance between **affordability** (their top priority), **connectivity** (high-speed broadband for remote work), **safety** (low crime levels), and **overall quality of life** (access to high-quality education).
+
+This report presents a structured, data-driven study that explores how property prices, broadband connectivity, crime rates, and school quality interact across these two counties. The project uses a fixed list of 12 towns (6 from each county) and covers the period 2021–2026. The objective is to build a transparent recommendation system that supports buyers in comparing towns.
+
+------------------------------------------------------------------------
+
+## Data Cleaning
+
+Data cleaning is the foundation of reliable analysis. Since each dataset uses different formats and geographic identifiers, cleaning ensures consistency, validity, and comparability. This project handles the datasets separately before merging them into a unified Third Normal Form (3NF) relational SQLite database (`property_investment.db`).
+
+### House Price Data Cleaning
+
+HM Land Registry price paid files for 2021–2025 were loaded. These raw CSVs have standardized schemas but require column normalization and postcode stripping to allow joining with geographic lookups. ![](output_plots/house_snippet.png)
+
+#### Data Aggregation
+
+To support exploratory data analysis, the cleaned transaction data was aggregated into a Town-Year Summary dataset. This aggregated dataset computes the average price, median price, and transaction count for each town per year.
+
+![](output_plots/agg_snippet.png)
+
+### Broadband Data Cleaning
+
+The Ofcom Connected Nations dataset was loaded. Postcodes were matched to the region, and download/upload speeds were extracted and converted to numeric formats. ![](output_plots/bb_snippet.png)
+
+### Crime Data Cleaning
+
+Data on crime is retrieved from the Police UK website. Unmatched LSOAs resulting from ONS boundary changes between 2011 and 2021 were recovered using a hybrid string-matching approach on the district name. ![](output_plots/crime_snippet.png)
+
+### School Data Cleaning
+
+Department for Education Key Stage 4 datasets were merged. Newer datasets lack Ofsted ratings, so the parser dynamically injects `NA` values for missing columns to prevent schema conflicts. ![](output_plots/school_snippet.png)
+
+### Cleaned Data & Table Previews
+
+The cleaned data was successfully written into our `property_investment.db` database. Below are previews of the primary fact tables in 3NF:
+
+```{r db_previews, echo=FALSE, message=FALSE, warning=FALSE}
+con <- dbConnect(SQLite(), "property_investment.db")
+cat("#### House Prices Preview (First 5 Rows)\n")
+kable(head(dbGetQuery(con, "SELECT * FROM house_prices"), 5))
+cat("#### Broadband Performance Preview (First 5 Rows)\n")
+kable(head(dbGetQuery(con, "SELECT * FROM broadband_performance"), 5))
+cat("#### Crimes Preview (First 5 Rows)\n")
+kable(head(dbGetQuery(con, "SELECT * FROM crimes"), 5))
+cat("#### Schools Preview (First 5 Rows)\n")
+kable(head(dbGetQuery(con, "SELECT * FROM schools"), 5))
+dbDisconnect(con)
+```
+
+------------------------------------------------------------------------
+
+## Exploratory Data Analysis (EDA)
+
+Exploratory data analysis is carried out to gain insights about the structure and quality of cleaned data sets using descriptive statistics and data visualizations such as box plots, bar charts, and trend lines.
+
+### House Price Analysis
+
+House price analysis is concerned with the analysis of the affordability and the fluctuation in the house prices in the selected towns. ![](output_plots/plot01_house_norfolk_boxplot.png) ![](output_plots/plot02_house_suffolk_boxplot.png) ![](output_plots/plot03_house_norfolk_barchart.png) ![](output_plots/plot04_house_suffolk_barchart.png) ![](output_plots/plot05_house_linechart.png)
+
+### Broadband Speed Analysis
+
+Broadband speed analysis is a measurement of digital connectivity by examining distributions of download speeds. ![](output_plots/plot06_broadband_norfolk_boxplot.png) ![](output_plots/plot07_broadband_suffolk_boxplot.png) ![](output_plots/plot08_broadband_norfolk_stackedbar.png) ![](output_plots/plot09_broadband_suffolk_stackedbar.png)
+
+### Crime Rate Analysis
+
+Analysis of the crime rate is concerned with safety, where the focus is on drug offenses, vehicle crimes, and robbery, all normalized per population. ![](output_plots/plot10_crime_norfolk_boxplot.png) ![](output_plots/plot11_crime_suffolk_boxplot.png) ![](output_plots/plot12_crime_norfolk_radar.png) ![](output_plots/plot13_crime_suffolk_radar.png) ![](output_plots/plot14_crime_drugs_linechart.png)
+
+### School Quality Analysis
+
+Analysis of school attainment. ![](output_plots/plot15_school_norfolk_boxplot.png) ![](output_plots/plot16_school_suffolk_boxplot.png) ![](output_plots/plot17_school_norfolk_linechart.png) ![](output_plots/plot18_school_suffolk_linechart.png)
+
+------------------------------------------------------------------------
+
+## Linear Modelling
+
+In linear modelling, the relationship between important variables is measured using simple regression analysis. The scatter plots help to visualize the relationship. Models were evaluated at the Postcode Sector level.
+
+### Model 1: House Price vs Download Speed
+
+![](output_plots/model1_scatter.png) ![](output_plots/model1_residual.png) ![](output_plots/model1_summary.png)
+
+### Model 2: House Price vs Drug Offence
+
+![](output_plots/model2_scatter.png) ![](output_plots/model2_residual.png) ![](output_plots/model2_summary.png)
+
+### Model 3: Average Attainment 8 Score vs House Price
+
+![](output_plots/model3_scatter.png) ![](output_plots/model3_residual.png) ![](output_plots/model3_summary.png)
+
+### Model 4: Average Attainment 8 Score vs Drug Offence
+
+![](output_plots/model4_scatter.png) ![](output_plots/model4_residual.png) ![](output_plots/model4_summary.png)
+
+### Model 5: Download Speed vs Drug Offence
+
+![](output_plots/model5_scatter.png) ![](output_plots/model5_residual.png) ![](output_plots/model5_summary.png)
+
+### Model 6: Average Attainment 8 Score vs Download Speed
+
+![](output_plots/model6_scatter.png) ![](output_plots/model6_residual.png) ![](output_plots/model6_summary.png)
+
+### Diagnostic-Plot Summary Chart — R and p-value across all 6 models
+
+```{r model_summary, echo=FALSE, message=FALSE, warning=FALSE}
+library(readr)
+library(knitr)
+model_stats <- read_csv("output_plots/model_summary_stats.csv", show_col_types = FALSE)
+kable(model_stats, caption = "Summary of Model Diagnostics (R-squared and p-value)")
+```
+
+------------------------------------------------------------------------
+
+## Recommendation System
+
+### Overview
+
+The recommendation system assists the home buyer in selecting the right towns by combining factors into a weighted scoring model. This employs an Affordability score (40%), a Connectivity score (20%), a Safety score (20%), and a School Quality score (20%). Each of the scores normalizes to a scale of 0 to 10 using Min-Max scaling.
+
+### Result
+
+The study indicates the strong performance of Great Yarmouth and Felixstowe in terms of the criteria selected.
+
+```{r results, echo=FALSE}
+results <- read_csv("output_plots/recommendation_results.csv")
+kable(results %>% select(town_name, county_name, overall_score, affordability_score, connectivity_score, safety_score, school_score),
+      col.names = c("Town", "County", "Overall Score", "Affordability", "Connectivity", "Safety", "Schools"), digits = 2)
+```
+
+### Reflection
+
+By offering decent value for money, great connectivity, and a good balance of safety, the top towns represent an all-round choice for most buyers.
+
+### House price
+
+We used 2025 house prices as the primary affordability indicator. Affordability scores are inverted; therefore, the lower the price, the higher the score. Great Yarmouth emerged as the most affordable town.
+
+### Broadband speeds
+
+Broadband speeds were determined by taking the average download speed for the town, which is highly relevant for remote work readiness.
+
+### Crimes
+
+Crime data acts as a cumulative total normalized by 2021 LSOA population estimates to provide per capita crime statistics. Suffolk coastal towns generally exhibited stronger safety scores.
+
+### Overall Score
+
+The calculation combines all variables: Overall Score = (Price \* 0.40) + (Speed \* 0.20) + (Safety \* 0.20) + (Schools \* 0.20).
+
+------------------------------------------------------------------------
+
+## Legal and Ethical Issues
+
+We are using public, non-personal data under the **Open Government Licence v3.0**. While this reduces the threat to personal privacy, we must exercise caution regarding the Data Protection Act (DPA 2018) and GDPR. - We steer completely clear of data re-identification by relying on LSOA-level aggregations and Police.uk's "snap to nearest center" spatial perturbation. - We must avoid stigmatizing original data subjects or communities based on crime or school attainment data. - Ecological Fallacy: We provide disclaimers that town-level aggregation averages out localized neighborhood disparities.
+
+------------------------------------------------------------------------
+
+## Conclusion
+
+Having cleaned and standardized the house price, broadband speed, and crime data, and linked postcode and/or LSOA to towns, we have created a common platform to compare and contrast the data for Norfolk and Suffolk. Norfolk offers slightly better affordability, while Suffolk provides stronger overall school quality and better safety scores in its coastal towns. While recommendations should always remain method-transparent and ethical, Great Yarmouth and Felixstowe present the strongest empirical investment opportunities.
+
+------------------------------------------------------------------------
+
+## References
+
+1.  Office for National Statistics (2021). *Census 2021 Usual Resident Population by LSOA*.
+2.  HM Land Registry (2021-2025). *Price Paid Data*.
+3.  Ofcom (2025). *Connected Nations Report*.
+4.  Police.uk (2023-2026). *Street-level Crime Statistics*.
+5.  Department for Education (2021-2025). *Key Stage 4 Performance Data*.
+
+------------------------------------------------------------------------
+
+## Appendix (All Code)
+
+### Database Builder (`db_builder.R`)
+
+```{r db_builder, eval=FALSE}
+`r paste(readLines("db_builder.R"), collapse="\n")`
+```
+
+### Exploratory Data Analysis (`eda.R`)
+
+```{r eda_code, eval=FALSE}
+`r paste(readLines("eda.R"), collapse="\n")`
+```
+
+### Regression Analysis (`regression.R`)
+
+```{r regr_code, eval=FALSE}
+`r paste(readLines("regression.R"), collapse="\n")`
+```
+
+### Recommendation System (`recommendation.R`)
+
+```{r reco_code, eval=FALSE}
+`r paste(readLines("recommendation.R"), collapse="\n")`
+```
+
+### Master Run Script (`run_all.R`)
+
+```{r run_code, eval=FALSE}
+`r paste(readLines("run_all.R"), collapse="\n")`
+```

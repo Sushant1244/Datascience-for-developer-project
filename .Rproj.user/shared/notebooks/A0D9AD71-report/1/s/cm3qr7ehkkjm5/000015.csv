@@ -1,0 +1,4 @@
+"0","cat(""#### Schools Preview (First 5 Rows)\n"")"
+"1","#### Schools Preview (First 5 Rows)
+"
+"0","kable(head(dbGetQuery(con, ""SELECT * FROM schools""), 5))"
